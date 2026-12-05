@@ -496,6 +496,7 @@ textarea:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  touch-action: pan-y;
 }
 
 .card-top-row {
@@ -866,12 +867,41 @@ textarea:focus-visible {
   gap: 10px;
 }
 
+.example-copy {
+  flex: 1;
+  min-width: 0;
+}
+
 .example-sentence {
   margin: 0;
   font-size: 14.5px;
   line-height: 1.55;
   color: var(--ink);
-  flex: 1;
+}
+
+.example-zh {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+.example-zh.is-loading {
+  color: var(--ink-muted);
+}
+
+.card-swipe-hint {
+  margin: 0;
+  text-align: center;
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.word-row-example-zh {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-secondary);
 }
 
 .example-audio-btns {
@@ -1673,8 +1703,18 @@ textarea:focus-visible {
   }
 
   .study-card {
-    padding: 18px 16px 18px;
+    padding: 18px 16px 148px;
     gap: 16px;
+  }
+
+  #view-practice .card-action-bar {
+    position: fixed;
+    left: 12px;
+    right: 12px;
+    bottom: calc(var(--mobile-nav-h) + var(--safe-bottom) + 8px);
+    z-index: 35;
+    padding: 10px 0 0;
+    background: linear-gradient(180deg, rgba(246, 247, 249, 0), var(--bg) 28%);
   }
 
   .audio-dock {

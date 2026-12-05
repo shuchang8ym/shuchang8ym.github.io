@@ -77,6 +77,7 @@
       word: String(raw.word || '').trim(),
       meaning: String(raw.meaning || '').trim(),
       example: String(raw.example || '').trim(),
+      exampleZh: String(raw.exampleZh || '').trim(),
       collocation: String(raw.collocation || '').trim(),
       scenario: String(raw.scenario || '').trim(),
       pos: String(raw.pos || '').trim(),
@@ -98,7 +99,7 @@
 
   function applyOverride(word, override) {
     if (!override) return word;
-    ['word', 'meaning', 'example', 'collocation', 'scenario', 'pos', 'ipaUs', 'ipaUk', 'syllables', 'pronNote', 'listId'].forEach(function (key) {
+    ['word', 'meaning', 'example', 'exampleZh', 'collocation', 'scenario', 'pos', 'ipaUs', 'ipaUk', 'syllables', 'pronNote', 'listId'].forEach(function (key) {
       if (override[key] !== undefined) word[key] = override[key];
     });
     return word;
@@ -132,6 +133,7 @@
           word: seed.word,
           meaning: seed.meaning,
           example: seed.example,
+          exampleZh: seed.exampleZh,
           collocation: seed.collocation,
           scenario: seed.scenario,
           pos: seed.pos,
@@ -477,6 +479,7 @@
         word: payload.word,
         meaning: payload.meaning,
         example: payload.example,
+        exampleZh: payload.exampleZh,
         collocation: payload.collocation,
         scenario: payload.scenario,
         pos: payload.pos,
@@ -500,12 +503,28 @@
       return newWord;
     },
 
+    patchFields: function (id, patch) {
+      const word = this.getWordById(id);
+      if (!word || !patch) return null;
+      const keys = ['word', 'meaning', 'example', 'exampleZh', 'collocation', 'scenario', 'pos', 'ipaUs', 'ipaUk', 'syllables', 'pronNote', 'listId'];
+      keys.forEach(function (key) {
+        if (patch[key] === undefined) return;
+        word[key] = String(patch[key] || '').trim();
+      });
+      if (seedIdSet().has(id)) {
+        state.overrides[id] = Object.assign({}, state.overrides[id] || {}, patch);
+      }
+      notify();
+      return word;
+    },
+
     updateWord: function (id, payload) {
       const word = this.getWordById(id);
       if (!word) return null;
       word.word = String(payload.word || '').trim();
       word.meaning = String(payload.meaning || '').trim();
       word.example = String(payload.example || '').trim();
+      word.exampleZh = String(payload.exampleZh || '').trim();
       word.collocation = String(payload.collocation || '').trim();
       word.scenario = String(payload.scenario || '').trim();
       word.pos = String(payload.pos || '').trim();
@@ -521,6 +540,7 @@
           word: word.word,
           meaning: word.meaning,
           example: word.example,
+          exampleZh: word.exampleZh,
           collocation: word.collocation,
           scenario: word.scenario,
           pos: word.pos,

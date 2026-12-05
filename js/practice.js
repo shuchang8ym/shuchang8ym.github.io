@@ -25,6 +25,8 @@
   };
 
   let els = {};
+  const zhPending = new Set();
+  const zhFailed = new Set();
 
   function buildQuizOptions(targetWord) {
     const allWords = SpeakDeck.Store.getWords();
@@ -124,11 +126,46 @@
     );
   }
 
+  function requestExampleZh(word) {
+    if (!word || !word.example || word.exampleZh || zhPending.has(word.id) || zhFailed.has(word.id)) return;
+    if (!SpeakDeck.Store || typeof SpeakDeck.Store.patchFields !== 'function') return;
+    zhPending.add(word.id);
+    const url = 'https://api.mymemory.translated.net/get?langpair=en|zh-CN&q='
+      + encodeURIComponent(word.example.slice(0, 450));
+    fetch(url).then(function (res) {
+      return res.json();
+    }).then(function (data) {
+      let zh = String((((data || {}).responseData || {}).translatedText || '')).trim();
+      if (!zh || /MYMEMORY WARNING/i.test(zh) || /QUOTA/i.test(zh)) {
+        zhFailed.add(word.id);
+        return;
+      }
+      if (zh.toLowerCase() === word.example.toLowerCase() || !/[\u4e00-\u9fff]/.test(zh)) {
+        zhFailed.add(word.id);
+        return;
+      }
+      SpeakDeck.Store.patchFields(word.id, { exampleZh: zh });
+    }).catch(function () {
+      zhFailed.add(word.id);
+    }).then(function () {
+      zhPending.delete(word.id);
+    });
+  }
+
   function renderExampleBox(word) {
     if (!word.example) return '';
+    requestExampleZh(word);
+    const zh = word.exampleZh
+      ? '<p class="example-zh">' + escapeHtml(word.exampleZh) + '</p>'
+      : (zhPending.has(word.id)
+        ? '<p class="example-zh is-loading">正在加载中文翻译…</p>'
+        : '');
     return (
       '<div class="example-box">' +
-        '<p class="example-sentence">' + escapeHtml(word.example) + '</p>' +
+        '<div class="example-copy">' +
+          '<p class="example-sentence">' + escapeHtml(word.example) + '</p>' +
+          zh +
+        '</div>' +
         '<div class="example-audio-btns">' +
           '<button type="button" class="mini-pill-btn" data-audio-action="example-play" data-audio-tag="example-play" aria-label="播放例句">' +
             ICONS.speakerSm + '<span>例句</span>' +
@@ -159,6 +196,7 @@
           renderCollocation(word) +
           SpeakDeck.Pron.renderBlock(word, { showNote: true, showPos: false, showIpa: false, showSyllables: false }) +
           renderExampleBox(word) +
+          '<p class="card-swipe-hint">点「生疏」或「已掌握」进入下一张，也可左右滑动</p>' +
         '</div>' +
         '<div class="card-action-bar">' +
           '<button type="button" class="btn btn-lg btn-danger-soft" data-action="mark-wrong">生疏</button>' +
@@ -390,9 +428,9 @@
     } else if (action === 'word-loop') {
       SpeakDeck.Speech.toggleLoop(word.word, { tag: 'word-loop' });
     } else if (action === 'example-play' && word.example) {
-      SpeakDeck.Speech.speak(word.example, { tag: 'example-play' });
+      SpeakDeck.Speech.speak(word.example, { tag: 'example-play', ttsOnly: true });
     } else if (action === 'example-slow' && word.example) {
-      SpeakDeck.Speech.speakSlow(word.example, { tag: 'example-slow' });
+      SpeakDeck.Speech.speakSlow(word.example, { tag: 'example-slow', ttsOnly: true });
     }
   }
 
@@ -435,6 +473,41 @@
       cardState.key = '';
       SpeakDeck.Store.startPracticeSession({ wrongOnly: nextWrongOnly });
     });
+
+    let touchX = 0;
+    let touchY = 0;
+    let touchArmed = false;
+
+    els.stage.addEventListener('touchstart', function (evt) {
+      if (!evt.changedTouches || !evt.changedTouches.length) return;
+      if (evt.target.closest('button, a, input, select, textarea')) {
+        touchArmed = false;
+        return;
+      }
+      touchArmed = true;
+      touchX = evt.changedTouches[0].clientX;
+      touchY = evt.changedTouches[0].clientY;
+    }, { passive: true });
+
+    els.stage.addEventListener('touchend', function (evt) {
+      if (!touchArmed || !evt.changedTouches || !evt.changedTouches.length) return;
+      touchArmed = false;
+      const dx = evt.changedTouches[0].clientX - touchX;
+      const dy = evt.changedTouches[0].clientY - touchY;
+      if (Math.abs(dx) < 56 || Math.abs(dx) < Math.abs(dy) * 1.15) return;
+      const state = SpeakDeck.Store.getState();
+      if (state.prefs.activeView !== 'practice' || state.prefs.practiceMode !== 'flashcard') return;
+      const word = getCurrentWord(state);
+      if (!word || state.session.completed) return;
+      if (!cardState.revealed) {
+        cardState.revealed = true;
+        render();
+        return;
+      }
+      SpeakDeck.Speech.stop();
+      SpeakDeck.Store.recordAnswer(word.id, dx > 0);
+      SpeakDeck.Store.advanceSession();
+    }, { passive: true });
 
     els.stage.addEventListener('click', function (evt) {
       const state = SpeakDeck.Store.getState();

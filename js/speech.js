@@ -89,6 +89,8 @@
     if (!player) {
       player = new global.Audio();
       player.preload = 'auto';
+      player.playsInline = true;
+      player.setAttribute('playsinline', '');
     }
     return player;
   }
@@ -100,6 +102,19 @@
       'https://dict.youdao.com/dictvoice?audio=' + q + '&type=' + type,
       'https://dict.youdao.com/dictvoice?le=en&audio=' + q + '&type=' + type
     ];
+  }
+
+  function isSentence(text) {
+    const t = String(text || '').trim();
+    if (!t) return false;
+    if (t.length >= 28) return true;
+    return t.split(/\s+/).filter(Boolean).length >= 4;
+  }
+
+  function isIosDevice() {
+    const ua = global.navigator.userAgent || '';
+    if (/iPad|iPhone|iPod/.test(ua)) return true;
+    return global.navigator.platform === 'MacIntel' && global.navigator.maxTouchPoints > 1;
   }
 
   function playbackRateFor(options) {
@@ -137,11 +152,12 @@
     } catch (err) {}
   }
 
-  function stop() {
+  function stop(opts) {
     playToken += 1;
     clearLoopTimer();
     stopAudio();
-    if (synth) {
+    const keepSynth = opts && opts.keepSynth;
+    if (synth && !keepSynth) {
       try {
         synth.cancel();
       } catch (err) {}
@@ -183,8 +199,21 @@
     utterance.onerror = finish;
 
     try {
-      synth.cancel();
+      if (synth.paused) synth.resume();
+    } catch (err) {}
+
+    // iOS drops the next utterance if cancel() runs in the same tap.
+    if (!isIosDevice()) {
+      try {
+        synth.cancel();
+      } catch (err) {}
+    }
+
+    try {
       synth.speak(utterance);
+      if (isIosDevice()) {
+        try { synth.resume(); } catch (err2) {}
+      }
     } catch (err) {
       finish();
       return false;
@@ -192,8 +221,48 @@
     return true;
   }
 
+  function googleTtsUrl(text, lang) {
+    const clean = String(text || '').trim();
+    if (!clean || clean.length > 180) return '';
+    const tl = lang === 'en-GB' ? 'en-GB' : 'en';
+    return 'https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=' + tl + '&q=' + encodeURIComponent(clean);
+  }
+
   function playOnce(text, options, token, onDone) {
-    const lang = options.lang || getAccent();
+    const opts = options || {};
+    if (opts.ttsOnly || isSentence(text)) {
+      let audioTookOver = false;
+      runUtterance(text, opts, token, function () {
+        if (!audioTookOver && onDone) onDone();
+      });
+
+      const hosted = googleTtsUrl(text, opts.lang || getAccent());
+      if (!hosted) return true;
+      const audio = ensurePlayer();
+      audio.onended = function () {
+        if (token !== playToken) return;
+        if (onDone) onDone();
+      };
+      audio.onerror = function () {};
+      try {
+        audio.src = hosted;
+        audio.playbackRate = playbackRateFor(opts);
+        applyPitchPreserve(audio);
+        const playPromise = audio.play();
+        if (playPromise && typeof playPromise.then === 'function') {
+          playPromise.then(function () {
+            if (token !== playToken) return;
+            audioTookOver = true;
+            if (synth) {
+              try { synth.cancel(); } catch (err) {}
+            }
+          }).catch(function () {});
+        }
+      } catch (err) {}
+      return true;
+    }
+
+    const lang = opts.lang || getAccent();
     const urls = dictionaryUrls(text, lang);
     const audio = ensurePlayer();
     const speed = playbackRateFor(options);
@@ -262,7 +331,7 @@
     const opts = options || {};
     if (opts.auto && !audioUnlocked) return false;
     if (!opts.auto) audioUnlocked = true;
-    stop();
+    stop({ keepSynth: isIosDevice() });
 
     const token = ++playToken;
     status.speaking = true;

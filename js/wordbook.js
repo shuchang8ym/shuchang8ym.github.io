@@ -69,6 +69,7 @@
     els.fieldMeaning.value = editing ? editing.meaning : '';
     els.fieldCollocation.value = editing ? (editing.collocation || '') : '';
     els.fieldExample.value = editing ? editing.example : '';
+    els.fieldExampleZh.value = editing ? (editing.exampleZh || '') : '';
     els.fieldScenario.value = editing ? editing.scenario : '';
     els.fieldPos.value = editing && editing.pos ? editing.pos : '';
     els.fieldIpaUs.value = editing ? editing.ipaUs : '';
@@ -158,6 +159,7 @@
         w.word.toLowerCase().includes(q) ||
         w.meaning.toLowerCase().includes(q) ||
         w.example.toLowerCase().includes(q) ||
+        (w.exampleZh || '').toLowerCase().includes(q) ||
         String(w.collocation || '').toLowerCase().includes(q) ||
         w.scenario.toLowerCase().includes(q) ||
         String(w.ipaUs || '').toLowerCase().includes(q) ||
@@ -219,7 +221,8 @@
         ? '<p class="word-row-colo">搭配 · ' + escapeHtml(w.collocation) + '</p>'
         : '';
       const exampleHtml = w.example
-        ? '<p class="word-row-example" data-wb-audio="example" data-word-id="' + escapeHtml(w.id) + '" title="点击播放例句">' + escapeHtml(w.example) + '</p>'
+        ? '<p class="word-row-example" data-wb-audio="example" data-word-id="' + escapeHtml(w.id) + '" title="点击播放例句">' + escapeHtml(w.example) + '</p>' +
+          (w.exampleZh ? '<p class="word-row-example-zh">' + escapeHtml(w.exampleZh) + '</p>' : '')
         : '';
 
       return (
@@ -335,7 +338,7 @@
         } else if (type === 'loop') {
           SpeakDeck.Speech.toggleLoop(word.word, { tag: 'wb-loop-' + word.id });
         } else if (type === 'example' && word.example) {
-          SpeakDeck.Speech.speak(word.example, { tag: 'wb-ex-' + word.id });
+          SpeakDeck.Speech.speak(word.example, { tag: 'wb-ex-' + word.id, ttsOnly: true });
         }
         return;
       }
@@ -374,6 +377,7 @@
         meaning: els.fieldMeaning.value.trim(),
         collocation: els.fieldCollocation.value.trim(),
         example: els.fieldExample.value.trim(),
+        exampleZh: els.fieldExampleZh.value.trim(),
         scenario: els.fieldScenario.value.trim(),
         pos: els.fieldPos.value.trim(),
         ipaUs: els.fieldIpaUs.value.trim(),
@@ -493,6 +497,7 @@
         fieldMeaning: document.getElementById('fieldMeaning'),
         fieldCollocation: document.getElementById('fieldCollocation'),
         fieldExample: document.getElementById('fieldExample'),
+        fieldExampleZh: document.getElementById('fieldExampleZh'),
         fieldScenario: document.getElementById('fieldScenario'),
         fieldPos: document.getElementById('fieldPos'),
         fieldIpaUs: document.getElementById('fieldIpaUs'),

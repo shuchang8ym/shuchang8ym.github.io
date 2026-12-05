@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .DS_Store
 *.log
+tools/example_zh_cache.json
+tools/_try_translate.py
