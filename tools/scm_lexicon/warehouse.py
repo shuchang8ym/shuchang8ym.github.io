@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+from ._base import E
+
+L = "list-warehouse"
+
+ENTRIES = [
+    E("warehouse", L, "名词", "仓库", "bonded warehouse; regional warehouse", "Inbound pallets hit the warehouse dock at nine."),
+    E("inventory", L, "名词", "库存", "cycle-count inventory; inventory accuracy", "Inventory accuracy must stay above ninety-eight percent."),
+    E("stock", L, "名词", "库存；现货", "on-hand stock; stock-out risk", "We risk a stock-out on the main PCB."),
+    E("WMS", L, "缩写", "仓储管理系统", "WMS transaction; WMS go-live", "WMS blocked picks until locations were synced."),
+    E("receiving", L, "名词", "收货", "receiving dock; receiving inspection", "Receiving flagged carton damage on lot 4421."),
+    E("putaway", L, "名词", "上架", "putaway task; directed putaway", "Finish putaway within four hours of receipt."),
+    E("picking", L, "名词", "拣货", "batch picking; pick face", "Wave picking starts after the cut-off time."),
+    E("packing", L, "名词", "包装；打包", "pack station; packing list", "Attach the packing list inside the carton."),
+    E("dispatch", L, "名词", "发运", "dispatch note; ready to dispatch", "Dispatch is on hold pending QA release."),
+    E("cycle count", L, "名词", "循环盘点", "ABC cycle count; cycle-count variance", "Cycle count found a location mismatch."),
+    E("physical inventory", L, "名词", "全盘盘点", "annual physical inventory; PI adjustment", "Freeze transactions during physical inventory."),
+    E("FIFO", L, "缩写", "先进先出", "FIFO picking; FIFO discipline", "Enforce FIFO on all shelf-life items."),
+    E("FEFO", L, "缩写", "先过期先出", "FEFO rule; FEFO allocation", "Pharma SKUs follow FEFO strictly."),
+    E("pallet", L, "名词", "托盘", "Euro pallet; pallet label", "Each pallet needs a unique SSCC label."),
+    E("rack", L, "名词", "货架", "selective rack; rack capacity", "Do not exceed rack load limits."),
+    E("bin location", L, "名词", "货位", "bin location code; empty bin", "Reserve this bin location for quarantine stock."),
+    E("SKU rationalization", L, "名词", "SKU 精简", "rationalize SKUs; SKU sunset", "SKU rationalization reduced pick errors."),
+    E("quarantine", L, "名词", "隔离区", "quarantine area; hold in quarantine", "Move failed lots to quarantine immediately."),
+    E("damage", L, "名词", "货损", "damage report; visible damage", "File a damage report with photos attached."),
+    E("shrinkage", L, "名词", "损耗；盘亏", "inventory shrinkage; shrinkage rate", "Shrinkage rose after the layout change."),
+    E("obsolescence", L, "名词", "呆滞；过时", "obsolete stock; obsolescence reserve", "Write down obsolescence on slow movers."),
+    E("replenishment", L, "名词", "补货", "min-max replenishment; automatic replenishment", "Replenishment triggers from pick-face mins."),
+    E("slotting", L, "名词", "货位优化", "slotting analysis; re-slot fast movers", "Re-slot fast movers closer to dispatch."),
+    E("cross-docking", L, "名词", "越库", "cross-docking dock; flow-through", "Cross-docking works for promo volumes."),
+    E("bonded warehouse", L, "名词", "保税仓库", "bonded storage; bonded WH", "Hold import goods in bonded warehouse until duty paid."),
+    E("fulfillment", L, "名词", "订单履约", "e-commerce fulfillment; fulfillment center", "Fulfillment missed SLA on peak Sunday."),
+    E("pick accuracy", L, "名词", "拣货准确率", "pick accuracy KPI; improve pick accuracy", "Pick accuracy recovered after barcode checks."),
+    E("dock appointment", L, "名词", "月台预约", "dock schedule; appointment window", "Book a dock appointment before the truck arrives."),
+    E("ASN", L, "缩写", "预先发货通知", "ASN transmission; advance ship notice", "ASN must arrive two hours before the truck."),
+    E("SSCC", L, "缩写", "系列货运包装代码", "SSCC label; SSCC barcode", "Scan the SSCC at receipt and dispatch."),
+    E("lot traceability", L, "名词", "批次追溯", "lot trace; forward traceability", "Lot traceability is mandatory for recalls."),
+    E("serialization", L, "名词", "序列号管理", "unit serialization; serialized tracking", "Serialization starts on the new product line."),
+    E("temperature-controlled", L, "形容词", "温控的", "cold chain; temperature-controlled storage", "Use temperature-controlled storage for APIs."),
+    E("hazmat", L, "名词", "危险品", "hazmat storage; hazmat declaration", "Segregate hazmat per UN classification."),
+]

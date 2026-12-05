@@ -1,0 +1,6434 @@
+[
+{
+"word": "abandon",
+"pos": "动词",
+"meaning": "遗弃；放弃",
+"example": "The baby had been abandoned by its mother.",
+"ipaUs": "/əˈbændən/",
+"ipaUk": "/əˈbændən/"
+},
+{
+"word": "absolutely",
+"pos": "副词",
+"meaning": "绝对地；完全地",
+"example": "You're absolutely right.",
+"ipaUs": "/ˈæbsəluːtli/",
+"ipaUk": "/ˈæbsəluːtli/"
+},
+{
+"word": "access",
+"pos": "动词",
+"meaning": "使用；存取；接近",
+"example": "Most people use their phones to access the internet.",
+"ipaUs": "/ˈækses/",
+"ipaUk": "/ˈækses/"
+},
+{
+"word": "accommodation",
+"pos": "名词",
+"meaning": "accommodation",
+"example": "rented/temporary accommodation",
+"ipaUs": "/əˌkɑːməˈdeɪʃn/",
+"ipaUk": "/əˌkɒməˈdeɪʃn/"
+},
+{
+"word": "accompany",
+"pos": "动词",
+"meaning": "陪伴，伴随；伴奏；伴奏，伴唱",
+"example": "His wife accompanied him on the trip.",
+"ipaUs": "/əˈkʌmpəni/",
+"ipaUk": "/əˈkʌmpəni/"
+},
+{
+"word": "account",
+"pos": "名词",
+"meaning": "账户；解释；账目，账单；理由；描述",
+"example": "I don't have a bank account.",
+"ipaUs": "/əˈkaʊnt/",
+"ipaUk": "/əˈkaʊnt/"
+},
+{
+"word": "accuse",
+"pos": "动词",
+"meaning": "控告，指控；谴责；归咎于；指责；控告",
+"example": "accuse somebody of something, to accuse somebody of murder/a crime",
+"ipaUs": "/əˈkjuːz/",
+"ipaUk": "/əˈkjuːz/"
+},
+{
+"word": "achievement",
+"pos": "名词",
+"meaning": "成就；完成；达到；成绩",
+"example": "the greatest scientific achievement of the decade",
+"ipaUs": "/əˈtʃiːvmənt/",
+"ipaUk": "/əˈtʃiːvmənt/"
+},
+{
+"word": "acknowledge",
+"pos": "动词",
+"meaning": "承认；答谢；报偿；告知已收到",
+"example": "She refuses to acknowledge the need for reform.",
+"ipaUs": "/əkˈnɑːlɪdʒ/",
+"ipaUk": "/əkˈnɒlɪdʒ/"
+},
+{
+"word": "acquire",
+"pos": "动词",
+"meaning": "获得；取得；学到；捕获",
+"example": "She has acquired a good knowledge of English.",
+"ipaUs": "/əˈkwaɪər/",
+"ipaUk": "/əˈkwaɪə/"
+},
+{
+"word": "adapt",
+"pos": "动词",
+"meaning": "适应；使适应；改编",
+"example": "It's amazing how soon you adapt.",
+"ipaUs": "/əˈdæpt/",
+"ipaUk": "/əˈdæpt/"
+},
+{
+"word": "addition",
+"pos": "名词",
+"meaning": "添加；加法；增加物",
+"example": "All of these technologies are fairly recent additions.",
+"ipaUs": "/əˈdɪʃn/",
+"ipaUk": "/əˈdɪʃn/"
+},
+{
+"word": "administration",
+"pos": "名词",
+"meaning": "管理；行政；实施；行政机构",
+"example": "Administration costs are passed on to the customer.",
+"ipaUs": "/ədˌmɪnɪˈstreɪʃn/",
+"ipaUk": "/ədˌmɪnɪˈstreɪʃn/"
+},
+{
+"word": "admire",
+"pos": "动词",
+"meaning": "钦佩；赞美；钦佩；称赞",
+"example": "I really admire your enthusiasm.",
+"ipaUs": "/ədˈmaɪər/",
+"ipaUk": "/ədˈmaɪə/"
+},
+{
+"word": "admit",
+"pos": "动词",
+"meaning": "承认；容许；承认；准许进入；可容纳",
+"example": "We discussed admit in this week's supply review.",
+"ipaUs": "/ədˈmɪt/",
+"ipaUk": "/ədˈmɪt/"
+},
+{
+"word": "adopt",
+"pos": "动词",
+"meaning": "采取；过继；采取；接受；收养；正式通过",
+"example": "a campaign to encourage childless couples to adopt",
+"ipaUs": "/əˈdɑːpt/",
+"ipaUk": "/əˈdɒpt/"
+},
+{
+"word": "advance",
+"pos": "动词",
+"meaning": "提出；预付；使……前进；将……提前；前进；进展；上涨",
+"example": "Technology is advancing at an incredibly rapid pace.",
+"ipaUs": "/ədˈvæns/",
+"ipaUk": "/ədˈvɑːns/"
+},
+{
+"word": "advise",
+"pos": "动词",
+"meaning": "建议；劝告，忠告；通知；警告；建议；与…商量",
+"example": "I would strongly advise against going out on your own.",
+"ipaUs": "/ədˈvaɪz/",
+"ipaUk": "/ədˈvaɪz/"
+},
+{
+"word": "afford",
+"pos": "动词",
+"meaning": "给予，提供；买得起",
+"example": "Can we afford a new car?",
+"ipaUs": "/əˈfɔːrd/",
+"ipaUk": "/əˈfɔːd/"
+},
+{
+"word": "afterwards",
+"pos": "副词",
+"meaning": "afterwards",
+"example": "Afterwards she was sorry for what she'd said.",
+"ipaUs": "/ˈæftərwərdz/",
+"ipaUk": "/ˈɑːftəwədz/"
+},
+{
+"word": "agency",
+"pos": "名词",
+"meaning": "代理，中介；代理处，经销处",
+"example": "She works for an advertising agency.",
+"ipaUs": "/ˈeɪdʒənsi/",
+"ipaUk": "/ˈeɪdʒənsi/"
+},
+{
+"word": "agenda",
+"pos": "名词",
+"meaning": "议程；日常工作事项；日程表",
+"example": "We have a very full agenda of issues to discuss.",
+"ipaUs": "/əˈdʒendə/",
+"ipaUk": "/əˈdʒendə/"
+},
+{
+"word": "agent",
+"pos": "名词",
+"meaning": "代理人，代理商；药剂；特工",
+"example": "Our agent in New York deals with all US sales.",
+"ipaUs": "/ˈeɪdʒənt/",
+"ipaUk": "/ˈeɪdʒənt/"
+},
+{
+"word": "alarm",
+"pos": "名词",
+"meaning": "闹钟；警报，警告器；惊慌",
+"example": "She decided to sound the alarm (= warn people that the situation was dangerous).",
+"ipaUs": "/əˈlɑːrm/",
+"ipaUk": "/əˈlɑːm/"
+},
+{
+"word": "album",
+"pos": "名词",
+"meaning": "相簿；唱片集；集邮簿；签名纪念册",
+"example": "a photo album",
+"ipaUs": "/ˈælbəm/",
+"ipaUk": "/ˈælbəm/"
+},
+{
+"word": "alcohol",
+"pos": "名词",
+"meaning": "酒精，乙醇",
+"example": "He never drinks alcohol.",
+"ipaUs": "/ˈælkəhɔːl/",
+"ipaUk": "/ˈælkəhɒl/"
+},
+{
+"word": "alter",
+"pos": "动词",
+"meaning": "改变，更改；改变；修改",
+"example": "Prices did not alter significantly during 2019.",
+"ipaUs": "/ˈɔːltər/",
+"ipaUk": "/ˈɔːltə/"
+},
+{
+"word": "ambition",
+"pos": "名词",
+"meaning": "野心，雄心；抱负，志向",
+"example": "She had fulfilled her lifelong ambition.",
+"ipaUs": "/æmˈbɪʃn/",
+"ipaUk": "/æmˈbɪʃn/"
+},
+{
+"word": "analyse",
+"pos": "动词",
+"meaning": "analyse",
+"example": "The job involves collecting and analysing data.",
+"ipaUs": "/ˈænəlaɪz/",
+"ipaUk": "/ˈænəlaɪz/"
+},
+{
+"word": "analysis",
+"pos": "名词",
+"meaning": "分析；分解；验定",
+"example": "statistical/data analysis",
+"ipaUs": "/əˈnæləsɪs/",
+"ipaUk": "/əˈnæləsɪs/"
+},
+{
+"word": "anger",
+"pos": "名词",
+"meaning": "怒，愤怒；忿怒",
+"example": "She had to find a way to express her pent-up anger.",
+"ipaUs": "/ˈæŋɡər/",
+"ipaUk": "/ˈæŋɡə/"
+},
+{
+"word": "angle",
+"pos": "名词",
+"meaning": "角度，角，方面",
+"example": "We discussed angle in this week's supply review.",
+"ipaUs": "/ˈæŋɡl/",
+"ipaUk": "/ˈæŋɡl/"
+},
+{
+"word": "anniversary",
+"pos": "名词",
+"meaning": "周年纪念日",
+"example": "on the anniversary of his wife’s death",
+"ipaUs": "/ˌænɪˈvɜːrsəri/",
+"ipaUk": "/ˌænɪˈvɜːsəri/"
+},
+{
+"word": "announce",
+"pos": "动词",
+"meaning": "宣布；述说；预示；播报；宣布参加竞选；当播音员",
+"example": "He officially announced his intention to resign at today's press conference.",
+"ipaUs": "/əˈnaʊns/",
+"ipaUk": "/əˈnaʊns/"
+},
+{
+"word": "announcement",
+"pos": "名词",
+"meaning": "公告；宣告；发表；通告",
+"example": "to make an announcement",
+"ipaUs": "/əˈnaʊnsmənt/",
+"ipaUk": "/əˈnaʊnsmənt/"
+},
+{
+"word": "annoy",
+"pos": "动词",
+"meaning": "骚扰；惹恼；打搅；惹恼；令人讨厌；打搅",
+"example": "His constant joking was beginning to annoy her.",
+"ipaUs": "/əˈnɔɪ/",
+"ipaUk": "/əˈnɔɪ/"
+},
+{
+"word": "apparently",
+"pos": "副词",
+"meaning": "显然地；似乎，表面上",
+"example": "Apparently they are getting divorced soon.",
+"ipaUs": "/əˈpærəntli/",
+"ipaUk": "/əˈpærəntli/"
+},
+{
+"word": "appeal",
+"pos": "动词",
+"meaning": "将…上诉，对…上诉；呼吁，恳求",
+"example": "I am appealing (= asking for money) on behalf of the famine victims.",
+"ipaUs": "/əˈpiːl/",
+"ipaUk": "/əˈpiːl/"
+},
+{
+"word": "application",
+"pos": "名词",
+"meaning": "应用；申请；应用程序；敷用",
+"example": "Let me give you an example with 'application'.",
+"ipaUs": "/ˌæplɪˈkeɪʃn/",
+"ipaUk": "/ˌæplɪˈkeɪʃn/"
+},
+{
+"word": "appointment",
+"pos": "名词",
+"meaning": "任命；约定；任命的职位",
+"example": "I've got a dental appointment at 3 o'clock.",
+"ipaUs": "/əˈpɔɪntmənt/",
+"ipaUk": "/əˈpɔɪntmənt/"
+},
+{
+"word": "appreciate",
+"pos": "动词",
+"meaning": "增值；涨价；欣赏；感激；领会；鉴别",
+"example": "Over the years he came to appreciate the beauty and tranquillity of the river.",
+"ipaUs": "/əˈpriːʃieɪt/",
+"ipaUk": "/əˈpriːʃieɪt/"
+},
+{
+"word": "approach",
+"pos": "动词",
+"meaning": "接近；着手处理；靠近",
+"example": "We could hear the train approaching.",
+"ipaUs": "/əˈproʊtʃ/",
+"ipaUk": "/əˈprəʊtʃ/"
+},
+{
+"word": "approval",
+"pos": "名词",
+"meaning": "批准；认可；赞成",
+"example": "She desperately wanted to win her father's approval.",
+"ipaUs": "/əˈpruːvl/",
+"ipaUk": "/əˈpruːvl/"
+},
+{
+"word": "approve",
+"pos": "动词",
+"meaning": "批准；赞成；满意；批准；赞成；为…提供证据",
+"example": "I told my mother I wanted to leave school but she didn't approve.",
+"ipaUs": "/əˈpruːv/",
+"ipaUk": "/əˈpruːv/"
+},
+{
+"word": "approximately",
+"pos": "副词",
+"meaning": "大约，近似地；近于",
+"example": "The journey took approximately seven hours.",
+"ipaUs": "/əˈprɑːksɪmətli/",
+"ipaUk": "/əˈprɒksɪmətli/"
+},
+{
+"word": "arise",
+"pos": "动词",
+"meaning": "出现；上升；起立",
+"example": "An opportunity arose to work in the United States.",
+"ipaUs": "/əˈraɪz/",
+"ipaUk": "/əˈraɪz/"
+},
+{
+"word": "arrest",
+"pos": "动词",
+"meaning": "逮捕；阻止；吸引",
+"example": "A man has been arrested in connection with the robbery.",
+"ipaUs": "/əˈrest/",
+"ipaUk": "/əˈrest/"
+},
+{
+"word": "arrival",
+"pos": "名词",
+"meaning": "到来；到达；到达者",
+"example": "We apologize for the late arrival of the train.",
+"ipaUs": "/əˈraɪvl/",
+"ipaUk": "/əˈraɪvl/"
+},
+{
+"word": "aspect",
+"pos": "名词",
+"meaning": "方面；方向；形势；外貌",
+"example": "The book aims to cover all aspects of city life.",
+"ipaUs": "/ˈæspekt/",
+"ipaUk": "/ˈæspekt/"
+},
+{
+"word": "assess",
+"pos": "动词",
+"meaning": "评定；估价；对…征税",
+"example": "Accurately assessing environmental impacts is very complex.",
+"ipaUs": "/əˈses/",
+"ipaUk": "/əˈses/"
+},
+{
+"word": "assessment",
+"pos": "名词",
+"meaning": "评定；估价",
+"example": "a detailed assessment of the risks involved",
+"ipaUs": "/əˈsesmənt/",
+"ipaUk": "/əˈsesmənt/"
+},
+{
+"word": "assist",
+"pos": "动词",
+"meaning": "参加；出席；帮助；促进",
+"example": "Anyone willing to assist can contact this number.",
+"ipaUs": "/əˈsɪst/",
+"ipaUk": "/əˈsɪst/"
+},
+{
+"word": "associate",
+"pos": "动词",
+"meaning": "联想；使联合；使发生联系；交往；结交",
+"example": "I always associate the smell of baking with my childhood.",
+"ipaUs": "/əˈsoʊsieɪt/",
+"ipaUk": "/əˈsəʊsieɪt/"
+},
+{
+"word": "association",
+"pos": "名词",
+"meaning": "协会，联盟，社团；联合；联想",
+"example": "Do you belong to any professional or trade associations?",
+"ipaUs": "/əˌsoʊsiˈeɪʃn/",
+"ipaUk": "/əˌsəʊsiˈeɪʃn/"
+},
+{
+"word": "assume",
+"pos": "动词",
+"meaning": "僭取；篡夺；夺取；擅用；侵占；假定；设想；承担；采取",
+"example": "It is reasonable to assume (that) the economy will continue to improve.",
+"ipaUs": "/əˈsuːm/",
+"ipaUk": "/əˈsjuːm/"
+},
+{
+"word": "atmosphere",
+"pos": "名词",
+"meaning": "气氛；大气；空气",
+"example": "Wind power doesn't release carbon dioxide into the atmosphere.",
+"ipaUs": "/ˈætməsfɪr/",
+"ipaUk": "/ˈætməsfɪə/"
+},
+{
+"word": "attempt",
+"pos": "动词",
+"meaning": "企图，试图；尝试",
+"example": "I will attempt to answer all your questions.",
+"ipaUs": "/əˈtempt/",
+"ipaUk": "/əˈtempt/"
+},
+{
+"word": "attitude",
+"pos": "名词",
+"meaning": "态度；看法；意见；姿势",
+"example": "These societies have to change their attitudes towards women.",
+"ipaUs": "/ˈætɪtuːd/",
+"ipaUk": "/ˈætɪtjuːd/"
+},
+{
+"word": "attract",
+"pos": "动词",
+"meaning": "吸引；引起；吸引；有吸引力",
+"example": "I had always been attracted by the idea of working abroad.",
+"ipaUs": "/əˈtrækt/",
+"ipaUk": "/əˈtrækt/"
+},
+{
+"word": "attraction",
+"pos": "名词",
+"meaning": "吸引，吸引力；引力；吸引人的事物",
+"example": "Buckingham Palace is a major tourist attraction.",
+"ipaUs": "/əˈtrækʃn/",
+"ipaUk": "/əˈtrækʃn/"
+},
+{
+"word": "authority",
+"pos": "名词",
+"meaning": "权威；权力；当局",
+"example": "in a position of authority",
+"ipaUs": "/əˈθɔːrəti/",
+"ipaUk": "/ɔːˈθɒrəti/"
+},
+{
+"word": "backwards",
+"pos": "副词",
+"meaning": "backwards",
+"example": "I lost my balance and fell backwards.",
+"ipaUs": "/ˈbækwərdz/",
+"ipaUk": "/ˈbækwədz/"
+},
+{
+"word": "bacteria",
+"pos": "名词",
+"meaning": "细菌",
+"example": "Neither chilling nor freezing kills all bacteria.",
+"ipaUs": "/bækˈtɪriə/",
+"ipaUk": "/bækˈtɪəriə/"
+},
+{
+"word": "balance",
+"pos": "动词",
+"meaning": "使平衡；结算；使相称；保持平衡；相称；抵销",
+"example": "How long can you balance on one leg?",
+"ipaUs": "/ˈbæləns/",
+"ipaUk": "/ˈbæləns/"
+},
+{
+"word": "barrier",
+"pos": "名词",
+"meaning": "障碍物，屏障；界线",
+"example": "The crowd had to stand behind barriers.",
+"ipaUs": "/ˈbæriər/",
+"ipaUk": "/ˈbæriə/"
+},
+{
+"word": "basis",
+"pos": "名词",
+"meaning": "基础；底部；主要成分；基本原则或原理",
+"example": "We are in contact on a regular basis.",
+"ipaUs": "/ˈbeɪsɪs/",
+"ipaUk": "/ˈbeɪsɪs/"
+},
+{
+"word": "battery",
+"pos": "名词",
+"meaning": "电池，蓄电池；殴打",
+"example": "to replace the batteries",
+"ipaUs": "/ˈbætəri/",
+"ipaUk": "/ˈbætri/"
+},
+{
+"word": "battle",
+"pos": "名词",
+"meaning": "战役；斗争",
+"example": "Napoleon was defeated at the Battle of Waterloo.",
+"ipaUs": "/ˈbætl/",
+"ipaUk": "/ˈbætl/"
+},
+{
+"word": "beauty",
+"pos": "名词",
+"meaning": "美；美丽；美人；美好的东西",
+"example": "beauty of something, the beauty of the sunset/of poetry/of his singing",
+"ipaUs": "/ˈbjuːti/",
+"ipaUk": "/ˈbjuːti/"
+},
+{
+"word": "being",
+"pos": "名词",
+"meaning": "存在；生命；本质；品格",
+"example": "The Irish Free State came into being in 1922.",
+"ipaUs": "/ˈbiːɪŋ/",
+"ipaUk": "/ˈbiːɪŋ/"
+},
+{
+"word": "belief",
+"pos": "名词",
+"meaning": "相信，信赖；信仰；教义",
+"example": "I admire his passionate belief in what he is doing.",
+"ipaUs": "/bɪˈliːf/",
+"ipaUk": "/bɪˈliːf/"
+},
+{
+"word": "blame",
+"pos": "动词",
+"meaning": "责备；归咎于",
+"example": "She doesn't blame anyone for her father's death.",
+"ipaUs": "/bleɪm/",
+"ipaUk": "/bleɪm/"
+},
+{
+"word": "block",
+"pos": "动词",
+"meaning": "阻止；阻塞；限制；封盖",
+"example": "After today's heavy snow",
+"ipaUs": "/blɑːk/",
+"ipaUk": "/blɒk/"
+},
+{
+"word": "bother",
+"pos": "动词",
+"meaning": "烦扰，打扰；使……不安；使……恼怒；操心，麻烦；烦恼",
+"example": "‘Shall I wait?’ ‘No, don't bother’.",
+"ipaUs": "/ˈbɑːðər/",
+"ipaUk": "/ˈbɒðə/"
+},
+{
+"word": "branch",
+"pos": "名词",
+"meaning": "树枝，分枝；分部；支流",
+"example": "She climbed the tree and hid in the branches.",
+"ipaUs": "/bræntʃ/",
+"ipaUk": "/brɑːntʃ/"
+},
+{
+"word": "brand",
+"pos": "动词",
+"meaning": "铭刻于，铭记；打烙印于；印…商标于",
+"example": "The website was not doing a very good job of branding the company.",
+"ipaUs": "/brænd/",
+"ipaUk": "/brænd/"
+},
+{
+"word": "breast",
+"pos": "名词",
+"meaning": "乳房，胸部；胸怀；心情",
+"example": "She put the baby to her breast.",
+"ipaUs": "/brest/",
+"ipaUk": "/brest/"
+},
+{
+"word": "breath",
+"pos": "名词",
+"meaning": "呼吸，气息；一口气，（呼吸的）一次；瞬间，瞬息；微风；迹象；无声音，气音",
+"example": "His breath smelt of garlic.",
+"ipaUs": "/breθ/",
+"ipaUk": "/breθ/"
+},
+{
+"word": "breathe",
+"pos": "动词",
+"meaning": "呼吸；低语；松口气；（风）轻拂；呼吸；使喘息；流露；低声说",
+"example": "He breathed deeply before speaking again.",
+"ipaUs": "/briːð/",
+"ipaUk": "/briːð/"
+},
+{
+"word": "breathing",
+"pos": "名词",
+"meaning": "呼吸；瞬间；微风",
+"example": "Her breathing became steady and she fell asleep.",
+"ipaUs": "/ˈbriːðɪŋ/",
+"ipaUk": "/ˈbriːðɪŋ/"
+},
+{
+"word": "bride",
+"pos": "名词",
+"meaning": "新娘；姑娘，女朋友",
+"example": "a toast to the bride and groom",
+"ipaUs": "/braɪd/",
+"ipaUk": "/braɪd/"
+},
+{
+"word": "broadcast",
+"pos": "动词",
+"meaning": "播送，播放；（无线电或电视）广播；播撒（种子）；广播，播送；播放",
+"example": "The concert will be broadcast live (= at the same time as it takes place) tomorrow evening.",
+"ipaUs": "/ˈbrɔːdkæst/",
+"ipaUk": "/ˈbrɔːdkɑːst/"
+},
+{
+"word": "bubble",
+"pos": "名词",
+"meaning": "气泡，泡沫，泡状物；透明圆形罩，圆形顶",
+"example": "champagne bubbles",
+"ipaUs": "/ˈbʌbl/",
+"ipaUk": "/ˈbʌbl/"
+},
+{
+"word": "budget",
+"pos": "名词",
+"meaning": "预算，预算费",
+"example": "an annual budget of £10 million",
+"ipaUs": "/ˈbʌdʒɪt/",
+"ipaUk": "/ˈbʌdʒɪt/"
+},
+{
+"word": "bullet",
+"pos": "名词",
+"meaning": "子弹；只选某党全部候选人的投票；豆子",
+"example": "He was found to have a single bullet wound in his chest.",
+"ipaUs": "/ˈbʊlɪt/",
+"ipaUk": "/ˈbʊlɪt/"
+},
+{
+"word": "bunch",
+"pos": "名词",
+"meaning": "群；串；突出物",
+"example": "a bunch of bananas, grapes, etc.",
+"ipaUs": "/bʌntʃ/",
+"ipaUk": "/bʌntʃ/"
+},
+{
+"word": "cable",
+"pos": "名词",
+"meaning": "缆绳；电缆；海底电报",
+"example": "fibre-optic cable",
+"ipaUs": "/ˈkeɪbl/",
+"ipaUk": "/ˈkeɪbl/"
+},
+{
+"word": "calculate",
+"pos": "动词",
+"meaning": "计算；预测；认为；打算；计算；以为；作打算",
+"example": "An independent valuer will calculate the value of your property.",
+"ipaUs": "/ˈkælkjuleɪt/",
+"ipaUk": "/ˈkælkjuleɪt/"
+},
+{
+"word": "campaign",
+"pos": "动词",
+"meaning": "作战；参加竞选；参加活动",
+"example": "The party campaigned vigorously in the north of the country.",
+"ipaUs": "/kæmˈpeɪn/",
+"ipaUk": "/kæmˈpeɪn/"
+},
+{
+"word": "campus",
+"pos": "名词",
+"meaning": "（大学）校园；大学，大学生活；校园内的草地",
+"example": "university/college campuses",
+"ipaUs": "/ˈkæmpəs/",
+"ipaUk": "/ˈkæmpəs/"
+},
+{
+"word": "cancel",
+"pos": "动词",
+"meaning": "取消，撤销；取消；删去",
+"example": "All flights have been cancelled because of bad weather.",
+"ipaUs": "/ˈkænsl/",
+"ipaUk": "/ˈkænsl/"
+},
+{
+"word": "cancer",
+"pos": "名词",
+"meaning": "巨蟹座",
+"example": "breast/lung cancer",
+"ipaUs": "/ˈkænsər/",
+"ipaUk": "/ˈkænsə/"
+},
+{
+"word": "candidate",
+"pos": "名词",
+"meaning": "候选人，候补者；应试者",
+"example": "a presidential candidate",
+"ipaUs": "/ˈkændɪdət/",
+"ipaUk": "/ˈkændɪdət/"
+},
+{
+"word": "captain",
+"pos": "名词",
+"meaning": "队长，首领；船长；上尉；海军上校",
+"example": "Captain Cook",
+"ipaUs": "/ˈkæptɪn/",
+"ipaUk": "/ˈkæptɪn/"
+},
+{
+"word": "capture",
+"pos": "动词",
+"meaning": "俘获；夺得；捕捉，拍摄,录制",
+"example": "Allied troops captured over 300 enemy soldiers.",
+"ipaUs": "/ˈkæptʃər/",
+"ipaUk": "/ˈkæptʃə/"
+},
+{
+"word": "category",
+"pos": "名词",
+"meaning": "种类，分类；范畴",
+"example": "These are the nominees from each category.",
+"ipaUs": "/ˈkætəɡɔːri/",
+"ipaUk": "/ˈkætəɡəri/"
+},
+{
+"word": "ceiling",
+"pos": "名词",
+"meaning": "天花板；上限",
+"example": "a large room with a high ceiling",
+"ipaUs": "/ˈsiːlɪŋ/",
+"ipaUk": "/ˈsiːlɪŋ/"
+},
+{
+"word": "celebration",
+"pos": "名词",
+"meaning": "庆典，庆祝会；庆祝；颂扬",
+"example": "The occasion was the 40th anniversary celebrations of the orchestra.",
+"ipaUs": "/ˌselɪˈbreɪʃn/",
+"ipaUk": "/ˌselɪˈbreɪʃn/"
+},
+{
+"word": "ceremony",
+"pos": "名词",
+"meaning": "典礼，仪式；礼节，礼仪；客套，虚礼",
+"example": "More than 1 000 people attended the ceremony.",
+"ipaUs": "/ˈserəməʊni/",
+"ipaUk": "/ˈserəməni/"
+},
+{
+"word": "chain",
+"pos": "名词",
+"meaning": "链；束缚；枷锁",
+"example": "She wore a heavy gold chain around her neck.",
+"ipaUs": "/tʃeɪn/",
+"ipaUk": "/tʃeɪn/"
+},
+{
+"word": "challenge",
+"pos": "名词",
+"meaning": "挑战；怀疑",
+"example": "Let me give you an example with 'challenge'.",
+"ipaUs": "/ˈtʃælɪndʒ/",
+"ipaUk": "/ˈtʃælɪndʒ/"
+},
+{
+"word": "champion",
+"pos": "名词",
+"meaning": "冠军；拥护者；战士",
+"example": "the world/European/national/Olympic champion",
+"ipaUs": "/ˈtʃæmpiən/",
+"ipaUk": "/ˈtʃæmpiən/"
+},
+{
+"word": "channel",
+"pos": "名词",
+"meaning": "通道；频道；海峡",
+"example": "a television/TV channel",
+"ipaUs": "/ˈtʃænl/",
+"ipaUk": "/ˈtʃænl/"
+},
+{
+"word": "chapter",
+"pos": "名词",
+"meaning": "章，回；（俱乐部、协会等的）分会；人生或历史上的重要时期",
+"example": "to read/write a chapter",
+"ipaUs": "/ˈtʃæptər/",
+"ipaUk": "/ˈtʃæptə/"
+},
+{
+"word": "characteristic",
+"pos": "名词",
+"meaning": "特征；特性；特色",
+"example": "There were few similarities in the brothers' physical characteristics.",
+"ipaUs": "/ˌkærəktəˈrɪstɪk/",
+"ipaUk": "/ˌkærəktəˈrɪstɪk/"
+},
+{
+"word": "charge",
+"pos": "动词",
+"meaning": "使充电；使承担；指责；装载；对…索费；向…冲去；充电；控告；索价；向前冲；记在账上",
+"example": "The fees charged by some companies are excessive.",
+"ipaUs": "/tʃɑːrdʒ/",
+"ipaUk": "/tʃɑːdʒ/"
+},
+{
+"word": "cheat",
+"pos": "动词",
+"meaning": "欺骗；骗取；欺骗；作弊",
+"example": "She is accused of attempting to cheat the taxman.",
+"ipaUs": "/tʃiːt/",
+"ipaUk": "/tʃiːt/"
+},
+{
+"word": "chemical",
+"pos": "名词",
+"meaning": "化学制品，化学药品",
+"example": "toxic chemicals",
+"ipaUs": "/ˈkemɪkl/",
+"ipaUk": "/ˈkemɪkl/"
+},
+{
+"word": "chest",
+"pos": "名词",
+"meaning": "胸，胸部；衣柜；箱子；金库",
+"example": "We discussed chest in this week's supply review.",
+"ipaUs": "/tʃest/",
+"ipaUk": "/tʃest/"
+},
+{
+"word": "chief",
+"pos": "名词",
+"meaning": "首领；酋长；主要部分",
+"example": "army/police chiefs",
+"ipaUs": "/tʃiːf/",
+"ipaUk": "/tʃiːf/"
+},
+{
+"word": "childhood",
+"pos": "名词",
+"meaning": "童年时期；幼年时代",
+"example": "childhood, adolescence, and adulthood",
+"ipaUs": "/ˈtʃaɪldhʊd/",
+"ipaUk": "/ˈtʃaɪldhʊd/"
+},
+{
+"word": "circumstance",
+"pos": "名词",
+"meaning": "环境，情况；事件；境遇",
+"example": "Police said there were no suspicious circumstances surrounding the boy's death.",
+"ipaUs": "/ˈsɜːrkəmstæns/",
+"ipaUk": "/ˈsɜːkəmstəns/"
+},
+{
+"word": "citizen",
+"pos": "名词",
+"meaning": "公民；市民；老百姓",
+"example": "The defeat of the president did not change the lives of ordinary citizens for the better.",
+"ipaUs": "/ˈsɪtɪzn/",
+"ipaUk": "/ˈsɪtɪzn/"
+},
+{
+"word": "claim",
+"pos": "动词",
+"meaning": "要求；声称；需要；认领；提出要求",
+"example": "He claims (that) he was not given a fair hearing.",
+"ipaUs": "/kleɪm/",
+"ipaUk": "/kleɪm/"
+},
+{
+"word": "classic",
+"pos": "名词",
+"meaning": "名著；经典著作；大艺术家",
+"example": "The film is now a cult classic.",
+"ipaUs": "/ˈklæsɪk/",
+"ipaUk": "/ˈklæsɪk/"
+},
+{
+"word": "click",
+"pos": "动词",
+"meaning": "作咔哒声；点击；使发咔哒声",
+"example": "Click here to add your opinion to the survey.",
+"ipaUs": "/klɪk/",
+"ipaUk": "/klɪk/"
+},
+{
+"word": "client",
+"pos": "名词",
+"meaning": "客户；顾客；委托人",
+"example": "She's a well-known lawyer with many famous clients.",
+"ipaUs": "/ˈklaɪənt/",
+"ipaUk": "/ˈklaɪənt/"
+},
+{
+"word": "closely",
+"pos": "副词",
+"meaning": "紧密地；接近地；严密地；亲近地",
+"example": "He walked into the room",
+"ipaUs": "/ˈkloʊsli/",
+"ipaUk": "/ˈkləʊsli/"
+},
+{
+"word": "cloth",
+"pos": "名词",
+"meaning": "布；织物；桌布",
+"example": "Let me give you an example with 'cloth'.",
+"ipaUs": "/klɔːθ/",
+"ipaUk": "/klɒθ/"
+},
+{
+"word": "collapse",
+"pos": "动词",
+"meaning": "使倒塌，使崩溃；使萎陷；折叠；倒塌；瓦解；暴跌",
+"example": "The roof collapsed under the weight of snow.",
+"ipaUs": "/kəˈlæps/",
+"ipaUk": "/kəˈlæps/"
+},
+{
+"word": "collection",
+"pos": "名词",
+"meaning": "采集，聚集；征收；收藏品；募捐",
+"example": "He wanted to share his vast art collection with the world.",
+"ipaUs": "/kəˈlekʃn/",
+"ipaUk": "/kəˈlekʃn/"
+},
+{
+"word": "combination",
+"pos": "名词",
+"meaning": "结合；组合；联合；化合",
+"example": "The tragedy was due to a combination of factors.",
+"ipaUs": "/ˌkɑːmbɪˈneɪʃn/",
+"ipaUk": "/ˌkɒmbɪˈneɪʃn/"
+},
+{
+"word": "combine",
+"pos": "动词",
+"meaning": "使化合；使联合，使结合；联合，结合；化合",
+"example": "Hydrogen and oxygen combine to form water.",
+"ipaUs": "/kəmˈbaɪn/",
+"ipaUk": "/kəmˈbaɪn/"
+},
+{
+"word": "comfort",
+"pos": "动词",
+"meaning": "安慰；使（痛苦等）缓和",
+"example": "The victim's widow was today being comforted by family and friends.",
+"ipaUs": "/ˈkʌmfərt/",
+"ipaUk": "/ˈkʌmfət/"
+},
+{
+"word": "command",
+"pos": "动词",
+"meaning": "命令，指挥；控制；远望；命令，指挥；控制",
+"example": "He commanded his men to retreat.",
+"ipaUs": "/kəˈmænd/",
+"ipaUk": "/kəˈmɑːnd/"
+},
+{
+"word": "commission",
+"pos": "动词",
+"meaning": "委任；使服役；委托制作",
+"example": "She has been commissioned to write a new national anthem.",
+"ipaUs": "/kəˈmɪʃn/",
+"ipaUk": "/kəˈmɪʃn/"
+},
+{
+"word": "commit",
+"pos": "动词",
+"meaning": "犯罪，做错事；把...交托给；指派…作战；使…承担义务",
+"example": "to commit a crime/an offence",
+"ipaUs": "/kəˈmɪt/",
+"ipaUk": "/kəˈmɪt/"
+},
+{
+"word": "commitment",
+"pos": "名词",
+"meaning": "承诺，保证；委托；承担义务；献身",
+"example": "I'm not ready to make a long-term commitment.",
+"ipaUs": "/kəˈmɪtmənt/",
+"ipaUk": "/kəˈmɪtmənt/"
+},
+{
+"word": "committee",
+"pos": "名词",
+"meaning": "委员会",
+"example": "an executive/advisory/organizing committee",
+"ipaUs": "/kəˈmɪti/",
+"ipaUk": "/kəˈmɪti/"
+},
+{
+"word": "commonly",
+"pos": "副词",
+"meaning": "一般地；通常地；普通地",
+"example": "Christopher is commonly known as Kit.",
+"ipaUs": "/ˈkɑːmənli/",
+"ipaUk": "/ˈkɒmənli/"
+},
+{
+"word": "communication",
+"pos": "名词",
+"meaning": "通讯，通信；交流；信函",
+"example": "Good communication between team leaders and members is essential.",
+"ipaUs": "/kəˌmjuːnɪˈkeɪʃn/",
+"ipaUk": "/kəˌmjuːnɪˈkeɪʃn/"
+},
+{
+"word": "comparison",
+"pos": "名词",
+"meaning": "比较；对照；比喻；比较关系",
+"example": "For Durkheim",
+"ipaUs": "/kəmˈpærɪsn/",
+"ipaUk": "/kəmˈpærɪsn/"
+},
+{
+"word": "competitor",
+"pos": "名词",
+"meaning": "竞争者，对手",
+"example": "Over 200 competitors entered the race.",
+"ipaUs": "/kəmˈpetɪtər/",
+"ipaUk": "/kəmˈpetɪtə/"
+},
+{
+"word": "complaint",
+"pos": "名词",
+"meaning": "抱怨；诉苦；疾病；委屈",
+"example": "a formal complaint",
+"ipaUs": "/kəmˈpleɪnt/",
+"ipaUk": "/kəmˈpleɪnt/"
+},
+{
+"word": "component",
+"pos": "名词",
+"meaning": "成分；组件；元件",
+"example": "the different organizations involved in the design of the various components",
+"ipaUs": "/kəmˈpoʊnənt/",
+"ipaUk": "/kəmˈpəʊnənt/"
+},
+{
+"word": "concentrate",
+"pos": "动词",
+"meaning": "集中；浓缩；全神贯注；聚集；集中；浓缩",
+"example": "I can't concentrate with all that noise going on.",
+"ipaUs": "/ˈkɑːnsntreɪt/",
+"ipaUk": "/ˈkɒnsntreɪt/"
+},
+{
+"word": "concentration",
+"pos": "名词",
+"meaning": "浓度；集中；浓缩；专心；集合",
+"example": "This book requires a great deal of concentration.",
+"ipaUs": "/ˌkɑːnsnˈtreɪʃn/",
+"ipaUk": "/ˌkɒnsnˈtreɪʃn/"
+},
+{
+"word": "concept",
+"pos": "名词",
+"meaning": "观念，概念",
+"example": "concept of something, the concept of social class",
+"ipaUs": "/ˈkɑːnsept/",
+"ipaUk": "/ˈkɒnsept/"
+},
+{
+"word": "concern",
+"pos": "动词",
+"meaning": "涉及，关系到；使担心",
+"example": "Don't interfere in what doesn't concern you.",
+"ipaUs": "/kənˈsɜːrn/",
+"ipaUk": "/kənˈsɜːn/"
+},
+{
+"word": "conclude",
+"pos": "动词",
+"meaning": "推断；断定；决定；推断；决定，作结论；结束",
+"example": "It is too early for us to conclude anything.",
+"ipaUs": "/kənˈkluːd/",
+"ipaUk": "/kənˈkluːd/"
+},
+{
+"word": "conclusion",
+"pos": "名词",
+"meaning": "结论；结局；推论",
+"example": "We can safely draw some conclusions from our discussion.",
+"ipaUs": "/kənˈkluːʒn/",
+"ipaUk": "/kənˈkluːʒn/"
+},
+{
+"word": "conduct",
+"pos": "动词",
+"meaning": "导电；带领；管理；引导；表现",
+"example": "to conduct an experiment/inquiry/investigation/interview",
+"ipaUs": "/kənˈdʌkt/",
+"ipaUk": "/kənˈdʌkt/"
+},
+{
+"word": "confidence",
+"pos": "名词",
+"meaning": "信心；信任；秘密",
+"example": "The president's actions hardly inspire confidence.",
+"ipaUs": "/ˈkɑːnfɪdəns/",
+"ipaUk": "/ˈkɒnfɪdəns/"
+},
+{
+"word": "conflict",
+"pos": "动词",
+"meaning": "冲突，抵触；争执；战斗",
+"example": "Reports conflicted on how much of the aid was reaching the famine victims.",
+"ipaUs": "/kənˈflɪkt/",
+"ipaUk": "/kənˈflɪkt/"
+},
+{
+"word": "confuse",
+"pos": "动词",
+"meaning": "使混乱；使困惑",
+"example": "These two sets of statistics are guaranteed to confuse the public.",
+"ipaUs": "/kənˈfjuːz/",
+"ipaUk": "/kənˈfjuːz/"
+},
+{
+"word": "connection",
+"pos": "名词",
+"meaning": "连接；关系；人脉；连接件",
+"example": "Scientists have established a connection between cholesterol levels and heart disease.",
+"ipaUs": "/kəˈnekʃn/",
+"ipaUk": "/kəˈnekʃn/"
+},
+{
+"word": "consequence",
+"pos": "名词",
+"meaning": "结果；重要性；推论",
+"example": "Remember that actions have consequences.",
+"ipaUs": "/ˈkɑːnsɪkwens/",
+"ipaUk": "/ˈkɒnsɪkwəns/"
+},
+{
+"word": "conservative",
+"pos": "名词",
+"meaning": "conservative",
+"example": "social/religious conservatives",
+"ipaUs": "/kənˈsɜːrvətɪv/",
+"ipaUk": "/kənˈsɜːvətɪv/"
+},
+{
+"word": "consideration",
+"pos": "名词",
+"meaning": "考虑；原因；关心；报酬",
+"example": "An employer is legally bound to give due consideration to the request.",
+"ipaUs": "/kənˌsɪdəˈreɪʃn/",
+"ipaUk": "/kənˌsɪdəˈreɪʃn/"
+},
+{
+"word": "consist",
+"pos": "动词",
+"meaning": "由…组成；在于；符合",
+"example": "I need this word in a meeting: consist.",
+"ipaUs": "/kənˈsɪst/",
+"ipaUk": "/kənˈsɪst/"
+},
+{
+"word": "constantly",
+"pos": "副词",
+"meaning": "不断地；时常地",
+"example": "Fashion is constantly changing.",
+"ipaUs": "/ˈkɑːnstəntli/",
+"ipaUk": "/ˈkɒnstəntli/"
+},
+{
+"word": "construct",
+"pos": "动词",
+"meaning": "建造，构造；创立",
+"example": "The building was constructed in 1993.",
+"ipaUs": "/kənˈstrʌkt/",
+"ipaUk": "/kənˈstrʌkt/"
+},
+{
+"word": "construction",
+"pos": "名词",
+"meaning": "建设；建筑物；解释；造句",
+"example": "Construction began this year and will take approximately 18 months.",
+"ipaUs": "/kənˈstrʌkʃn/",
+"ipaUk": "/kənˈstrʌkʃn/"
+},
+{
+"word": "consume",
+"pos": "动词",
+"meaning": "消耗，消费；使…着迷；挥霍；耗尽，毁灭；耗尽生命",
+"example": "The electricity industry consumes large amounts of fossil fuels.",
+"ipaUs": "/kənˈsuːm/",
+"ipaUk": "/kənˈsjuːm/"
+},
+{
+"word": "consumer",
+"pos": "名词",
+"meaning": "消费者；用户，顾客",
+"example": "consumer spending/demand",
+"ipaUs": "/kənˈsuːmər/",
+"ipaUk": "/kənˈsjuːmə/"
+},
+{
+"word": "contact",
+"pos": "动词",
+"meaning": "使接触，联系；使接触，联系",
+"example": "I've been trying to contact you all day.",
+"ipaUs": "/ˈkɑːntækt/",
+"ipaUk": "/ˈkɒntækt/"
+},
+{
+"word": "content",
+"pos": "名词",
+"meaning": "内容，目录；满足；容量",
+"example": "He tipped the contents of the bag onto the table.",
+"ipaUs": "/ˈkɑːntent/",
+"ipaUk": "/ˈkɒntent/"
+},
+{
+"word": "contest",
+"pos": "动词",
+"meaning": "争辩；质疑；竞争；争辩",
+"example": "Three candidates contested the leadership.",
+"ipaUs": "/kənˈtest/",
+"ipaUk": "/kənˈtest/"
+},
+{
+"word": "contrast",
+"pos": "动词",
+"meaning": "使对比；使与…对照；对比；形成对照",
+"example": "The poem contrasts youth and age.",
+"ipaUs": "/kənˈtræst/",
+"ipaUk": "/kənˈtrɑːst/"
+},
+{
+"word": "contribute",
+"pos": "动词",
+"meaning": "贡献，出力；投稿；捐献；贡献，出力；投稿；捐献",
+"example": "Do you wish to contribute?",
+"ipaUs": "/kənˈtrɪbjuːt/",
+"ipaUk": "/kənˈtrɪbjuːt/"
+},
+{
+"word": "contribution",
+"pos": "名词",
+"meaning": "贡献；捐献；投稿",
+"example": "All contributions will be gratefully received.",
+"ipaUs": "/ˌkɑːntrɪˈbjuːʃn/",
+"ipaUk": "/ˌkɒntrɪˈbjuːʃn/"
+},
+{
+"word": "convert",
+"pos": "动词",
+"meaning": "使转变；转换…；使…改变信仰；转变，变换；皈依；改变信仰",
+"example": "They took just nine months to convert the building.",
+"ipaUs": "/kənˈvɜːrt/",
+"ipaUk": "/kənˈvɜːt/"
+},
+{
+"word": "convince",
+"pos": "动词",
+"meaning": "说服；使确信，使信服",
+"example": "Are the prime minister's assurances enough to convince the public?",
+"ipaUs": "/kənˈvɪns/",
+"ipaUk": "/kənˈvɪns/"
+},
+{
+"word": "costume",
+"pos": "名词",
+"meaning": "服装，装束；戏装，剧装",
+"example": "an exhibition of Victorian costumes",
+"ipaUs": "/ˈkɑːstuːm/",
+"ipaUk": "/ˈkɒstjuːm/"
+},
+{
+"word": "cottage",
+"pos": "名词",
+"meaning": "cottage",
+"example": "a thatched cottage",
+"ipaUs": "/ˈkɑːtɪdʒ/",
+"ipaUk": "/ˈkɒtɪdʒ/"
+},
+{
+"word": "cotton",
+"pos": "名词",
+"meaning": "棉花；棉布；棉线",
+"example": "From the age of six she worked in the fields",
+"ipaUs": "/ˈkɑːtn/",
+"ipaUk": "/ˈkɒtn/"
+},
+{
+"word": "council",
+"pos": "名词",
+"meaning": "委员会；会议；理事会；地方议会；顾问班子",
+"example": "a town council",
+"ipaUs": "/ˈkaʊnsl/",
+"ipaUk": "/ˈkaʊnsl/"
+},
+{
+"word": "countryside",
+"pos": "名词",
+"meaning": "农村，乡下；乡下的全体居民",
+"example": "The surrounding countryside is windswept and rocky.",
+"ipaUs": "/ˈkʌntrisaɪd/",
+"ipaUk": "/ˈkʌntrisaɪd/"
+},
+{
+"word": "county",
+"pos": "名词",
+"meaning": "郡，县",
+"example": "rural counties west of the Mississippi",
+"ipaUs": "/ˈkaʊnti/",
+"ipaUk": "/ˈkaʊnti/"
+},
+{
+"word": "courage",
+"pos": "名词",
+"meaning": "勇气；胆量",
+"example": "He showed great courage and determination.",
+"ipaUs": "/ˈkɜːrɪdʒ/",
+"ipaUk": "/ˈkʌrɪdʒ/"
+},
+{
+"word": "court",
+"pos": "名词",
+"meaning": "法院；球场；朝廷；奉承",
+"example": "the civil/criminal courts",
+"ipaUs": "/kɔːrt/",
+"ipaUk": "/kɔːt/"
+},
+{
+"word": "crash",
+"pos": "动词",
+"meaning": "摔碎；坠落；发出隆隆声；(金融企业等)破产；打碎；使坠毁、撞坏；擅自闯入",
+"example": "I was terrified that the plane would crash.",
+"ipaUs": "/kræʃ/",
+"ipaUk": "/kræʃ/"
+},
+{
+"word": "creation",
+"pos": "名词",
+"meaning": "创造，创作；创作物，产物",
+"example": "Job creation needs to be the top priority.",
+"ipaUs": "/kriˈeɪʃn/",
+"ipaUk": "/kriˈeɪʃn/"
+},
+{
+"word": "creature",
+"pos": "名词",
+"meaning": "动物，生物；人；创造物",
+"example": "respect for all living creatures",
+"ipaUs": "/ˈkriːtʃər/",
+"ipaUk": "/ˈkriːtʃə/"
+},
+{
+"word": "crisis",
+"pos": "名词",
+"meaning": "危机；危险期；决定性时刻",
+"example": "an economic/a financial crisis",
+"ipaUs": "/ˈkraɪsɪs/",
+"ipaUk": "/ˈkraɪsɪs/"
+},
+{
+"word": "criterion",
+"pos": "名词",
+"meaning": "（批评判断的）标准；准则；规范；准据",
+"example": "The main criterion is value for money.",
+"ipaUs": "/kraɪˈtɪriən/",
+"ipaUk": "/kraɪˈtɪəriən/"
+},
+{
+"word": "critic",
+"pos": "名词",
+"meaning": "批评家，评论家；爱挑剔的人",
+"example": "Let me give you an example with 'critic'.",
+"ipaUs": "/ˈkrɪtɪk/",
+"ipaUk": "/ˈkrɪtɪk/"
+},
+{
+"word": "criticism",
+"pos": "名词",
+"meaning": "批评；考证；苛求",
+"example": "Let me give you an example with 'criticism'.",
+"ipaUs": "/ˈkrɪtɪsɪzəm/",
+"ipaUk": "/ˈkrɪtɪsɪzəm/"
+},
+{
+"word": "criticize",
+"pos": "动词",
+"meaning": "批评；评论；苛求；批评；评论；非难",
+"example": "All you ever do is criticize!",
+"ipaUs": "/ˈkrɪtɪsaɪz/",
+"ipaUk": "/ˈkrɪtɪsaɪz/"
+},
+{
+"word": "currently",
+"pos": "副词",
+"meaning": "当前；一般地",
+"example": "The hourly charge is currently £35.",
+"ipaUs": "/ˈkɜːrəntli/",
+"ipaUk": "/ˈkʌrəntli/"
+},
+{
+"word": "curtain",
+"pos": "名词",
+"meaning": "幕；窗帘",
+"example": "to draw/pull/close the curtains (= to pull them across the window so they cover it)",
+"ipaUs": "/ˈkɜːrtn/",
+"ipaUk": "/ˈkɜːtn/"
+},
+{
+"word": "curve",
+"pos": "动词",
+"meaning": "弯；使弯曲；成曲形",
+"example": "a curving staircase",
+"ipaUs": "/kɜːrv/",
+"ipaUk": "/kɜːv/"
+},
+{
+"word": "debate",
+"pos": "动词",
+"meaning": "辩论，争论，讨论；辩论，争论，讨论",
+"example": "Politicians will be debating the bill later this week.",
+"ipaUs": "/dɪˈbeɪt/",
+"ipaUk": "/dɪˈbeɪt/"
+},
+{
+"word": "decade",
+"pos": "名词",
+"meaning": "十年，十年期；十",
+"example": "the early decades of the nineteenth century",
+"ipaUs": "/ˈdekeɪd/",
+"ipaUk": "/ˈdekeɪd/"
+},
+{
+"word": "decline",
+"pos": "动词",
+"meaning": "谢绝；婉拒；下降；衰落；谢绝",
+"example": "Support for the party continues to decline.",
+"ipaUs": "/dɪˈklaɪn/",
+"ipaUk": "/dɪˈklaɪn/"
+},
+{
+"word": "decorate",
+"pos": "动词",
+"meaning": "装饰；布置；授勋给；装饰；布置",
+"example": "They decorated the room with flowers and balloons.",
+"ipaUs": "/ˈdekəreɪt/",
+"ipaUk": "/ˈdekəreɪt/"
+},
+{
+"word": "decoration",
+"pos": "名词",
+"meaning": "装饰，装潢；装饰品；奖章",
+"example": "Christmas/festive decorations",
+"ipaUs": "/ˌdekəˈreɪʃn/",
+"ipaUk": "/ˌdekəˈreɪʃn/"
+},
+{
+"word": "decrease",
+"pos": "动词",
+"meaning": "减少，减小；减少，减小",
+"example": "Donations have decreased significantly over the past few years.",
+"ipaUs": "/dɪˈkriːs/",
+"ipaUk": "/dɪˈkriːs/"
+},
+{
+"word": "defeat",
+"pos": "动词",
+"meaning": "击败，战胜；挫败；使…失败",
+"example": "He defeated the champion in three sets.",
+"ipaUs": "/dɪˈfiːt/",
+"ipaUk": "/dɪˈfiːt/"
+},
+{
+"word": "defence",
+"pos": "名词",
+"meaning": "defence",
+"example": "in defence of somebody/something, soldiers who died in defence of their country",
+"ipaUs": "/dɪˈfens/",
+"ipaUk": "/dɪˈfens/"
+},
+{
+"word": "defend",
+"pos": "动词",
+"meaning": "保卫；防守；辩护；防护",
+"example": "The role of the military is to defend the country.",
+"ipaUs": "/dɪˈfend/",
+"ipaUk": "/dɪˈfend/"
+},
+{
+"word": "define",
+"pos": "动词",
+"meaning": "定义；使明确；规定",
+"example": "The term ‘normal’ is difficult to define.",
+"ipaUs": "/dɪˈfaɪn/",
+"ipaUk": "/dɪˈfaɪn/"
+},
+{
+"word": "definition",
+"pos": "名词",
+"meaning": "定义；清晰度；解说",
+"example": "The dictionary provides clear",
+"ipaUs": "/ˌdefɪˈnɪʃn/",
+"ipaUk": "/ˌdefɪˈnɪʃn/"
+},
+{
+"word": "delay",
+"pos": "动词",
+"meaning": "延期；耽搁；延期；耽搁",
+"example": "My flight was delayed.",
+"ipaUs": "/dɪˈleɪ/",
+"ipaUk": "/dɪˈleɪ/"
+},
+{
+"word": "deliberately",
+"pos": "副词",
+"meaning": "故意地；谨慎地；慎重地",
+"example": "She's been deliberately ignoring him all day.",
+"ipaUs": "/dɪˈlɪbərətli/",
+"ipaUk": "/dɪˈlɪbərətli/"
+},
+{
+"word": "delight",
+"pos": "动词",
+"meaning": "delight",
+"example": "This news will delight his fans all over the world.",
+"ipaUs": "/dɪˈlaɪt/",
+"ipaUk": "/dɪˈlaɪt/"
+},
+{
+"word": "demand",
+"pos": "动词",
+"meaning": "要求；需要；查询；需要；请求；查问",
+"example": "They are demanding the release of all political prisoners.",
+"ipaUs": "/dɪˈmænd/",
+"ipaUk": "/dɪˈmɑːnd/"
+},
+{
+"word": "demonstrate",
+"pos": "动词",
+"meaning": "证明；展示；论证；示威",
+"example": "New research convincingly demonstrates that age-related memory loss is not inevitable.",
+"ipaUs": "/ˈdemənstreɪt/",
+"ipaUk": "/ˈdemənstreɪt/"
+},
+{
+"word": "departure",
+"pos": "名词",
+"meaning": "离开；出发；违背",
+"example": "His sudden departure threw the office into chaos.",
+"ipaUs": "/dɪˈpɑːrtʃər/",
+"ipaUk": "/dɪˈpɑːtʃə/"
+},
+{
+"word": "depth",
+"pos": "名词",
+"meaning": "深度；深奥",
+"example": "What's the depth of the water here?",
+"ipaUs": "/depθ/",
+"ipaUk": "/depθ/"
+},
+{
+"word": "deserve",
+"pos": "动词",
+"meaning": "应受，应得；应受，应得",
+"example": "You deserve a rest after all that hard work.",
+"ipaUs": "/dɪˈzɜːrv/",
+"ipaUk": "/dɪˈzɜːv/"
+},
+{
+"word": "desire",
+"pos": "动词",
+"meaning": "想要；要求；希望得到…；渴望",
+"example": "We all desire health and happiness.",
+"ipaUs": "/dɪˈzaɪər/",
+"ipaUk": "/dɪˈzaɪə/"
+},
+{
+"word": "despite",
+"pos": "介词",
+"meaning": "尽管，不管",
+"example": "Her voice was shaking despite all her efforts to control it.",
+"ipaUs": "/dɪˈspaɪt/",
+"ipaUk": "/dɪˈspaɪt/"
+},
+{
+"word": "destination",
+"pos": "名词",
+"meaning": "目的地，终点",
+"example": "popular tourist/holiday destinations like the Bahamas",
+"ipaUs": "/ˌdestɪˈneɪʃn/",
+"ipaUk": "/ˌdestɪˈneɪʃn/"
+},
+{
+"word": "detect",
+"pos": "动词",
+"meaning": "察觉；发现；探测",
+"example": "The tests are designed to detect the disease early.",
+"ipaUs": "/dɪˈtekt/",
+"ipaUk": "/dɪˈtekt/"
+},
+{
+"word": "determine",
+"pos": "动词",
+"meaning": "（使）下决心，（使）做出决定；决定，确定；判定，判决；限定",
+"example": "An inquiry was set up to determine the cause of the accident.",
+"ipaUs": "/dɪˈtɜːrmɪn/",
+"ipaUk": "/dɪˈtɜːmɪn/"
+},
+{
+"word": "development",
+"pos": "名词",
+"meaning": "发展；开发；发育；住宅小区（专指由同一开发商开发的）；显影",
+"example": "a baby’s development in the womb",
+"ipaUs": "/dɪˈveləpmənt/",
+"ipaUk": "/dɪˈveləpmənt/"
+},
+{
+"word": "diagram",
+"pos": "名词",
+"meaning": "图表；图解",
+"example": "The results are shown in diagram 2.",
+"ipaUs": "/ˈdaɪəɡræm/",
+"ipaUk": "/ˈdaɪəɡræm/"
+},
+{
+"word": "diamond",
+"pos": "名词",
+"meaning": "钻石，金刚石；菱形；方块牌",
+"example": "a diamond ring/necklace",
+"ipaUs": "/ˈdaɪmənd/",
+"ipaUk": "/ˈdaɪmənd/"
+},
+{
+"word": "difficulty",
+"pos": "名词",
+"meaning": "困难，困境",
+"example": "the difficulties of English syntax",
+"ipaUs": "/ˈdɪfɪkəlti/",
+"ipaUk": "/ˈdɪfɪkəlti/"
+},
+{
+"word": "directly",
+"pos": "副词",
+"meaning": "直接地；立即；马上；正好地；坦率地",
+"example": "The path leads directly to the river.",
+"ipaUs": "/dəˈrektli/",
+"ipaUk": "/dəˈrektli/"
+},
+{
+"word": "disadvantage",
+"pos": "名词",
+"meaning": "缺点；不利条件；损失",
+"example": "a serious/severe/significant disadvantage",
+"ipaUs": "/ˌdɪsədˈvæntɪdʒ/",
+"ipaUk": "/ˌdɪsədˈvɑːntɪdʒ/"
+},
+{
+"word": "discipline",
+"pos": "名词",
+"meaning": "学科；纪律；训练；惩罚",
+"example": "The school has a reputation for high standards of discipline.",
+"ipaUs": "/ˈdɪsəplɪn/",
+"ipaUk": "/ˈdɪsəplɪn/"
+},
+{
+"word": "discount",
+"pos": "名词",
+"meaning": "折扣；贴现率",
+"example": "to get/offer a discount",
+"ipaUs": "/ˈdɪskaʊnt/",
+"ipaUk": "/ˈdɪskaʊnt/"
+},
+{
+"word": "dislike",
+"pos": "动词",
+"meaning": "不喜欢，厌恶",
+"example": "Why do you dislike him so much?",
+"ipaUs": "/dɪsˈlaɪk/",
+"ipaUk": "/dɪsˈlaɪk/"
+},
+{
+"word": "dismiss",
+"pos": "动词",
+"meaning": "解散；解雇；开除；让...离开；不予理会、不予考虑；解散",
+"example": "dismiss somebody/something, to dismiss a suggestion/a claim/an idea",
+"ipaUs": "/dɪsˈmɪs/",
+"ipaUk": "/dɪsˈmɪs/"
+},
+{
+"word": "display",
+"pos": "动词",
+"meaning": "显示；表现；陈列；作炫耀行为",
+"example": "The exhibition gives local artists an opportunity to display their work.",
+"ipaUs": "/dɪˈspleɪ/",
+"ipaUk": "/dɪˈspleɪ/"
+},
+{
+"word": "distribute",
+"pos": "动词",
+"meaning": "分配；散布；分开；把…分类",
+"example": "The leaflets have been widely distributed.",
+"ipaUs": "/dɪˈstrɪbjuːt/",
+"ipaUk": "/dɪˈstrɪbjuːt/"
+},
+{
+"word": "distribution",
+"pos": "名词",
+"meaning": "分布；分配",
+"example": "They studied the geographical distribution of the disease.",
+"ipaUs": "/ˌdɪstrɪˈbjuːʃn/",
+"ipaUk": "/ˌdɪstrɪˈbjuːʃn/"
+},
+{
+"word": "district",
+"pos": "名词",
+"meaning": "区域；地方；行政区",
+"example": "the City of London’s financial district",
+"ipaUs": "/ˈdɪstrɪkt/",
+"ipaUk": "/ˈdɪstrɪkt/"
+},
+{
+"word": "divide",
+"pos": "动词",
+"meaning": "划分；除；分开；使产生分歧；分开；意见分歧",
+"example": "The cells began to divide rapidly.",
+"ipaUs": "/dɪˈvaɪd/",
+"ipaUk": "/dɪˈvaɪd/"
+},
+{
+"word": "division",
+"pos": "名词",
+"meaning": "除法；部门；分配；分割；师（军队）；赛区",
+"example": "The organism begins as a single cell and grows by cell division.",
+"ipaUs": "/dɪˈvɪʒn/",
+"ipaUk": "/dɪˈvɪʒn/"
+},
+{
+"word": "documentary",
+"pos": "名词",
+"meaning": "纪录片",
+"example": "There were some interesting interviews in the documentary.",
+"ipaUs": "/ˌdɑːkjuˈmentri/",
+"ipaUk": "/ˌdɒkjuˈmentri/"
+},
+{
+"word": "dominate",
+"pos": "动词",
+"meaning": "控制；支配；占优势；在…中占主要地位；占优势；处于支配地位",
+"example": "She always says a lot in meetings",
+"ipaUs": "/ˈdɑːmɪneɪt/",
+"ipaUk": "/ˈdɒmɪneɪt/"
+},
+{
+"word": "donate",
+"pos": "动词",
+"meaning": "捐赠；捐献；捐赠；捐献",
+"example": "He donated thousands of pounds to charity.",
+"ipaUs": "/ˈdəʊneɪt/",
+"ipaUk": "/dəʊˈneɪt/"
+},
+{
+"word": "doubt",
+"pos": "动词",
+"meaning": "怀疑；不信；恐怕；拿不准",
+"example": "There seems no reason to doubt her story.",
+"ipaUs": "/daʊt/",
+"ipaUk": "/daʊt/"
+},
+{
+"word": "downwards",
+"pos": "副词",
+"meaning": "downwards",
+"example": "She was lying face downwards on the grass.",
+"ipaUs": "/ˈdaʊnwərdz/",
+"ipaUk": "/ˈdaʊnwədz/"
+},
+{
+"word": "dozen",
+"pos": "名词",
+"meaning": "十二个，一打",
+"example": "Give me a dozen",
+"ipaUs": "/ˈdʌzn/",
+"ipaUk": "/ˈdʌzn/"
+},
+{
+"word": "draft",
+"pos": "动词",
+"meaning": "起草；制定；征募；拟稿；绘样；作草图",
+"example": "I'll draft a letter for you.",
+"ipaUs": "/dræft/",
+"ipaUk": "/drɑːft/"
+},
+{
+"word": "earthquake",
+"pos": "名词",
+"meaning": "地震；大动荡",
+"example": "a devastating/massive/powerful earthquake",
+"ipaUs": "/ˈɜːrθkweɪk/",
+"ipaUk": "/ˈɜːθkweɪk/"
+},
+{
+"word": "economy",
+"pos": "名词",
+"meaning": "经济；节约；理财",
+"example": "The economy is in recession.",
+"ipaUs": "/ɪˈkɑːnəmi/",
+"ipaUk": "/ɪˈkɒnəmi/"
+},
+{
+"word": "edition",
+"pos": "名词",
+"meaning": "版本",
+"example": "a paperback/hardback edition",
+"ipaUs": "/ɪˈdɪʃn/",
+"ipaUk": "/ɪˈdɪʃn/"
+},
+{
+"word": "editor",
+"pos": "名词",
+"meaning": "编者，编辑；社论撰写人；编辑装置",
+"example": "the editor of the Washington Post",
+"ipaUs": "/ˈedɪtər/",
+"ipaUk": "/ˈedɪtə/"
+},
+{
+"word": "educate",
+"pos": "动词",
+"meaning": "教育；培养；训练；教育；训练",
+"example": "She was educated in the US.",
+"ipaUs": "/ˈedʒukeɪt/",
+"ipaUk": "/ˈedʒukeɪt/"
+},
+{
+"word": "effectively",
+"pos": "副词",
+"meaning": "有效地，生效地；有力地；实际上",
+"example": "The company must reduce costs to compete effectively.",
+"ipaUs": "/ɪˈfektɪvli/",
+"ipaUk": "/ɪˈfektɪvli/"
+},
+{
+"word": "effort",
+"pos": "名词",
+"meaning": "努力；成就",
+"example": "The project was a team effort.",
+"ipaUs": "/ˈefərt/",
+"ipaUk": "/ˈefət/"
+},
+{
+"word": "elect",
+"pos": "动词",
+"meaning": "作出选择；进行选举；选举；选择；推选",
+"example": "Voters will elect a new president on 30 March next year.",
+"ipaUs": "/ɪˈlekt/",
+"ipaUk": "/ɪˈlekt/"
+},
+{
+"word": "election",
+"pos": "名词",
+"meaning": "选举；当选；选择权；上帝的选拔",
+"example": "presidential/parliamentary/local elections",
+"ipaUs": "/ɪˈlekʃn/",
+"ipaUk": "/ɪˈlekʃn/"
+},
+{
+"word": "element",
+"pos": "名词",
+"meaning": "元素；要素；原理；成分；自然环境",
+"example": "There are three important elements to consider.",
+"ipaUs": "/ˈelɪmənt/",
+"ipaUk": "/ˈelɪmənt/"
+},
+{
+"word": "elsewhere",
+"pos": "副词",
+"meaning": "在别处；到别处",
+"example": "Dissatisfied customers will look elsewhere.",
+"ipaUs": "/ˌelsˈwer/",
+"ipaUk": "/ˌelsˈweə/"
+},
+{
+"word": "emerge",
+"pos": "动词",
+"meaning": "浮现；摆脱；暴露",
+"example": "The crabs emerge at low tide to look for food.",
+"ipaUs": "/ɪˈmɜːrdʒ/",
+"ipaUk": "/ɪˈmɜːdʒ/"
+},
+{
+"word": "emergency",
+"pos": "名词",
+"meaning": "紧急情况；突发事件；非常时刻",
+"example": "This is a medical emergency needing urgent treatment with antibiotics.",
+"ipaUs": "/ɪˈmɜːrdʒənsi/",
+"ipaUk": "/ɪˈmɜːdʒənsi/"
+},
+{
+"word": "emotion",
+"pos": "名词",
+"meaning": "情感；情绪",
+"example": "to show/express your emotions",
+"ipaUs": "/ɪˈmoʊʃn/",
+"ipaUk": "/ɪˈməʊʃn/"
+},
+{
+"word": "emphasis",
+"pos": "名词",
+"meaning": "重点；强调；加强语气",
+"example": "Since the elections there has been a greater emphasis on education.",
+"ipaUs": "/ˈemfəsɪs/",
+"ipaUk": "/ˈemfəsɪs/"
+},
+{
+"word": "emphasize",
+"pos": "动词",
+"meaning": "强调，着重",
+"example": "His speech emphasized the importance of attracting industry to the town.",
+"ipaUs": "/ˈemfəsaɪz/",
+"ipaUk": "/ˈemfəsaɪz/"
+},
+{
+"word": "employment",
+"pos": "名词",
+"meaning": "使用；职业；雇用",
+"example": "full-time/part-time employment",
+"ipaUs": "/ɪmˈplɔɪmənt/",
+"ipaUk": "/ɪmˈplɔɪmənt/"
+},
+{
+"word": "enable",
+"pos": "动词",
+"meaning": "使能够，使成为可能；授予权利或方法",
+"example": "This new programme will enable older people to study at college.",
+"ipaUs": "/ɪˈneɪbl/",
+"ipaUk": "/ɪˈneɪbl/"
+},
+{
+"word": "encounter",
+"pos": "动词",
+"meaning": "遭遇；偶然相遇；遭遇，邂逅；遇到",
+"example": "We encountered a number of difficulties in the first week.",
+"ipaUs": "/ɪnˈkaʊntər/",
+"ipaUk": "/ɪnˈkaʊntə/"
+},
+{
+"word": "encourage",
+"pos": "动词",
+"meaning": "鼓励，怂恿；激励；支持",
+"example": "We were greatly encouraged by the positive response of the public.",
+"ipaUs": "/ɪnˈkɜːrɪdʒ/",
+"ipaUk": "/ɪnˈkʌrɪdʒ/"
+},
+{
+"word": "enemy",
+"pos": "名词",
+"meaning": "敌人，仇敌；敌军",
+"example": "She didn't have an enemy in the world.",
+"ipaUs": "/ˈenəmi/",
+"ipaUk": "/ˈenəmi/"
+},
+{
+"word": "engage",
+"pos": "动词",
+"meaning": "从事；答应，保证；交战；啮合；吸引，占用；使参加；雇佣；使订婚；预定",
+"example": "It is a movie that engages both the mind and the eye.",
+"ipaUs": "/ɪnˈɡeɪdʒ/",
+"ipaUk": "/ɪnˈɡeɪdʒ/"
+},
+{
+"word": "engineering",
+"pos": "名词",
+"meaning": "工程，工程学",
+"example": "The bridge is a triumph of modern engineering.",
+"ipaUs": "/ˌendʒɪˈnɪrɪŋ/",
+"ipaUk": "/ˌendʒɪˈnɪərɪŋ/"
+},
+{
+"word": "enhance",
+"pos": "动词",
+"meaning": "提高；加强；增加",
+"example": "This is an opportunity to enhance the reputation of the company.",
+"ipaUs": "/ɪnˈhæns/",
+"ipaUk": "/ɪnˈhɑːns/"
+},
+{
+"word": "enquiry",
+"pos": "名词",
+"meaning": "enquiry",
+"example": "a murder enquiry",
+"ipaUs": "/ˈɪnkwəri/",
+"ipaUk": "/ɪnˈkwaɪəri/"
+},
+{
+"word": "ensure",
+"pos": "动词",
+"meaning": "保证，确保；使安全",
+"example": "We are working to ensure the safety of people in the city.",
+"ipaUs": "/ɪnˈʃʊr/",
+"ipaUk": "/ɪnˈʃʊə/"
+},
+{
+"word": "entertain",
+"pos": "动词",
+"meaning": "娱乐；招待；怀抱；容纳；款待",
+"example": "The aim of the series is both to entertain and inform.",
+"ipaUs": "/ˌentərˈteɪn/",
+"ipaUk": "/ˌentəˈteɪn/"
+},
+{
+"word": "entertainment",
+"pos": "名词",
+"meaning": "娱乐；消遣；款待",
+"example": "radio, television and other forms of entertainment",
+"ipaUs": "/ˌentərˈteɪnmənt/",
+"ipaUk": "/ˌentəˈteɪnmənt/"
+},
+{
+"word": "enthusiasm",
+"pos": "名词",
+"meaning": "热心，热忱，热情",
+"example": "Her voice was full of enthusiasm.",
+"ipaUs": "/ɪnˈθuːziæzəm/",
+"ipaUk": "/ɪnˈθjuːziæzəm/"
+},
+{
+"word": "entirely",
+"pos": "副词",
+"meaning": "完全地，彻底地",
+"example": "The experience was entirely new to me.",
+"ipaUs": "/ɪnˈtaɪərli/",
+"ipaUk": "/ɪnˈtaɪəli/"
+},
+{
+"word": "entrance",
+"pos": "名词",
+"meaning": "入口；进入",
+"example": "the front/back/side entrance of the house",
+"ipaUs": "/ˈentrəns/",
+"ipaUk": "/ˈentrəns/"
+},
+{
+"word": "entry",
+"pos": "名词",
+"meaning": "进入；入口；条目；登记；报关手续；对土地的侵占",
+"example": "She made her entry to the sound of thunderous applause.",
+"ipaUs": "/ˈentri/",
+"ipaUk": "/ˈentri/"
+},
+{
+"word": "episode",
+"pos": "名词",
+"meaning": "插曲；一段情节；插话；有趣的事件",
+"example": "The next episode has not yet been filmed.",
+"ipaUs": "/ˈepɪsoʊd/",
+"ipaUk": "/ˈepɪsəʊd/"
+},
+{
+"word": "equal",
+"pos": "动词",
+"meaning": "等于；比得上",
+"example": "2x plus y equals 7 (= 2x+y=7)",
+"ipaUs": "/ˈiːkwəl/",
+"ipaUk": "/ˈiːkwəl/"
+},
+{
+"word": "equally",
+"pos": "副词",
+"meaning": "同样地；相等地，平等地；公平地",
+"example": "Diet and exercise are equally important.",
+"ipaUs": "/ˈiːkwəli/",
+"ipaUk": "/ˈiːkwəli/"
+},
+{
+"word": "escape",
+"pos": "动词",
+"meaning": "逃脱；避开",
+"example": "Two prisoners have escaped.",
+"ipaUs": "/ɪˈskeɪp/",
+"ipaUk": "/ɪˈskeɪp/"
+},
+{
+"word": "establish",
+"pos": "动词",
+"meaning": "植物定植；建立；创办；安置",
+"example": "The committee was established in 1912.",
+"ipaUs": "/ɪˈstæblɪʃ/",
+"ipaUk": "/ɪˈstæblɪʃ/"
+},
+{
+"word": "estate",
+"pos": "名词",
+"meaning": "房地产；财产；身份",
+"example": "She lives in a tower block on an estate in London.",
+"ipaUs": "/ɪˈsteɪt/",
+"ipaUk": "/ɪˈsteɪt/"
+},
+{
+"word": "estimate",
+"pos": "动词",
+"meaning": "估计，估量；判断，评价；估计，估价",
+"example": "estimate something, to estimate the cost/value/number of something",
+"ipaUs": "/ˈestɪmeɪt/",
+"ipaUk": "/ˈestɪmeɪt/"
+},
+{
+"word": "evaluate",
+"pos": "动词",
+"meaning": "评价；估价；求…的值；评价；估价",
+"example": "The trial will evaluate the effectiveness of the different drugs.",
+"ipaUs": "/ɪˈvæljueɪt/",
+"ipaUk": "/ɪˈvæljueɪt/"
+},
+{
+"word": "eventually",
+"pos": "副词",
+"meaning": "最后，终于",
+"example": "Our flight eventually left five hours late.",
+"ipaUs": "/ɪˈventʃuəli/",
+"ipaUk": "/ɪˈventʃuəli/"
+},
+{
+"word": "examination",
+"pos": "名词",
+"meaning": "考试；检查；查问",
+"example": "successful candidates in GCSE examinations",
+"ipaUs": "/ɪɡˌzæmɪˈneɪʃn/",
+"ipaUk": "/ɪɡˌzæmɪˈneɪʃn/"
+},
+{
+"word": "examine",
+"pos": "动词",
+"meaning": "检查；调查；检测；考试；检查；调查",
+"example": "This study sets out to examine in detail the possible effects of climate change.",
+"ipaUs": "/ɪɡˈzæmɪn/",
+"ipaUk": "/ɪɡˈzæmɪn/"
+},
+{
+"word": "excitement",
+"pos": "名词",
+"meaning": "兴奋；刺激；令人兴奋的事物",
+"example": "The news caused great excitement among her friends.",
+"ipaUs": "/ɪkˈsaɪtmənt/",
+"ipaUk": "/ɪkˈsaɪtmənt/"
+},
+{
+"word": "excuse",
+"pos": "动词",
+"meaning": "原谅；为…申辩；给…免去；作为借口；请求宽恕；表示宽恕",
+"example": "Please excuse the mess.",
+"ipaUs": "/ɪkˈskjuːz/",
+"ipaUk": "/ɪkˈskjuːz/"
+},
+{
+"word": "executive",
+"pos": "名词",
+"meaning": "总经理；执行委员会；执行者；经理主管人员",
+"example": "company/corporate/business/industry executives",
+"ipaUs": "/ɪɡˈzekjətɪv/",
+"ipaUk": "/ɪɡˈzekjətɪv/"
+},
+{
+"word": "exhibition",
+"pos": "名词",
+"meaning": "展览，显示；展览会；展览品",
+"example": "Have you seen the Picasso exhibition?",
+"ipaUs": "/ˌeksɪˈbɪʃn/",
+"ipaUk": "/ˌeksɪˈbɪʃn/"
+},
+{
+"word": "existence",
+"pos": "名词",
+"meaning": "存在，实在；生存，生活；存在物，实在物",
+"example": "I was unaware of his existence until today.",
+"ipaUs": "/ɪɡˈzɪstəns/",
+"ipaUk": "/ɪɡˈzɪstəns/"
+},
+{
+"word": "expand",
+"pos": "动词",
+"meaning": "扩张；使膨胀；详述；发展；张开，展开",
+"example": "Metals expand when they are heated.",
+"ipaUs": "/ɪkˈspænd/",
+"ipaUk": "/ɪkˈspænd/"
+},
+{
+"word": "expectation",
+"pos": "名词",
+"meaning": "期待；预期；指望",
+"example": "We are confident in our expectation of a full recovery.",
+"ipaUs": "/ˌekspekˈteɪʃn/",
+"ipaUk": "/ˌekspekˈteɪʃn/"
+},
+{
+"word": "expedition",
+"pos": "名词",
+"meaning": "expedition",
+"example": "Let me give you an example with 'expedition'.",
+"ipaUs": "/ˌekspəˈdɪʃn/",
+"ipaUk": "/ˌekspəˈdɪʃn/"
+},
+{
+"word": "expense",
+"pos": "名词",
+"meaning": "损失，代价；消费；开支",
+"example": "The garden was transformed at great expense.",
+"ipaUs": "/ɪkˈspens/",
+"ipaUk": "/ɪkˈspens/"
+},
+{
+"word": "explode",
+"pos": "动词",
+"meaning": "爆炸，爆发；激增；使爆炸；爆炸；推翻",
+"example": "A second bomb exploded in a crowded market.",
+"ipaUs": "/ɪkˈsploʊd/",
+"ipaUk": "/ɪkˈspləʊd/"
+},
+{
+"word": "exploration",
+"pos": "名词",
+"meaning": "探测；探究；踏勘",
+"example": "Budgets for space exploration have been cut back.",
+"ipaUs": "/ˌekspləˈreɪʃn/",
+"ipaUk": "/ˌekspləˈreɪʃn/"
+},
+{
+"word": "explore",
+"pos": "动词",
+"meaning": "探索；探测；探险；探索；探测；探险",
+"example": "As soon as we arrived on the island we were eager to explore.",
+"ipaUs": "/ɪkˈsplɔːr/",
+"ipaUk": "/ɪkˈsplɔː/"
+},
+{
+"word": "explosion",
+"pos": "名词",
+"meaning": "爆炸；爆发；激增",
+"example": "Let me give you an example with 'explosion'.",
+"ipaUs": "/ɪkˈsploʊʒn/",
+"ipaUk": "/ɪkˈspləʊʒn/"
+},
+{
+"word": "expose",
+"pos": "动词",
+"meaning": "揭露，揭发；使曝光；显示",
+"example": "He smiled suddenly",
+"ipaUs": "/ɪkˈspoʊz/",
+"ipaUk": "/ɪkˈspəʊz/"
+},
+{
+"word": "extend",
+"pos": "动词",
+"meaning": "延伸；扩大；推广；伸出；给予；使竭尽全力；对…估价；延伸；扩大；伸展；使疏开",
+"example": "Let me give you an example with 'extend'.",
+"ipaUs": "/ɪkˈstend/",
+"ipaUk": "/ɪkˈstend/"
+},
+{
+"word": "extent",
+"pos": "名词",
+"meaning": "程度；范围；长度",
+"example": "It is difficult to assess the full extent of the damage.",
+"ipaUs": "/ɪkˈstent/",
+"ipaUk": "/ɪkˈstent/"
+},
+{
+"word": "facility",
+"pos": "名词",
+"meaning": "设施；设备；容易；灵巧",
+"example": "leisure/sports facilities",
+"ipaUs": "/fəˈsɪləti/",
+"ipaUk": "/fəˈsɪləti/"
+},
+{
+"word": "failure",
+"pos": "名词",
+"meaning": "失败；故障；失败者；破产",
+"example": "The success or failure of the plan depends on you.",
+"ipaUs": "/ˈfeɪljər/",
+"ipaUk": "/ˈfeɪljə/"
+},
+{
+"word": "faith",
+"pos": "名词",
+"meaning": "信仰；信念；信任；忠实",
+"example": "If the company can retain its customers' faith",
+"ipaUs": "/feɪθ/",
+"ipaUk": "/feɪθ/"
+},
+{
+"word": "fancy",
+"pos": "动词",
+"meaning": "想象；喜爱；设想；自负；幻想；想象",
+"example": "Fancy a drink?",
+"ipaUs": "/ˈfænsi/",
+"ipaUk": "/ˈfænsi/"
+},
+{
+"word": "fasten",
+"pos": "动词",
+"meaning": "使固定；集中于；扎牢；强加于；扣紧；抓住；集中注意力",
+"example": "Fasten your seat belts",
+"ipaUs": "/ˈfæsn/",
+"ipaUk": "/ˈfɑːsn/"
+},
+{
+"word": "fault",
+"pos": "名词",
+"meaning": "故障；断层；错误；缺点；毛病；（网球等）发球失误",
+"example": "Why should I say sorry when it's not my fault?",
+"ipaUs": "/fɔːlt/",
+"ipaUk": "/fɔːlt/"
+},
+{
+"word": "favour",
+"pos": "名词",
+"meaning": "favour",
+"example": "Could you do me a favour and pick up Sam from school today?",
+"ipaUs": "/ˈfeɪvər/",
+"ipaUk": "/ˈfeɪvə/"
+},
+{
+"word": "feather",
+"pos": "名词",
+"meaning": "羽毛",
+"example": "a peacock feather",
+"ipaUs": "/ˈfeðər/",
+"ipaUk": "/ˈfeðə/"
+},
+{
+"word": "fence",
+"pos": "名词",
+"meaning": "栅栏；围墙；剑术",
+"example": "The two women chatted over the garden fence.",
+"ipaUs": "/fens/",
+"ipaUk": "/fens/"
+},
+{
+"word": "fighting",
+"pos": "名词",
+"meaning": "战斗，搏斗",
+"example": "Fighting broke out in three districts of the city last night.",
+"ipaUs": "/ˈfaɪtɪŋ/",
+"ipaUk": "/ˈfaɪtɪŋ/"
+},
+{
+"word": "finding",
+"pos": "名词",
+"meaning": "发现；裁决；发现物",
+"example": "Our research findings indicate that pregnant women benefit from this treatment.",
+"ipaUs": "/ˈfaɪndɪŋ/",
+"ipaUk": "/ˈfaɪndɪŋ/"
+},
+{
+"word": "fitness",
+"pos": "名词",
+"meaning": "健康；适当；适合性",
+"example": "a magazine on health and fitness",
+"ipaUs": "/ˈfɪtnəs/",
+"ipaUk": "/ˈfɪtnəs/"
+},
+{
+"word": "flame",
+"pos": "名词",
+"meaning": "火焰；热情；光辉",
+"example": "the tiny yellow flame of a match",
+"ipaUs": "/fleɪm/",
+"ipaUk": "/fleɪm/"
+},
+{
+"word": "flash",
+"pos": "动词",
+"meaning": "使闪光；反射；闪光，闪现；反射",
+"example": "Lightning flashed in the distance.",
+"ipaUs": "/flæʃ/",
+"ipaUk": "/flæʃ/"
+},
+{
+"word": "float",
+"pos": "动词",
+"meaning": "浮动；飘动，散播；摇摆；付诸实施；使漂浮；实行",
+"example": "A group of swans floated by.",
+"ipaUs": "/floʊt/",
+"ipaUk": "/fləʊt/"
+},
+{
+"word": "flood",
+"pos": "动词",
+"meaning": "淹没；充满；溢出；涌出；涌进；为水淹没",
+"example": "The cellar floods whenever it rains heavily.",
+"ipaUs": "/flʌd/",
+"ipaUk": "/flʌd/"
+},
+{
+"word": "flour",
+"pos": "名词",
+"meaning": "面粉；粉状物质",
+"example": "Sift the flour and salt into a bowl.",
+"ipaUs": "/ˈflaʊər/",
+"ipaUk": "/ˈflaʊə/"
+},
+{
+"word": "force",
+"pos": "动词",
+"meaning": "促使，推动；强迫；强加",
+"example": "The President was forced into resigning.",
+"ipaUs": "/fɔːrs/",
+"ipaUk": "/fɔːs/"
+},
+{
+"word": "forever",
+"pos": "副词",
+"meaning": "永远；不断地；常常",
+"example": "I'll love you forever!",
+"ipaUs": "/fərˈevər/",
+"ipaUk": "/fərˈevə/"
+},
+{
+"word": "forgive",
+"pos": "动词",
+"meaning": "原谅；免除（债务、义务等）；表示原谅",
+"example": "Can you ever forgive me?",
+"ipaUs": "/fərˈɡɪv/",
+"ipaUk": "/fəˈɡɪv/"
+},
+{
+"word": "fortune",
+"pos": "名词",
+"meaning": "财富；命运；运气",
+"example": "He made a fortune in real estate.",
+"ipaUs": "/ˈfɔːrtʃən/",
+"ipaUk": "/ˈfɔːtʃuːn/"
+},
+{
+"word": "found",
+"pos": "动词",
+"meaning": "找到（find的过去分词）；创立，建立；创办",
+"example": "Let me give you an example with 'found'.",
+"ipaUs": "/faʊnd/",
+"ipaUk": "/faʊnd/"
+},
+{
+"word": "frame",
+"pos": "动词",
+"meaning": "设计；建造；陷害；使…适合；有成功希望",
+"example": "The photograph had been framed.",
+"ipaUs": "/freɪm/",
+"ipaUk": "/freɪm/"
+},
+{
+"word": "freedom",
+"pos": "名词",
+"meaning": "自由，自主；直率",
+"example": "to defend/protect academic freedom",
+"ipaUs": "/ˈfriːdəm/",
+"ipaUk": "/ˈfriːdəm/"
+},
+{
+"word": "freeze",
+"pos": "动词",
+"meaning": "使…冻住；使…结冰；冻结；冷冻；僵硬",
+"example": "Water freezes at 0°C.",
+"ipaUs": "/friːz/",
+"ipaUk": "/friːz/"
+},
+{
+"word": "frequency",
+"pos": "名词",
+"meaning": "频率；频繁",
+"example": "Fatal road accidents have decreased in frequency over recent years.",
+"ipaUs": "/ˈfriːkwənsi/",
+"ipaUk": "/ˈfriːkwənsi/"
+},
+{
+"word": "frequently",
+"pos": "副词",
+"meaning": "频繁地，经常地；时常，屡次",
+"example": "Buses run frequently between the city and the airport.",
+"ipaUs": "/ˈfriːkwəntli/",
+"ipaUk": "/ˈfriːkwəntli/"
+},
+{
+"word": "frighten",
+"pos": "动词",
+"meaning": "使惊吓；吓唬…；害怕，惊恐",
+"example": "I didn't mean to frighten you.",
+"ipaUs": "/ˈfraɪtn/",
+"ipaUk": "/ˈfraɪtn/"
+},
+{
+"word": "function",
+"pos": "名词",
+"meaning": "功能；函数；职责；盛大的集会",
+"example": "The club serves a useful function as a meeting place.",
+"ipaUs": "/ˈfʌŋkʃn/",
+"ipaUk": "/ˈfʌŋkʃn/"
+},
+{
+"word": "funding",
+"pos": "名词",
+"meaning": "提供资金；用发行长期债券的方法来收回短期债券",
+"example": "federal/state funding",
+"ipaUs": "/ˈfʌndɪŋ/",
+"ipaUk": "/ˈfʌndɪŋ/"
+},
+{
+"word": "furthermore",
+"pos": "副词",
+"meaning": "此外；而且",
+"example": "He said he had not discussed the matter with her. Furthermore",
+"ipaUs": "/ˌfɜːrðərˈmɔːr/",
+"ipaUk": "/ˌfɜːðəˈmɔː/"
+},
+{
+"word": "garage",
+"pos": "名词",
+"meaning": "车库；汽车修理厂；飞机库",
+"example": "a double garage (= one for two cars)",
+"ipaUs": "/ɡəˈrɑːʒ/",
+"ipaUk": "/ˈɡærɑːʒ/"
+},
+{
+"word": "gather",
+"pos": "动词",
+"meaning": "收集；收割；使…聚集；使…皱起；聚集；化脓；皱起",
+"example": "A crowd soon gathered.",
+"ipaUs": "/ˈɡæðər/",
+"ipaUk": "/ˈɡæðə/"
+},
+{
+"word": "generally",
+"pos": "副词",
+"meaning": "通常；普遍地，一般地",
+"example": "The initiative was generally considered a success.",
+"ipaUs": "/ˈdʒenrəli/",
+"ipaUk": "/ˈdʒenrəli/"
+},
+{
+"word": "generate",
+"pos": "动词",
+"meaning": "使形成；发生；生殖；产生物理反应",
+"example": "The wind turbines are used to generate electricity.",
+"ipaUs": "/ˈdʒenəreɪt/",
+"ipaUk": "/ˈdʒenəreɪt/"
+},
+{
+"word": "generation",
+"pos": "名词",
+"meaning": "一代；产生；一代人；生殖",
+"example": "the younger/older generation",
+"ipaUs": "/ˌdʒenəˈreɪʃn/",
+"ipaUk": "/ˌdʒenəˈreɪʃn/"
+},
+{
+"word": "genre",
+"pos": "名词",
+"meaning": "类型；种类；体裁；样式；流派；风俗画",
+"example": "literary/musical genres",
+"ipaUs": "/ˈʒɑːnrə/",
+"ipaUk": "/ˈʒɒ̃rə/"
+},
+{
+"word": "gentleman",
+"pos": "名词",
+"meaning": "先生；绅士；有身份的人",
+"example": "You acted like a true gentleman.",
+"ipaUs": "/ˈdʒentlmən/",
+"ipaUk": "/ˈdʒentlmən/"
+},
+{
+"word": "ghost",
+"pos": "名词",
+"meaning": "鬼，幽灵",
+"example": "Do you believe in ghosts (= believe that they exist)?",
+"ipaUs": "/ɡoʊst/",
+"ipaUk": "/ɡəʊst/"
+},
+{
+"word": "giant",
+"pos": "名词",
+"meaning": "巨人；伟人；巨大的动物",
+"example": "tales of giants and ogres",
+"ipaUs": "/ˈdʒaɪənt/",
+"ipaUk": "/ˈdʒaɪənt/"
+},
+{
+"word": "glove",
+"pos": "名词",
+"meaning": "手套",
+"example": "a pair of gloves",
+"ipaUs": "/ɡlʌv/",
+"ipaUk": "/ɡlʌv/"
+},
+{
+"word": "goods",
+"pos": "名词",
+"meaning": "商品；动产；合意的人；真本领",
+"example": "Let me give you an example with 'goods'.",
+"ipaUs": "/ɡʊdz/",
+"ipaUk": "/ɡʊdz/"
+},
+{
+"word": "govern",
+"pos": "动词",
+"meaning": "管理；支配；统治；控制；居支配地位；进行统治",
+"example": "The country is governed by elected representatives of the people.",
+"ipaUs": "/ˈɡʌvərn/",
+"ipaUk": "/ˈɡʌvn/"
+},
+{
+"word": "grade",
+"pos": "名词",
+"meaning": "年级；等级；成绩；级别；阶段",
+"example": "She got good grades in her exams.",
+"ipaUs": "/ɡreɪd/",
+"ipaUk": "/ɡreɪd/"
+},
+{
+"word": "gradually",
+"pos": "副词",
+"meaning": "逐步地；渐渐地",
+"example": "to gradually increase/decrease",
+"ipaUs": "/ˈɡrædʒuəli/",
+"ipaUk": "/ˈɡrædʒuəli/"
+},
+{
+"word": "graduate",
+"pos": "动词",
+"meaning": "授予…学位；分等级；标上刻度；毕业；渐变",
+"example": "She taught in France after she graduated.",
+"ipaUs": "/ˈɡrædʒueɪt/",
+"ipaUk": "/ˈɡrædʒueɪt/"
+},
+{
+"word": "grain",
+"pos": "名词",
+"meaning": "粮食；颗粒；谷物；纹理",
+"example": "Russia sold 12 million tons of grain abroad last year.",
+"ipaUs": "/ɡreɪn/",
+"ipaUk": "/ɡreɪn/"
+},
+{
+"word": "grant",
+"pos": "动词",
+"meaning": "授予；允许；承认；同意",
+"example": "My request was granted.",
+"ipaUs": "/ɡrænt/",
+"ipaUk": "/ɡrɑːnt/"
+},
+{
+"word": "growth",
+"pos": "名词",
+"meaning": "增长；发展；生长；种植",
+"example": "Lack of water will stunt the plant's growth.",
+"ipaUs": "/ɡroʊθ/",
+"ipaUk": "/ɡrəʊθ/"
+},
+{
+"word": "guarantee",
+"pos": "动词",
+"meaning": "保证；担保",
+"example": "Basic human rights",
+"ipaUs": "/ˌɡærənˈtiː/",
+"ipaUk": "/ˌɡærənˈtiː/"
+},
+{
+"word": "guard",
+"pos": "动词",
+"meaning": "警惕；保卫；监视",
+"example": "Armed officers guarded the entrance.",
+"ipaUs": "/ɡɑːrd/",
+"ipaUk": "/ɡɑːd/"
+},
+{
+"word": "handle",
+"pos": "动词",
+"meaning": "处理；操作；运用；买卖；触摸；搬运；易于操纵",
+"example": "A new man was appointed to handle the crisis.",
+"ipaUs": "/ˈhændl/",
+"ipaUk": "/ˈhændl/"
+},
+{
+"word": "happiness",
+"pos": "名词",
+"meaning": "幸福",
+"example": "to find true happiness",
+"ipaUs": "/ˈhæpinəs/",
+"ipaUk": "/ˈhæpinəs/"
+},
+{
+"word": "headline",
+"pos": "名词",
+"meaning": "大标题；内容提要；栏外标题；头版头条新闻",
+"example": "a newspaper headline",
+"ipaUs": "/ˈhedlaɪn/",
+"ipaUk": "/ˈhedlaɪn/"
+},
+{
+"word": "hearing",
+"pos": "名词",
+"meaning": "听力；审讯，听讯",
+"example": "Her hearing is poor.",
+"ipaUs": "/ˈhɪrɪŋ/",
+"ipaUk": "/ˈhɪərɪŋ/"
+},
+{
+"word": "heating",
+"pos": "名词",
+"meaning": "加热；供暖；暖气设备",
+"example": "to put/turn the heating on",
+"ipaUs": "/ˈhiːtɪŋ/",
+"ipaUk": "/ˈhiːtɪŋ/"
+},
+{
+"word": "heaven",
+"pos": "名词",
+"meaning": "天堂；天空；极乐",
+"example": "the kingdom of heaven",
+"ipaUs": "/ˈhevn/",
+"ipaUk": "/ˈhevn/"
+},
+{
+"word": "heavily",
+"pos": "副词",
+"meaning": "沉重地；猛烈地；沉闷地",
+"example": "It was raining heavily.",
+"ipaUs": "/ˈhevɪli/",
+"ipaUk": "/ˈhevɪli/"
+},
+{
+"word": "helicopter",
+"pos": "名词",
+"meaning": "直升飞机",
+"example": "a police/rescue helicopter",
+"ipaUs": "/ˈhelɪkɑːptər/",
+"ipaUk": "/ˈhelɪkɒptə/"
+},
+{
+"word": "hesitate",
+"pos": "动词",
+"meaning": "踌躇，犹豫；有疑虑，不愿意；踌躇，犹豫；不愿",
+"example": "She hesitated before replying.",
+"ipaUs": "/ˈhezɪteɪt/",
+"ipaUk": "/ˈhezɪteɪt/"
+},
+{
+"word": "highlight",
+"pos": "动词",
+"meaning": "突出；强调；使显著；加亮",
+"example": "The report highlighted the importance of exercise to maintain a healthy body.",
+"ipaUs": "/ˈhaɪlaɪt/",
+"ipaUk": "/ˈhaɪlaɪt/"
+},
+{
+"word": "honour",
+"pos": "动词",
+"meaning": "honour",
+"example": "honour somebody/something, our honoured guests",
+"ipaUs": "/ˈɑːnər/",
+"ipaUk": "/ˈɒnə/"
+},
+{
+"word": "horror",
+"pos": "名词",
+"meaning": "惊骇；惨状；极端厌恶；令人恐怖的事物",
+"example": "The thought of being left alone filled her with horror.",
+"ipaUs": "/ˈhɔːrər/",
+"ipaUk": "/ˈhɒrə/"
+},
+{
+"word": "household",
+"pos": "名词",
+"meaning": "全家人，一家人；(包括佣工在内的)家庭，户",
+"example": "Most households now own at least one car.",
+"ipaUs": "/ˈhaʊshoʊld/",
+"ipaUk": "/ˈhaʊshəʊld/"
+},
+{
+"word": "housing",
+"pos": "名词",
+"meaning": "房屋；住房供给；外壳；遮盖物；机器等的防护外壳或外罩",
+"example": "rental/student housing",
+"ipaUs": "/ˈhaʊzɪŋ/",
+"ipaUk": "/ˈhaʊzɪŋ/"
+},
+{
+"word": "humour",
+"pos": "名词",
+"meaning": "humour",
+"example": "It was a story full of gentle humour.",
+"ipaUs": "/ˈhjuːmər/",
+"ipaUk": "/ˈhjuːmə/"
+},
+{
+"word": "hunting",
+"pos": "名词",
+"meaning": "打猎；追逐；搜索",
+"example": "He goes hunting every weekend.",
+"ipaUs": "/ˈhʌntɪŋ/",
+"ipaUk": "/ˈhʌntɪŋ/"
+},
+{
+"word": "hurricane",
+"pos": "名词",
+"meaning": "飓风，暴风",
+"example": "A powerful hurricane hit the Florida coast.",
+"ipaUs": "/ˈhɜːrəkeɪn/",
+"ipaUk": "/ˈhʌrɪkən/"
+},
+{
+"word": "hurry",
+"pos": "动词",
+"meaning": "仓促（做某事）；催促；（朝某方向）迅速移动；迅速处理",
+"example": "You'll have to hurry if you want to catch that train.",
+"ipaUs": "/ˈhɜːri/",
+"ipaUk": "/ˈhʌri/"
+},
+{
+"word": "identity",
+"pos": "名词",
+"meaning": "身份；同一性，一致；特性；恒等式",
+"example": "The police are trying to discover the identity of the killer.",
+"ipaUs": "/aɪˈdentəti/",
+"ipaUk": "/aɪˈdentəti/"
+},
+{
+"word": "ignore",
+"pos": "动词",
+"meaning": "驳回诉讼；忽视；不理睬",
+"example": "He ignored all the ‘No Smoking’ signs and lit up a cigarette.",
+"ipaUs": "/ɪɡˈnɔːr/",
+"ipaUk": "/ɪɡˈnɔː/"
+},
+{
+"word": "illustrate",
+"pos": "动词",
+"meaning": "举例；阐明，举例说明；图解",
+"example": "She illustrated her own books.",
+"ipaUs": "/ˈɪləstreɪt/",
+"ipaUk": "/ˈɪləstreɪt/"
+},
+{
+"word": "illustration",
+"pos": "名词",
+"meaning": "说明；插图；例证；图解",
+"example": "50 full-colour illustrations",
+"ipaUs": "/ˌɪləˈstreɪʃn/",
+"ipaUk": "/ˌɪləˈstreɪʃn/"
+},
+{
+"word": "imagination",
+"pos": "名词",
+"meaning": "想象力；空想；幻想物",
+"example": "a vivid/fertile imagination",
+"ipaUs": "/ɪˌmædʒɪˈneɪʃn/",
+"ipaUk": "/ɪˌmædʒɪˈneɪʃn/"
+},
+{
+"word": "immigrant",
+"pos": "名词",
+"meaning": "移民，侨民",
+"example": "immigrant from…, immigrants from other European countries",
+"ipaUs": "/ˈɪmɪɡrənt/",
+"ipaUk": "/ˈɪmɪɡrənt/"
+},
+{
+"word": "impact",
+"pos": "动词",
+"meaning": "影响；撞击；冲突；压紧（on，upon，with）；挤入，压紧；撞击；对…产生影响",
+"example": "Her father's death impacted greatly on her childhood years.",
+"ipaUs": "/ɪmˈpækt/",
+"ipaUk": "/ɪmˈpækt/"
+},
+{
+"word": "imply",
+"pos": "动词",
+"meaning": "意味；暗示；隐含",
+"example": "Are you implying (that) I am wrong?",
+"ipaUs": "/ɪmˈplaɪ/",
+"ipaUk": "/ɪmˈplaɪ/"
+},
+{
+"word": "impose",
+"pos": "动词",
+"meaning": "强加；征税；以…欺骗；利用；欺骗；施加影响",
+"example": "The UN Security Council imposed sanctions in 1992.",
+"ipaUs": "/ɪmˈpoʊz/",
+"ipaUk": "/ɪmˈpəʊz/"
+},
+{
+"word": "impress",
+"pos": "动词",
+"meaning": "给人印象；盖印；强征；传送；给予某人深刻印象",
+"example": "We interviewed a number of candidates but none of them impressed us.",
+"ipaUs": "/ɪmˈpres/",
+"ipaUk": "/ɪmˈpres/"
+},
+{
+"word": "impression",
+"pos": "名词",
+"meaning": "印象；效果，影响",
+"example": "My first impression of him was favourable.",
+"ipaUs": "/ɪmˈpreʃn/",
+"ipaUk": "/ɪmˈpreʃn/"
+},
+{
+"word": "improvement",
+"pos": "名词",
+"meaning": "改进，改善；提高",
+"example": "The economy has shown significant improvement over the past 9 months.",
+"ipaUs": "/ɪmˈpruːvmənt/",
+"ipaUk": "/ɪmˈpruːvmənt/"
+},
+{
+"word": "income",
+"pos": "名词",
+"meaning": "收入，收益；所得",
+"example": "Average household income fell slightly.",
+"ipaUs": "/ˈɪnkʌm/",
+"ipaUk": "/ˈɪnkʌm/"
+},
+{
+"word": "increasingly",
+"pos": "副词",
+"meaning": "越来越多地；渐增地",
+"example": "Tourism is playing an increasingly important role in the region's economy",
+"ipaUs": "/ɪnˈkriːsɪŋli/",
+"ipaUk": "/ɪnˈkriːsɪŋli/"
+},
+{
+"word": "incredibly",
+"pos": "副词",
+"meaning": "难以置信地；非常地",
+"example": "It was all incredibly difficult.",
+"ipaUs": "/ɪnˈkredəbli/",
+"ipaUk": "/ɪnˈkredəbli/"
+},
+{
+"word": "indicate",
+"pos": "动词",
+"meaning": "表明；指出；预示；象征",
+"example": "Initial tests indicate the presence of oxygen.",
+"ipaUs": "/ˈɪndɪkeɪt/",
+"ipaUk": "/ˈɪndɪkeɪt/"
+},
+{
+"word": "indoors",
+"pos": "副词",
+"meaning": "在室内，在户内",
+"example": "I prefer to stay indoors in this really hot weather.",
+"ipaUs": "/ˌɪnˈdɔːrz/",
+"ipaUk": "/ˌɪnˈdɔːz/"
+},
+{
+"word": "infection",
+"pos": "名词",
+"meaning": "感染；传染；影响；传染病",
+"example": "to cause/prevent infection",
+"ipaUs": "/ɪnˈfekʃn/",
+"ipaUk": "/ɪnˈfekʃn/"
+},
+{
+"word": "influence",
+"pos": "动词",
+"meaning": "影响；改变",
+"example": "His writings have influenced the lives of millions.",
+"ipaUs": "/ˈɪnfluəns/",
+"ipaUk": "/ˈɪnfluəns/"
+},
+{
+"word": "ingredient",
+"pos": "名词",
+"meaning": "原料；要素；组成部分",
+"example": "Mix all the ingredients in a bowl.",
+"ipaUs": "/ɪnˈɡriːdiənt/",
+"ipaUk": "/ɪnˈɡriːdiənt/"
+},
+{
+"word": "initially",
+"pos": "副词",
+"meaning": "最初，首先；开头",
+"example": "Initially, the system worked well.",
+"ipaUs": "/ɪˈnɪʃəli/",
+"ipaUk": "/ɪˈnɪʃəli/"
+},
+{
+"word": "initiative",
+"pos": "名词",
+"meaning": "主动权；首创精神",
+"example": "a United Nations peace initiative",
+"ipaUs": "/ɪˈnɪʃətɪv/",
+"ipaUk": "/ɪˈnɪʃətɪv/"
+},
+{
+"word": "injure",
+"pos": "动词",
+"meaning": "伤害，损害",
+"example": "He injured his knee playing hockey.",
+"ipaUs": "/ˈɪndʒər/",
+"ipaUk": "/ˈɪndʒə/"
+},
+{
+"word": "insight",
+"pos": "名词",
+"meaning": "洞察力；洞悉",
+"example": "There are many valuable insights in her book.",
+"ipaUs": "/ˈɪnsaɪt/",
+"ipaUk": "/ˈɪnsaɪt/"
+},
+{
+"word": "insist",
+"pos": "动词",
+"meaning": "坚持，强调；坚持，强调",
+"example": "I didn't really want to go but he insisted.",
+"ipaUs": "/ɪnˈsɪst/",
+"ipaUk": "/ɪnˈsɪst/"
+},
+{
+"word": "inspire",
+"pos": "动词",
+"meaning": "激发；鼓舞；启示；产生；使生灵感",
+"example": "The actors' enthusiasm inspired the kids.",
+"ipaUs": "/ɪnˈspaɪər/",
+"ipaUk": "/ɪnˈspaɪə/"
+},
+{
+"word": "install",
+"pos": "动词",
+"meaning": "安装；任命；安顿",
+"example": "They're planning to install a new drainage system.",
+"ipaUs": "/ɪnˈstɔːl/",
+"ipaUk": "/ɪnˈstɔːl/"
+},
+{
+"word": "instance",
+"pos": "名词",
+"meaning": "实例；情况；建议",
+"example": "The report highlights a number of instances of injustice.",
+"ipaUs": "/ˈɪnstəns/",
+"ipaUk": "/ˈɪnstəns/"
+},
+{
+"word": "institute",
+"pos": "名词",
+"meaning": "学会，协会；学院",
+"example": "The report was compiled by Germany's five leading economic research institutes.",
+"ipaUs": "/ˈɪnstɪtuːt/",
+"ipaUk": "/ˈɪnstɪtjuːt/"
+},
+{
+"word": "institution",
+"pos": "名词",
+"meaning": "制度；建立；（社会或宗教等）公共机构；习俗",
+"example": "The deal is backed by one of the country's largest financial institutions.",
+"ipaUs": "/ˌɪnstɪˈtuːʃn/",
+"ipaUk": "/ˌɪnstɪˈtjuːʃn/"
+},
+{
+"word": "insurance",
+"pos": "名词",
+"meaning": "保险；保险费；保险契约；赔偿金",
+"example": "health/medical insurance",
+"ipaUs": "/ɪnˈʃʊrəns/",
+"ipaUk": "/ɪnˈʃʊərəns/"
+},
+{
+"word": "intelligence",
+"pos": "名词",
+"meaning": "智力；情报工作；情报机关；理解力；才智，智慧；天分",
+"example": "a person of high/average/low intelligence",
+"ipaUs": "/ɪnˈtelɪdʒəns/",
+"ipaUk": "/ɪnˈtelɪdʒəns/"
+},
+{
+"word": "intend",
+"pos": "动词",
+"meaning": "有打算；打算；想要；意指",
+"example": "We finished later than we had intended.",
+"ipaUs": "/ɪnˈtend/",
+"ipaUk": "/ɪnˈtend/"
+},
+{
+"word": "intention",
+"pos": "名词",
+"meaning": "意图；目的；意向；愈合",
+"example": "I have no intention of going to the wedding.",
+"ipaUs": "/ɪnˈtenʃn/",
+"ipaUk": "/ɪnˈtenʃn/"
+},
+{
+"word": "interpret",
+"pos": "动词",
+"meaning": "解释；翻译；说明；口译",
+"example": "The students were asked to interpret the poem.",
+"ipaUs": "/ɪnˈtɜːrprət/",
+"ipaUk": "/ɪnˈtɜːprət/"
+},
+{
+"word": "interrupt",
+"pos": "动词",
+"meaning": "中断；打断；插嘴；妨碍；打断；打扰",
+"example": "Sorry to interrupt",
+"ipaUs": "/ˌɪntəˈrʌpt/",
+"ipaUk": "/ˌɪntəˈrʌpt/"
+},
+{
+"word": "invest",
+"pos": "动词",
+"meaning": "投资，入股；花钱买；投资；覆盖；耗费；授予；包围",
+"example": "Now is a good time to invest.",
+"ipaUs": "/ɪnˈvest/",
+"ipaUk": "/ɪnˈvest/"
+},
+{
+"word": "investigate",
+"pos": "动词",
+"meaning": "调查；研究",
+"example": "The FBI has been called in to investigate.",
+"ipaUs": "/ɪnˈvestɪɡeɪt/",
+"ipaUk": "/ɪnˈvestɪɡeɪt/"
+},
+{
+"word": "investigation",
+"pos": "名词",
+"meaning": "调查；调查研究",
+"example": "Let me give you an example with 'investigation'.",
+"ipaUs": "/ɪnˌvestɪˈɡeɪʃn/",
+"ipaUk": "/ɪnˌvestɪˈɡeɪʃn/"
+},
+{
+"word": "investment",
+"pos": "名词",
+"meaning": "投资；投入；封锁",
+"example": "foreign/private investment",
+"ipaUs": "/ɪnˈvestmənt/",
+"ipaUk": "/ɪnˈvestmənt/"
+},
+{
+"word": "issue",
+"pos": "名词",
+"meaning": "问题；流出；期号；发行物",
+"example": "a key/major issue",
+"ipaUs": "/ˈɪʃuː/",
+"ipaUk": "/ˈɪʃuː/"
+},
+{
+"word": "journal",
+"pos": "名词",
+"meaning": "日报，杂志；日记；分类账",
+"example": "a scientific/an academic journal",
+"ipaUs": "/ˈdʒɜːrnl/",
+"ipaUk": "/ˈdʒɜːnl/"
+},
+{
+"word": "judge",
+"pos": "动词",
+"meaning": "判断；审判；审判；判决",
+"example": "As far as I can judge",
+"ipaUs": "/dʒʌdʒ/",
+"ipaUk": "/dʒʌdʒ/"
+},
+{
+"word": "judgement",
+"pos": "名词",
+"meaning": "judgement",
+"example": "Let me give you an example with 'judgement'.",
+"ipaUs": "/ˈdʒʌdʒmənt/",
+"ipaUk": "/ˈdʒʌdʒmənt/"
+},
+{
+"word": "justice",
+"pos": "名词",
+"meaning": "司法，法律制裁；正义；法官，审判员",
+"example": "She spent her life fighting for social justice and equality for women.",
+"ipaUs": "/ˈdʒʌstɪs/",
+"ipaUk": "/ˈdʒʌstɪs/"
+},
+{
+"word": "justify",
+"pos": "动词",
+"meaning": "证明合法；整理版面；证明…是正当的；替…辩护",
+"example": "How can they justify paying such huge salaries?",
+"ipaUs": "/ˈdʒʌstɪfaɪ/",
+"ipaUk": "/ˈdʒʌstɪfaɪ/"
+},
+{
+"word": "keyboard",
+"pos": "名词",
+"meaning": "键盘",
+"example": "The program locks the keyboard until a password is given.",
+"ipaUs": "/ˈkiːbɔːrd/",
+"ipaUk": "/ˈkiːbɔːd/"
+},
+{
+"word": "killing",
+"pos": "名词",
+"meaning": "杀戮；谋杀；猎获物",
+"example": "Their leader condemned the torture and killing of innocent civilians.",
+"ipaUs": "/ˈkɪlɪŋ/",
+"ipaUk": "/ˈkɪlɪŋ/"
+},
+{
+"word": "label",
+"pos": "动词",
+"meaning": "标注；贴标签于",
+"example": "Make sure that your luggage is clearly labelled.",
+"ipaUs": "/ˈleɪbl/",
+"ipaUk": "/ˈleɪbl/"
+},
+{
+"word": "laboratory",
+"pos": "名词",
+"meaning": "实验室，研究室",
+"example": "a clinical/research laboratory",
+"ipaUs": "/ˈlæbrətɔːri/",
+"ipaUk": "/ləˈbɒrətri/"
+},
+{
+"word": "labour",
+"pos": "名词",
+"meaning": "labour",
+"example": "manual labour (= work using your hands)",
+"ipaUs": "/ˈleɪbər/",
+"ipaUk": "/ˈleɪbə/"
+},
+{
+"word": "landscape",
+"pos": "名词",
+"meaning": "风景；风景画；景色；山水画；乡村风景画；地形；（文件的）横向打印格式",
+"example": "the woods and fields that are typical features of the English landscape",
+"ipaUs": "/ˈlændskeɪp/",
+"ipaUk": "/ˈlændskeɪp/"
+},
+{
+"word": "largely",
+"pos": "副词",
+"meaning": "主要地；大部分；大量地",
+"example": "The manager was largely responsible for the team’s victory.",
+"ipaUs": "/ˈlɑːrdʒli/",
+"ipaUk": "/ˈlɑːdʒli/"
+},
+{
+"word": "launch",
+"pos": "动词",
+"meaning": "发射（导弹、火箭等）；发起，发动；使…下水；开始；下水；起飞",
+"example": "The government recently launched a national road safety campaign.",
+"ipaUs": "/lɔːntʃ/",
+"ipaUk": "/lɔːntʃ/"
+},
+{
+"word": "layer",
+"pos": "名词",
+"meaning": "层，层次；膜；压条；放置者，计划者",
+"example": "A thin layer of dust covered everything.",
+"ipaUs": "/ˈleɪər/",
+"ipaUk": "/ˈleɪə/"
+},
+{
+"word": "league",
+"pos": "名词",
+"meaning": "联盟；社团；范畴",
+"example": "Castleford have led the league for most of the season.",
+"ipaUs": "/liːɡ/",
+"ipaUk": "/liːɡ/"
+},
+{
+"word": "leather",
+"pos": "名词",
+"meaning": "皮革；皮革制品",
+"example": "a leather jacket",
+"ipaUs": "/ˈleðər/",
+"ipaUk": "/ˈleðə/"
+},
+{
+"word": "leisure",
+"pos": "名词",
+"meaning": "闲暇；空闲；安逸",
+"example": "These days we have more money and more leisure to enjoy it.",
+"ipaUs": "/ˈliːʒər/",
+"ipaUk": "/ˈleʒə/"
+},
+{
+"word": "length",
+"pos": "名词",
+"meaning": "长度，长；时间的长短；（语）音长",
+"example": "Measure the length of the line from A to B.",
+"ipaUs": "/leŋkθ/",
+"ipaUk": "/leŋkθ/"
+},
+{
+"word": "licence",
+"pos": "名词",
+"meaning": "licence",
+"example": "Applicants must hold a valid driving licence.",
+"ipaUs": "/ˈlaɪsns/",
+"ipaUk": "/ˈlaɪsns/"
+},
+{
+"word": "limit",
+"pos": "动词",
+"meaning": "限制；限定",
+"example": "measures to limit carbon dioxide emissions",
+"ipaUs": "/ˈlɪmɪt/",
+"ipaUk": "/ˈlɪmɪt/"
+},
+{
+"word": "liquid",
+"pos": "名词",
+"meaning": "液体，流体；流音",
+"example": "She poured the dark brown liquid down the sink.",
+"ipaUs": "/ˈlɪkwɪd/",
+"ipaUk": "/ˈlɪkwɪd/"
+},
+{
+"word": "literature",
+"pos": "名词",
+"meaning": "文学；文献；文艺；著作",
+"example": "Let me give you an example with 'literature'.",
+"ipaUs": "/ˈlɪtrətʃər/",
+"ipaUk": "/ˈlɪtrətʃə/"
+},
+{
+"word": "living",
+"pos": "名词",
+"meaning": "生活；生存；生计",
+"example": "She earns her living as a freelance journalist.",
+"ipaUs": "/ˈlɪvɪŋ/",
+"ipaUk": "/ˈlɪvɪŋ/"
+},
+{
+"word": "locate",
+"pos": "动词",
+"meaning": "位于；查找…的地点；定位；定居",
+"example": "The mechanic located the fault immediately.",
+"ipaUs": "/ˈləʊkeɪt/",
+"ipaUk": "/ləʊˈkeɪt/"
+},
+{
+"word": "location",
+"pos": "名词",
+"meaning": "位置（形容词locational）；地点；外景拍摄场地",
+"example": "a honeymoon in a secret location",
+"ipaUs": "/loʊˈkeɪʃn/",
+"ipaUk": "/ləʊˈkeɪʃn/"
+},
+{
+"word": "lower",
+"pos": "动词",
+"meaning": "减弱，减少；放下，降下；贬低；降低；减弱；跌落",
+"example": "He lowered his voice to a whisper.",
+"ipaUs": "/ˈləʊər/",
+"ipaUk": "/ˈləʊə/"
+},
+{
+"word": "luxury",
+"pos": "名词",
+"meaning": "奢侈，奢华；奢侈品；享受",
+"example": "a life of unimaginable luxury",
+"ipaUs": "/ˈlʌkʃəri/",
+"ipaUk": "/ˈlʌkʃəri/"
+},
+{
+"word": "magic",
+"pos": "名词",
+"meaning": "巫术；魔法；戏法",
+"example": "Do you believe in magic?",
+"ipaUs": "/ˈmædʒɪk/",
+"ipaUk": "/ˈmædʒɪk/"
+},
+{
+"word": "maintain",
+"pos": "动词",
+"meaning": "维持；继续；维修；主张；供养",
+"example": "to maintain law and order/standards/a balance/control",
+"ipaUs": "/meɪnˈteɪn/",
+"ipaUk": "/meɪnˈteɪn/"
+},
+{
+"word": "majority",
+"pos": "名词",
+"meaning": "多数；成年",
+"example": "The majority of people interviewed prefer TV to radio.",
+"ipaUs": "/məˈdʒɔːrəti/",
+"ipaUk": "/məˈdʒɒrəti/"
+},
+{
+"word": "management",
+"pos": "名词",
+"meaning": "管理；管理人员；管理部门；操纵；经营手段",
+"example": "a career in management",
+"ipaUs": "/ˈmænɪdʒmənt/",
+"ipaUk": "/ˈmænɪdʒmənt/"
+},
+{
+"word": "marketing",
+"pos": "名词",
+"meaning": "行销，销售",
+"example": "a marketing campaign/strategy",
+"ipaUs": "/ˈmɑːrkɪtɪŋ/",
+"ipaUk": "/ˈmɑːkɪtɪŋ/"
+},
+{
+"word": "marriage",
+"pos": "名词",
+"meaning": "结婚；婚姻生活；密切结合，合并",
+"example": "a happy/an unhappy marriage",
+"ipaUs": "/ˈmærɪdʒ/",
+"ipaUk": "/ˈmærɪdʒ/"
+},
+{
+"word": "master",
+"pos": "动词",
+"meaning": "控制；精通；征服",
+"example": "She never completely mastered the art of lip-reading.",
+"ipaUs": "/ˈmæstər/",
+"ipaUk": "/ˈmɑːstə/"
+},
+{
+"word": "maximum",
+"pos": "名词",
+"meaning": "极大，最大限度；最大量",
+"example": "a maximum of 30 children in a class",
+"ipaUs": "/ˈmæksɪməm/",
+"ipaUk": "/ˈmæksɪməm/"
+},
+{
+"word": "means",
+"pos": "名词",
+"meaning": "手段；方法；财产",
+"example": "Email is a highly effective means of communication.",
+"ipaUs": "/miːnz/",
+"ipaUk": "/miːnz/"
+},
+{
+"word": "meanwhile",
+"pos": "副词",
+"meaning": "同时，其间",
+"example": "Leave the cake to cool completely. Meanwhile",
+"ipaUs": "/ˈmiːnwaɪl/",
+"ipaUk": "/ˈmiːnwaɪl/"
+},
+{
+"word": "measure",
+"pos": "动词",
+"meaning": "测量；估量；权衡；测量；估量",
+"example": "measure something/somebody, a device that measures the level of radiation in the atmosphere",
+"ipaUs": "/ˈmeʒər/",
+"ipaUk": "/ˈmeʒə/"
+},
+{
+"word": "measurement",
+"pos": "名词",
+"meaning": "测量；度量；尺寸；量度制",
+"example": "the metric system of measurement",
+"ipaUs": "/ˈmeʒərmənt/",
+"ipaUk": "/ˈmeʒəmənt/"
+},
+{
+"word": "military",
+"pos": "名词",
+"meaning": "军队；军人",
+"example": "The military was/were called in to deal with the riot.",
+"ipaUs": "/ˈmɪləteri/",
+"ipaUk": "/ˈmɪlətri/"
+},
+{
+"word": "mineral",
+"pos": "名词",
+"meaning": "矿物；（英）矿泉水；无机物；苏打水（常用复数表示）",
+"example": "a country rich in mineral resources",
+"ipaUs": "/ˈmɪnərəl/",
+"ipaUk": "/ˈmɪnərəl/"
+},
+{
+"word": "minimum",
+"pos": "名词",
+"meaning": "最小值；最低限度；最小化；最小量",
+"example": "The class needs a minimum of six students to continue.",
+"ipaUs": "/ˈmɪnɪməm/",
+"ipaUk": "/ˈmɪnɪməm/"
+},
+{
+"word": "minister",
+"pos": "名词",
+"meaning": "部长；大臣；牧师",
+"example": "the Minister of Education",
+"ipaUs": "/ˈmɪnɪstər/",
+"ipaUk": "/ˈmɪnɪstə/"
+},
+{
+"word": "minority",
+"pos": "名词",
+"meaning": "少数民族；少数派；未成年",
+"example": "Only a small minority of students is/are interested in politics these days.",
+"ipaUs": "/maɪˈnɔːrəti/",
+"ipaUk": "/maɪˈnɒrəti/"
+},
+{
+"word": "mission",
+"pos": "名词",
+"meaning": "使命，任务；代表团；布道",
+"example": "Let me give you an example with 'mission'.",
+"ipaUs": "/ɪmˈpɑːsəbl/",
+"ipaUk": "/ɪmˈpɒsəbl/"
+},
+{
+"word": "mixture",
+"pos": "名词",
+"meaning": "混合；混合物；混合剂",
+"example": "She was a curious mixture",
+"ipaUs": "/ˈmɪkstʃər/",
+"ipaUk": "/ˈmɪkstʃə/"
+},
+{
+"word": "modify",
+"pos": "动词",
+"meaning": "修改，修饰；更改；修改",
+"example": "Patients are taught how to modify their diet.",
+"ipaUs": "/ˈmɑːdɪfaɪ/",
+"ipaUk": "/ˈmɒdɪfaɪ/"
+},
+{
+"word": "monitor",
+"pos": "动词",
+"meaning": "监控",
+"example": "Each student's progress is closely monitored.",
+"ipaUs": "/ˈmɑːnɪtər/",
+"ipaUk": "/ˈmɒnɪtə/"
+},
+{
+"word": "moral",
+"pos": "名词",
+"meaning": "道德；寓意",
+"example": "Young people these days have no morals.",
+"ipaUs": "/ˈmɔːrəl/",
+"ipaUk": "/ˈmɒrəl/"
+},
+{
+"word": "motor",
+"pos": "名词",
+"meaning": "发动机，马达；汽车",
+"example": "An electric motor is used to pump the water.",
+"ipaUs": "/ˈməʊtər/",
+"ipaUk": "/ˈməʊtə/"
+},
+{
+"word": "mount",
+"pos": "动词",
+"meaning": "增加；爬上",
+"example": "Residents mounted a campaign to fight the plans.",
+"ipaUs": "/maʊnt/",
+"ipaUk": "/maʊnt/"
+},
+{
+"word": "multiply",
+"pos": "动词",
+"meaning": "乘；使增加；使繁殖；使相乘；乘；繁殖；增加",
+"example": "The children are already learning to multiply and divide.",
+"ipaUs": "/ˈmʌltɪplaɪ/",
+"ipaUk": "/ˈmʌltɪplaɪ/"
+},
+{
+"word": "murder",
+"pos": "动词",
+"meaning": "谋杀，凶杀；杀人，犯杀人罪",
+"example": "He denies murdering his wife's lover.",
+"ipaUs": "/ˈmɜːrdər/",
+"ipaUk": "/ˈmɜːdə/"
+},
+{
+"word": "muscle",
+"pos": "名词",
+"meaning": "肌肉；力量",
+"example": "Let me give you an example with 'muscle'.",
+"ipaUs": "/ˈmʌsl/",
+"ipaUk": "/ˈmʌsl/"
+},
+{
+"word": "mystery",
+"pos": "名词",
+"meaning": "秘密，谜；神秘，神秘的事物；推理小说，推理剧；常作mysteries秘技，秘诀",
+"example": "It is one of the great unsolved mysteries of this century.",
+"ipaUs": "/ˈmɪstəri/",
+"ipaUk": "/ˈmɪstri/"
+},
+{
+"word": "narrative",
+"pos": "名词",
+"meaning": "叙述；故事；讲述",
+"example": "a gripping narrative of their journey up the Amazon",
+"ipaUs": "/ˈnærətɪv/",
+"ipaUk": "/ˈnærətɪv/"
+},
+{
+"word": "nation",
+"pos": "名词",
+"meaning": "国家；民族；国民",
+"example": "Let me give you an example with 'nation'.",
+"ipaUs": "/ˈneɪʃn/",
+"ipaUk": "/ˈneɪʃn/"
+},
+{
+"word": "native",
+"pos": "名词",
+"meaning": "本地人；土产；当地居民",
+"example": "a native of New York",
+"ipaUs": "/ˈneɪtɪv/",
+"ipaUk": "/ˈneɪtɪv/"
+},
+{
+"word": "naturally",
+"pos": "副词",
+"meaning": "自然地",
+"example": "I get upset when things go wrong.",
+"ipaUs": "/ˈnætʃrəli/",
+"ipaUk": "/ˈnætʃrəli/"
+},
+{
+"word": "necessarily",
+"pos": "副词",
+"meaning": "必要地；必定地，必然地",
+"example": "The number of places available is necessarily limited.",
+"ipaUs": "/ˌnesəˈserəli/",
+"ipaUk": "/ˌnesəˈserəli/"
+},
+{
+"word": "needle",
+"pos": "名词",
+"meaning": "针；指针；刺激；针状物",
+"example": "a needle and thread",
+"ipaUs": "/ˈniːdl/",
+"ipaUk": "/ˈniːdl/"
+},
+{
+"word": "neighbourhood",
+"pos": "名词",
+"meaning": "neighbourhood",
+"example": "We grew up in the same neighbourhood.",
+"ipaUs": "/ˈneɪbərhʊd/",
+"ipaUk": "/ˈneɪbəhʊd/"
+},
+{
+"word": "nerve",
+"pos": "名词",
+"meaning": "神经；勇气；叶脉",
+"example": "the optic nerve",
+"ipaUs": "/nɜːrv/",
+"ipaUk": "/nɜːv/"
+},
+{
+"word": "nevertheless",
+"pos": "副词",
+"meaning": "然而，不过；虽然如此",
+"example": "There is little chance that we will succeed in changing the law. Nevertheless",
+"ipaUs": "/ˌnevərðəˈles/",
+"ipaUk": "/ˌnevəðəˈles/"
+},
+{
+"word": "nightmare",
+"pos": "名词",
+"meaning": "恶梦；梦魇般的经历",
+"example": "He still has nightmares about the accident.",
+"ipaUs": "/ˈnaɪtmer/",
+"ipaUk": "/ˈnaɪtmeə/"
+},
+{
+"word": "notion",
+"pos": "名词",
+"meaning": "概念；见解；打算",
+"example": "notion of something, a political system based on the notions of equality and liberty",
+"ipaUs": "/ˈnoʊʃn/",
+"ipaUk": "/ˈnəʊʃn/"
+},
+{
+"word": "objective",
+"pos": "名词",
+"meaning": "目的；目标；物镜；宾格",
+"example": "Let me give you an example with 'objective'.",
+"ipaUs": "/əbˈdʒektɪv/",
+"ipaUk": "/əbˈdʒektɪv/"
+},
+{
+"word": "observation",
+"pos": "名词",
+"meaning": "观察；监视；观察报告",
+"example": "Most information was collected by direct observation of the animals' behaviour.",
+"ipaUs": "/ˌɑːbzərˈveɪʃn/",
+"ipaUk": "/ˌɒbzəˈveɪʃn/"
+},
+{
+"word": "observe",
+"pos": "动词",
+"meaning": "庆祝；观察；遵守；说；注意到；评论",
+"example": "Have you observed any changes lately?",
+"ipaUs": "/əbˈzɜːrv/",
+"ipaUk": "/əbˈzɜːv/"
+},
+{
+"word": "obtain",
+"pos": "动词",
+"meaning": "获得；流行；获得",
+"example": "Let me give you an example with 'obtain'.",
+"ipaUs": "/əbˈteɪn/",
+"ipaUk": "/əbˈteɪn/"
+},
+{
+"word": "obviously",
+"pos": "副词",
+"meaning": "明显地",
+"example": "Obviously, we don't want to spend too much money.",
+"ipaUs": "/ˈɑːbviəsli/",
+"ipaUk": "/ˈɒbviəsli/"
+},
+{
+"word": "occasion",
+"pos": "名词",
+"meaning": "时机，机会；场合；理由",
+"example": "on an occasion, on this/that occasion",
+"ipaUs": "/əˈkeɪʒn/",
+"ipaUk": "/əˈkeɪʒn/"
+},
+{
+"word": "occasionally",
+"pos": "副词",
+"meaning": "偶尔；间或",
+"example": "We occasionally meet for a drink after work.",
+"ipaUs": "/əˈkeɪʒnəli/",
+"ipaUk": "/əˈkeɪʒnəli/"
+},
+{
+"word": "occur",
+"pos": "动词",
+"meaning": "发生；出现；存在",
+"example": "When exactly did the incident occur?",
+"ipaUs": "/əˈkɜːr/",
+"ipaUk": "/əˈkɜː/"
+},
+{
+"word": "offence",
+"pos": "名词",
+"meaning": "offence",
+"example": "Let me give you an example with 'offence'.",
+"ipaUs": "/əˈfens/",
+"ipaUk": "/əˈfens/"
+},
+{
+"word": "offend",
+"pos": "动词",
+"meaning": "冒犯；使…不愉快；违反；进攻；引起不舒服",
+"example": "They'll be offended if you don't go to their wedding.",
+"ipaUs": "/əˈfend/",
+"ipaUk": "/əˈfend/"
+},
+{
+"word": "opening",
+"pos": "名词",
+"meaning": "开始；机会；通路；空缺的职位",
+"example": "We could see the stars through an opening in the roof.",
+"ipaUs": "/ˈoʊpənɪŋ/",
+"ipaUk": "/ˈəʊpənɪŋ/"
+},
+{
+"word": "operate",
+"pos": "动词",
+"meaning": "运转；动手术；起作用；操作；经营；引起；对…开刀",
+"example": "Most domestic freezers operate at below −18°C.",
+"ipaUs": "/ˈɑːpəreɪt/",
+"ipaUk": "/ˈɒpəreɪt/"
+},
+{
+"word": "operation",
+"pos": "名词",
+"meaning": "操作；经营；手术；运算",
+"example": "Will I need to have an operation?",
+"ipaUs": "/ˌɑːpəˈreɪʃn/",
+"ipaUk": "/ˌɒpəˈreɪʃn/"
+},
+{
+"word": "opponent",
+"pos": "名词",
+"meaning": "对手；反对者；敌手",
+"example": "a political opponent",
+"ipaUs": "/əˈpoʊnənt/",
+"ipaUk": "/əˈpəʊnənt/"
+},
+{
+"word": "oppose",
+"pos": "动词",
+"meaning": "反对；对抗，抗争；反对",
+"example": "This party would bitterly oppose the re-introduction of the death penalty.",
+"ipaUs": "/əˈpoʊz/",
+"ipaUk": "/əˈpəʊz/"
+},
+{
+"word": "opposition",
+"pos": "名词",
+"meaning": "反对；反对派；在野党；敌对",
+"example": "Opposition came primarily from students.",
+"ipaUs": "/ˌɑːpəˈzɪʃn/",
+"ipaUk": "/ˌɒpəˈzɪʃn/"
+},
+{
+"word": "organ",
+"pos": "名词",
+"meaning": "器官；机构；风琴；管风琴；嗓音",
+"example": "the internal organs",
+"ipaUs": "/ˈɔːrɡən/",
+"ipaUk": "/ˈɔːɡən/"
+},
+{
+"word": "organizer",
+"pos": "名词",
+"meaning": "组织者；承办单位；组织导体",
+"example": "the organizers of the festival",
+"ipaUs": "/ˈɔːrɡənaɪzər/",
+"ipaUk": "/ˈɔːɡənaɪzə/"
+},
+{
+"word": "otherwise",
+"pos": "副词",
+"meaning": "否则；另外；在其他方面",
+"example": "I couldn't have afforded the trip.",
+"ipaUs": "/ˈʌðərwaɪz/",
+"ipaUk": "/ˈʌðəwaɪz/"
+},
+{
+"word": "outcome",
+"pos": "名词",
+"meaning": "结果，结局；成果",
+"example": "The likely outcome is a compromise.",
+"ipaUs": "/ˈaʊtkʌm/",
+"ipaUk": "/ˈaʊtkʌm/"
+},
+{
+"word": "outdoors",
+"pos": "副词",
+"meaning": "在户外",
+"example": "The rain prevented them from eating outdoors.",
+"ipaUs": "/ˌaʊtˈdɔːrz/",
+"ipaUk": "/ˌaʊtˈdɔːz/"
+},
+{
+"word": "outline",
+"pos": "动词",
+"meaning": "概述；略述；描画…轮廓",
+"example": "He outlined his plan to leave St. Petersburg.",
+"ipaUs": "/ˈaʊtlaɪn/",
+"ipaUk": "/ˈaʊtlaɪn/"
+},
+{
+"word": "panel",
+"pos": "名词",
+"meaning": "仪表板；嵌板；座谈小组，全体陪审员",
+"example": "One of the glass panels in the front door was cracked.",
+"ipaUs": "/ˈpænl/",
+"ipaUk": "/ˈpænl/"
+},
+{
+"word": "parliament",
+"pos": "名词",
+"meaning": "parliament",
+"example": "The German parliament is called the ‘Bundestag’.",
+"ipaUs": "/ˈpɑːrləmənt/",
+"ipaUk": "/ˈpɑːləmənt/"
+},
+{
+"word": "participant",
+"pos": "名词",
+"meaning": "参与者；关系者",
+"example": "The average age of study participants was 48 years.",
+"ipaUs": "/pɑːrˈtɪsɪpənt/",
+"ipaUk": "/pɑːˈtɪsɪpənt/"
+},
+{
+"word": "participate",
+"pos": "动词",
+"meaning": "参与，参加；分享；分享；分担",
+"example": "Anyone who wishes to participate is welcome.",
+"ipaUs": "/pɑːrˈtɪsɪpeɪt/",
+"ipaUk": "/pɑːˈtɪsɪpeɪt/"
+},
+{
+"word": "particularly",
+"pos": "副词",
+"meaning": "特别地，独特地；详细地，具体地；明确地，细致地",
+"example": "particularly useful/important/interesting",
+"ipaUs": "/pərˈtɪkjələrli/",
+"ipaUk": "/pəˈtɪkjələli/"
+},
+{
+"word": "passage",
+"pos": "名词",
+"meaning": "一段（文章）；走廊；通路",
+"example": "A dark narrow passage led to the main hall.",
+"ipaUs": "/ˈpæsɪdʒ/",
+"ipaUk": "/ˈpæsɪdʒ/"
+},
+{
+"word": "passion",
+"pos": "名词",
+"meaning": "激情；热情；酷爱；盛怒",
+"example": "I admire the passion and commitment shown by the players.",
+"ipaUs": "/ˈpæʃn/",
+"ipaUk": "/ˈpæʃn/"
+},
+{
+"word": "pension",
+"pos": "名词",
+"meaning": "pension",
+"example": "I need this word in a meeting: pension.",
+"ipaUs": "/ˈpenʃn/",
+"ipaUk": "/ˈpenʃn/"
+},
+{
+"word": "percentage",
+"pos": "名词",
+"meaning": "百分比；百分率，百分数",
+"example": "What percentage of the population is/are overweight?",
+"ipaUs": "/pərˈsentɪdʒ/",
+"ipaUk": "/pəˈsentɪdʒ/"
+},
+{
+"word": "perfectly",
+"pos": "副词",
+"meaning": "完美地；完全地；无瑕疵地",
+"example": "It's perfectly normal to feel like this.",
+"ipaUs": "/ˈpɜːrfɪktli/",
+"ipaUk": "/ˈpɜːfɪktli/"
+},
+{
+"word": "performance",
+"pos": "名词",
+"meaning": "性能；绩效；表演；执行；表现",
+"example": "The performance starts at seven.",
+"ipaUs": "/pərˈfɔːrməns/",
+"ipaUk": "/pəˈfɔːməns/"
+},
+{
+"word": "permit",
+"pos": "动词",
+"meaning": "许可；允许；许可；允许",
+"example": "Mobile phones are not permitted in the examination room.",
+"ipaUs": "/pərˈmɪt/",
+"ipaUk": "/pəˈmɪt/"
+},
+{
+"word": "personally",
+"pos": "副词",
+"meaning": "亲自地；当面；个别地；就自己而言",
+"example": "I prefer the second option.",
+"ipaUs": "/ˈpɜːrsənəli/",
+"ipaUk": "/ˈpɜːsənəli/"
+},
+{
+"word": "perspective",
+"pos": "名词",
+"meaning": "观点；远景；透视图",
+"example": "a global perspective",
+"ipaUs": "/pərˈspektɪv/",
+"ipaUk": "/pəˈspektɪv/"
+},
+{
+"word": "persuade",
+"pos": "动词",
+"meaning": "说服，劝说；使某人相信；劝某人做（不做）某事；说服；被说服",
+"example": "Try to persuade him to come.",
+"ipaUs": "/pərˈsweɪd/",
+"ipaUk": "/pəˈsweɪd/"
+},
+{
+"word": "phase",
+"pos": "名词",
+"meaning": "月相；（月亮的）盈亏",
+"example": "during the initial/final phase",
+"ipaUs": "/feɪz/",
+"ipaUk": "/feɪz/"
+},
+{
+"word": "phenomenon",
+"pos": "名词",
+"meaning": "现象；奇迹；杰出的人才",
+"example": "cultural/natural phenomena",
+"ipaUs": "/fəˈnɑːmɪnən/",
+"ipaUk": "/fəˈnɒmɪnən/"
+},
+{
+"word": "philosophy",
+"pos": "名词",
+"meaning": "哲学；哲理；人生观",
+"example": "philosophy of something, the philosophy of science",
+"ipaUs": "/fəˈlɑːsəfi/",
+"ipaUk": "/fəˈlɒsəfi/"
+},
+{
+"word": "photographer",
+"pos": "名词",
+"meaning": "摄影师；照相师",
+"example": "Let me give you an example with 'photographer'.",
+"ipaUs": "/fəˈtɑːɡrəfər/",
+"ipaUk": "/fəˈtɒɡrəfə/"
+},
+{
+"word": "photography",
+"pos": "名词",
+"meaning": "摄影；摄影术",
+"example": "Her hobbies include hiking and photography.",
+"ipaUs": "/fəˈtɑːɡrəfi/",
+"ipaUk": "/fəˈtɒɡrəfi/"
+},
+{
+"word": "pitch",
+"pos": "名词",
+"meaning": "沥青；音高；程度；树脂；倾斜；投掷；球场",
+"example": "a football pitch",
+"ipaUs": "/pɪtʃ/",
+"ipaUk": "/pɪtʃ/"
+},
+{
+"word": "planning",
+"pos": "名词",
+"meaning": "规划；计划编制",
+"example": "The department is responsible for all financial planning.",
+"ipaUs": "/ˈplænɪŋ/",
+"ipaUk": "/ˈplænɪŋ/"
+},
+{
+"word": "pleasure",
+"pos": "名词",
+"meaning": "快乐；希望；娱乐；令人高兴的事",
+"example": "His eyes lit up with pleasure.",
+"ipaUs": "/ˈpleʒər/",
+"ipaUk": "/ˈpleʒə/"
+},
+{
+"word": "poetry",
+"pos": "名词",
+"meaning": "诗；诗意，诗情；诗歌艺术",
+"example": "lyric/epic poetry",
+"ipaUs": "/ˈpoʊətri/",
+"ipaUk": "/ˈpəʊətri/"
+},
+{
+"word": "poison",
+"pos": "动词",
+"meaning": "污染；使中毒，放毒于；败坏；阻碍；放毒，下毒",
+"example": "He was believed to poison his enemies.",
+"ipaUs": "/ˈpɔɪzn/",
+"ipaUk": "/ˈpɔɪzn/"
+},
+{
+"word": "policy",
+"pos": "名词",
+"meaning": "政策，方针；保险单",
+"example": "policy on something, the present government’s policy on education",
+"ipaUs": "/ˈpɑːləsi/",
+"ipaUk": "/ˈpɒləsi/"
+},
+{
+"word": "politician",
+"pos": "名词",
+"meaning": "政治家，政客",
+"example": "democratically elected politicians",
+"ipaUs": "/ˌpɑːləˈtɪʃn/",
+"ipaUk": "/ˌpɒləˈtɪʃn/"
+},
+{
+"word": "politics",
+"pos": "名词",
+"meaning": "政治，政治学；政治活动；政纲",
+"example": "world/international politics",
+"ipaUs": "/ˈpɑːlətɪks/",
+"ipaUk": "/ˈpɒlətɪks/"
+},
+{
+"word": "popularity",
+"pos": "名词",
+"meaning": "普及，流行；名气；受大众欢迎",
+"example": "the increasing popularity of cycling",
+"ipaUs": "/ˌpɑːpjuˈlærəti/",
+"ipaUk": "/ˌpɒpjuˈlærəti/"
+},
+{
+"word": "possess",
+"pos": "动词",
+"meaning": "控制；使掌握；持有；迷住；拥有，具备",
+"example": "He was charged with possessing a shotgun without a licence.",
+"ipaUs": "/pəˈzes/",
+"ipaUk": "/pəˈzes/"
+},
+{
+"word": "possibly",
+"pos": "副词",
+"meaning": "可能地；也许；大概",
+"example": "It was possibly their worst performance ever.",
+"ipaUs": "/ˈpɑːsəbli/",
+"ipaUk": "/ˈpɒsəbli/"
+},
+{
+"word": "potential",
+"pos": "名词",
+"meaning": "潜能；可能性；电势",
+"example": "potential for something, the potential for change",
+"ipaUs": "/pəˈtenʃl/",
+"ipaUk": "/pəˈtenʃl/"
+},
+{
+"word": "poverty",
+"pos": "名词",
+"meaning": "贫困；困难；缺少；低劣",
+"example": "conditions of extreme/abject poverty",
+"ipaUs": "/ˈpɑːvərti/",
+"ipaUk": "/ˈpɒvəti/"
+},
+{
+"word": "powder",
+"pos": "名词",
+"meaning": "粉；粉末；火药；尘土",
+"example": "Let me give you an example with 'powder'.",
+"ipaUs": "/ˈpaʊdər/",
+"ipaUk": "/ˈpaʊdə/"
+},
+{
+"word": "praise",
+"pos": "动词",
+"meaning": "赞美，歌颂；表扬；赞美；赞扬",
+"example": "She praised his cooking.",
+"ipaUs": "/preɪz/",
+"ipaUk": "/preɪz/"
+},
+{
+"word": "prayer",
+"pos": "名词",
+"meaning": "祈祷，祷告；恳求；祈祷文",
+"example": "to say your prayers",
+"ipaUs": "/prer/",
+"ipaUk": "/preə/"
+},
+{
+"word": "prediction",
+"pos": "名词",
+"meaning": "预报；预言",
+"example": "The results of the experiment confirmed our predictions.",
+"ipaUs": "/prɪˈdɪkʃn/",
+"ipaUk": "/prɪˈdɪkʃn/"
+},
+{
+"word": "preparation",
+"pos": "名词",
+"meaning": "预备；准备",
+"example": "food preparation",
+"ipaUs": "/ˌprepəˈreɪʃn/",
+"ipaUk": "/ˌprepəˈreɪʃn/"
+},
+{
+"word": "presence",
+"pos": "名词",
+"meaning": "存在；出席；参加；风度；仪态",
+"example": "He hardly seemed to notice my presence.",
+"ipaUs": "/ˈprezns/",
+"ipaUk": "/ˈprezns/"
+},
+{
+"word": "presentation",
+"pos": "名词",
+"meaning": "展示；描述，陈述；介绍；赠送",
+"example": "The sales manager will give a presentation on the new products.",
+"ipaUs": "/ˌpriːznˈteɪʃn/",
+"ipaUk": "/ˌpreznˈteɪʃn/"
+},
+{
+"word": "preserve",
+"pos": "动词",
+"meaning": "保存；保护；维持；腌；禁猎",
+"example": "He was anxious to preserve his reputation.",
+"ipaUs": "/prɪˈzɜːrv/",
+"ipaUk": "/prɪˈzɜːv/"
+},
+{
+"word": "press",
+"pos": "动词",
+"meaning": "压；按；逼迫；紧抱；压；逼；重压",
+"example": "press something, to press a button/key",
+"ipaUs": "/pres/",
+"ipaUk": "/pres/"
+},
+{
+"word": "pressure",
+"pos": "名词",
+"meaning": "压力；压迫，压强",
+"example": "The pressure for change continued to mount.",
+"ipaUs": "/ˈpreʃər/",
+"ipaUk": "/ˈpreʃə/"
+},
+{
+"word": "pretend",
+"pos": "动词",
+"meaning": "假装，伪装，模拟；假装，伪装，佯装",
+"example": "I'm tired of having to pretend all the time.",
+"ipaUs": "/prɪˈtend/",
+"ipaUk": "/prɪˈtend/"
+},
+{
+"word": "previously",
+"pos": "副词",
+"meaning": "以前；预先；仓促地",
+"example": "The building had previously been used as a hotel.",
+"ipaUs": "/ˈpriːviəsli/",
+"ipaUk": "/ˈpriːviəsli/"
+},
+{
+"word": "priest",
+"pos": "名词",
+"meaning": "牧师；神父；教士",
+"example": "a parish priest",
+"ipaUs": "/priːst/",
+"ipaUk": "/priːst/"
+},
+{
+"word": "prince",
+"pos": "名词",
+"meaning": "王子，国君；亲王；贵族",
+"example": "the royal princes",
+"ipaUs": "/prɪns/",
+"ipaUk": "/prɪns/"
+},
+{
+"word": "princess",
+"pos": "名词",
+"meaning": "公主；王妃；女巨头",
+"example": "the royal princesses",
+"ipaUs": "/ˈprɪnses/",
+"ipaUk": "/ˌprɪnˈses/"
+},
+{
+"word": "principle",
+"pos": "名词",
+"meaning": "原理，原则；主义，道义；本质，本义；根源，源泉",
+"example": "He has high moral principles.",
+"ipaUs": "/ˈprɪnsəpl/",
+"ipaUk": "/ˈprɪnsəpl/"
+},
+{
+"word": "printing",
+"pos": "名词",
+"meaning": "印刷；印刷术",
+"example": "the invention of printing",
+"ipaUs": "/ˈprɪntɪŋ/",
+"ipaUk": "/ˈprɪntɪŋ/"
+},
+{
+"word": "priority",
+"pos": "名词",
+"meaning": "优先；优先权；优先次序；优先考虑的事",
+"example": "a high/low priority",
+"ipaUs": "/praɪˈɔːrəti/",
+"ipaUk": "/praɪˈɒrəti/"
+},
+{
+"word": "prisoner",
+"pos": "名词",
+"meaning": "囚犯，犯人；俘虏；刑事被告",
+"example": "The number of prisoners serving life sentences has fallen.",
+"ipaUs": "/ˈprɪznər/",
+"ipaUk": "/ˈprɪznə/"
+},
+{
+"word": "privacy",
+"pos": "名词",
+"meaning": "隐私；秘密；隐居；隐居处",
+"example": "She was longing for some peace and privacy.",
+"ipaUs": "/ˈpraɪvəsi/",
+"ipaUk": "/ˈprɪvəsi/"
+},
+{
+"word": "procedure",
+"pos": "名词",
+"meaning": "程序，手续；步骤",
+"example": "emergency/safety/disciplinary procedures",
+"ipaUs": "/prəˈsiːdʒər/",
+"ipaUk": "/prəˈsiːdʒə/"
+},
+{
+"word": "producer",
+"pos": "名词",
+"meaning": "制作人，制片人；生产者；发生器",
+"example": "French wine producers",
+"ipaUs": "/prəˈduːsər/",
+"ipaUk": "/prəˈdjuːsə/"
+},
+{
+"word": "production",
+"pos": "名词",
+"meaning": "成果；产品；生产；作品",
+"example": "food/oil production",
+"ipaUs": "/prəˈdʌkʃn/",
+"ipaUk": "/prəˈdʌkʃn/"
+},
+{
+"word": "profession",
+"pos": "名词",
+"meaning": "职业，专业；声明，宣布，表白",
+"example": "Let me give you an example with 'profession'.",
+"ipaUs": "/prəˈfeʃn/",
+"ipaUk": "/prəˈfeʃn/"
+},
+{
+"word": "profit",
+"pos": "名词",
+"meaning": "利润；利益",
+"example": "Let me give you an example with 'profit'.",
+"ipaUs": "/ˈprɑːfɪt/",
+"ipaUk": "/ˈprɒfɪt/"
+},
+{
+"word": "promote",
+"pos": "动词",
+"meaning": "成为王后或其他大于卒的子；促进；提升；推销；发扬",
+"example": "The band has gone on tour to promote their new album.",
+"ipaUs": "/prəˈmoʊt/",
+"ipaUk": "/prəˈməʊt/"
+},
+{
+"word": "proof",
+"pos": "名词",
+"meaning": "证明；证据；校样；考验；验证；试验",
+"example": "Let me give you an example with 'proof'.",
+"ipaUs": "/pruːf/",
+"ipaUk": "/pruːf/"
+},
+{
+"word": "properly",
+"pos": "副词",
+"meaning": "适当地；正确地；恰当地",
+"example": "How much money do we need to do the job properly?",
+"ipaUs": "/ˈprɑːpərli/",
+"ipaUk": "/ˈprɒpəli/"
+},
+{
+"word": "property",
+"pos": "名词",
+"meaning": "性质，性能；财产；所有权",
+"example": "personal/stolen property",
+"ipaUs": "/ˈprɑːpərti/",
+"ipaUk": "/ˈprɒpəti/"
+},
+{
+"word": "proposal",
+"pos": "名词",
+"meaning": "提议，建议；求婚",
+"example": "to submit/present/put forward a proposal",
+"ipaUs": "/prəˈpoʊzl/",
+"ipaUk": "/prəˈpəʊzl/"
+},
+{
+"word": "propose",
+"pos": "动词",
+"meaning": "建议；求婚；打算；建议；打算，计划；求婚",
+"example": "The government proposed changes to the voting system.",
+"ipaUs": "/prəˈpoʊz/",
+"ipaUk": "/prəˈpəʊz/"
+},
+{
+"word": "prospect",
+"pos": "名词",
+"meaning": "前途；预期；景色",
+"example": "There is no immediate prospect of peace.",
+"ipaUs": "/ˈprɑːspekt/",
+"ipaUk": "/ˈprɒspekt/"
+},
+{
+"word": "protection",
+"pos": "名词",
+"meaning": "保护；防卫；护照",
+"example": "Wear clothes that provide adequate protection against the wind and rain.",
+"ipaUs": "/prəˈtekʃn/",
+"ipaUk": "/prəˈtekʃn/"
+},
+{
+"word": "protest",
+"pos": "动词",
+"meaning": "抗议；断言；抗议；断言",
+"example": "I won't change my mind.",
+"ipaUs": "/prəˈtest/",
+"ipaUk": "/prəˈtest/"
+},
+{
+"word": "prove",
+"pos": "动词",
+"meaning": "证明是；证明；检验；显示",
+"example": "They hope this new evidence will prove her innocence.",
+"ipaUs": "/pruːv/",
+"ipaUk": "/pruːv/"
+},
+{
+"word": "psychologist",
+"pos": "名词",
+"meaning": "心理学家，心理学者",
+"example": "to see a psychologist",
+"ipaUs": "/saɪˈkɑːlədʒɪst/",
+"ipaUk": "/saɪˈkɒlədʒɪst/"
+},
+{
+"word": "psychology",
+"pos": "名词",
+"meaning": "心理学；心理状态",
+"example": "clinical/educational/child/sport psychology",
+"ipaUs": "/saɪˈkɑːlədʒi/",
+"ipaUk": "/saɪˈkɒlədʒi/"
+},
+{
+"word": "publication",
+"pos": "名词",
+"meaning": "出版；出版物；发表",
+"example": "specialist publications",
+"ipaUs": "/ˌpʌblɪˈkeɪʃn/",
+"ipaUk": "/ˌpʌblɪˈkeɪʃn/"
+},
+{
+"word": "punish",
+"pos": "动词",
+"meaning": "惩罚；严厉对待；贪婪地吃喝；惩罚",
+"example": "Those responsible for this crime will be severely punished.",
+"ipaUs": "/ˈpʌnɪʃ/",
+"ipaUk": "/ˈpʌnɪʃ/"
+},
+{
+"word": "punishment",
+"pos": "名词",
+"meaning": "惩罚；严厉对待，虐待",
+"example": "Let me give you an example with 'punishment'.",
+"ipaUs": "/ˈpʌnɪʃmənt/",
+"ipaUk": "/ˈpʌnɪʃmənt/"
+},
+{
+"word": "pupil",
+"pos": "名词",
+"meaning": "pupil",
+"example": "school pupils",
+"ipaUs": "/ˈpjuːpl/",
+"ipaUk": "/ˈpjuːpl/"
+},
+{
+"word": "purchase",
+"pos": "动词",
+"meaning": "购买；赢得；购买东西",
+"example": "Please ensure that you purchase your ticket in advance.",
+"ipaUs": "/ˈpɜːrtʃəs/",
+"ipaUk": "/ˈpɜːtʃəs/"
+},
+{
+"word": "pursue",
+"pos": "动词",
+"meaning": "追赶；继续进行；继续；从事；追赶；纠缠",
+"example": "to pursue a goal",
+"ipaUs": "/pərˈsuː/",
+"ipaUk": "/pəˈsjuː/"
+},
+{
+"word": "qualification",
+"pos": "名词",
+"meaning": "资格；条件；限制；赋予资格",
+"example": "academic/educational/professional/vocational qualifications",
+"ipaUs": "/ˌkwɑːlɪfɪˈkeɪʃn/",
+"ipaUk": "/ˌkwɒlɪfɪˈkeɪʃn/"
+},
+{
+"word": "qualify",
+"pos": "动词",
+"meaning": "取得资格，有资格；限制；使具有资格；证明…合格",
+"example": "How long does it take to qualify?",
+"ipaUs": "/ˈkwɑːlɪfaɪ/",
+"ipaUk": "/ˈkwɒlɪfaɪ/"
+},
+{
+"word": "queue",
+"pos": "动词",
+"meaning": "排队；队列",
+"example": "People queued up outside.",
+"ipaUs": "/kjuː/",
+"ipaUk": "/kjuː/"
+},
+{
+"word": "quote",
+"pos": "动词",
+"meaning": "报价；引用；引证；报价；引述；举证",
+"example": "quote something, to quote Shakespeare",
+"ipaUs": "/kwoʊt/",
+"ipaUk": "/kwəʊt/"
+},
+{
+"word": "racing",
+"pos": "名词",
+"meaning": "赛马；竞赛",
+"example": "He used to watch the racing on TV in the afternoons.",
+"ipaUs": "/ˈreɪsɪŋ/",
+"ipaUk": "/ˈreɪsɪŋ/"
+},
+{
+"word": "range",
+"pos": "名词",
+"meaning": "范围；幅度；排；山脉",
+"example": "The hotel offers a wide range of facilities.",
+"ipaUs": "/reɪndʒ/",
+"ipaUk": "/reɪndʒ/"
+},
+{
+"word": "rapidly",
+"pos": "副词",
+"meaning": "迅速地；很快地；立即",
+"example": "Let me give you an example with 'rapidly'.",
+"ipaUs": "/ˈræpɪdli/",
+"ipaUk": "/ˈræpɪdli/"
+},
+{
+"word": "reaction",
+"pos": "名词",
+"meaning": "反应，感应；反动，复古；反作用",
+"example": "Let me give you an example with 'reaction'.",
+"ipaUs": "/riˈækʃn/",
+"ipaUk": "/riˈækʃn/"
+},
+{
+"word": "reality",
+"pos": "名词",
+"meaning": "现实；实际；真实",
+"example": "She refuses to face reality.",
+"ipaUs": "/riˈæləti/",
+"ipaUk": "/riˈæləti/"
+},
+{
+"word": "receipt",
+"pos": "名词",
+"meaning": "收到；收据；收入",
+"example": "Can I have a receipt",
+"ipaUs": "/rɪˈsiːt/",
+"ipaUk": "/rɪˈsiːt/"
+},
+{
+"word": "recommendation",
+"pos": "名词",
+"meaning": "推荐；建议；推荐信",
+"example": "to accept/reject a recommendation",
+"ipaUs": "/ˌrekəmenˈdeɪʃn/",
+"ipaUk": "/ˌrekəmenˈdeɪʃn/"
+},
+{
+"word": "recover",
+"pos": "动词",
+"meaning": "恢复；弥补；重新获得；恢复；胜诉；重新得球",
+"example": "He's still recovering from his operation.",
+"ipaUs": "/rɪˈkʌvər/",
+"ipaUk": "/rɪˈkʌvə/"
+},
+{
+"word": "reduction",
+"pos": "名词",
+"meaning": "减少；下降；缩小；还原反应",
+"example": "Some staff received wage rises",
+"ipaUs": "/rɪˈdʌkʃn/",
+"ipaUk": "/rɪˈdʌkʃn/"
+},
+{
+"word": "reference",
+"pos": "名词",
+"meaning": "参考，参照；涉及，提及；参考书目；介绍信；证明书",
+"example": "She made no reference to her illness but only to her future plans.",
+"ipaUs": "/ˈrefrəns/",
+"ipaUk": "/ˈrefrəns/"
+},
+{
+"word": "reflect",
+"pos": "动词",
+"meaning": "反映；反射，照出；表达；显示;反省；反射，映现；深思",
+"example": "His face was reflected in the mirror.",
+"ipaUs": "/rɪˈflekt/",
+"ipaUk": "/rɪˈflekt/"
+},
+{
+"word": "register",
+"pos": "动词",
+"meaning": "登记；注册；记录；挂号邮寄；把…挂号；正式提出；登记；注册；挂号",
+"example": "You can also register online.",
+"ipaUs": "/ˈredʒɪstər/",
+"ipaUk": "/ˈredʒɪstə/"
+},
+{
+"word": "regret",
+"pos": "动词",
+"meaning": "感到后悔；感到抱歉；后悔；惋惜；哀悼",
+"example": "If you don't do it now",
+"ipaUs": "/rɪˈɡret/",
+"ipaUk": "/rɪˈɡret/"
+},
+{
+"word": "regularly",
+"pos": "副词",
+"meaning": "定期地；有规律地；整齐地；匀称地",
+"example": "We meet regularly to discuss the progress of the project.",
+"ipaUs": "/ˈreɡjələrli/",
+"ipaUk": "/ˈreɡjələli/"
+},
+{
+"word": "regulation",
+"pos": "名词",
+"meaning": "管理；规则；校准",
+"example": "too many rules and regulations",
+"ipaUs": "/ˌreɡjuˈleɪʃn/",
+"ipaUk": "/ˌreɡjuˈleɪʃn/"
+},
+{
+"word": "reject",
+"pos": "动词",
+"meaning": "拒绝；排斥；抵制；丢弃",
+"example": "to reject an argument/a hypothesis/a notion/a plan",
+"ipaUs": "/rɪˈdʒekt/",
+"ipaUk": "/rɪˈdʒekt/"
+},
+{
+"word": "relate",
+"pos": "动词",
+"meaning": "叙述；使…有联系；涉及；认同；符合；与…有某种联系",
+"example": "I found it difficult to relate the two ideas in my mind.",
+"ipaUs": "/rɪˈleɪt/",
+"ipaUk": "/rɪˈleɪt/"
+},
+{
+"word": "relation",
+"pos": "名词",
+"meaning": "关系；叙述；故事；亲属关系",
+"example": "diplomatic/international/foreign relations",
+"ipaUs": "/rɪˈleɪʃn/",
+"ipaUk": "/rɪˈleɪʃn/"
+},
+{
+"word": "relative",
+"pos": "名词",
+"meaning": "亲戚；相关物；关系词；亲缘植物",
+"example": "a close/distant relative",
+"ipaUs": "/ˈrelətɪv/",
+"ipaUk": "/ˈrelətɪv/"
+},
+{
+"word": "relatively",
+"pos": "副词",
+"meaning": "相当地；相对地，比较地",
+"example": "Let me give you an example with 'relatively'.",
+"ipaUs": "/ˈrelətɪvli/",
+"ipaUk": "/ˈrelətɪvli/"
+},
+{
+"word": "release",
+"pos": "动词",
+"meaning": "释放；发射；让与；允许发表",
+"example": "release somebody, to release a prisoner",
+"ipaUs": "/rɪˈliːs/",
+"ipaUk": "/rɪˈliːs/"
+},
+{
+"word": "relief",
+"pos": "名词",
+"meaning": "救济；减轻，解除；安慰；浮雕",
+"example": "I felt a huge sense of relief when I heard they were all OK.",
+"ipaUs": "/rɪˈliːf/",
+"ipaUk": "/rɪˈliːf/"
+},
+{
+"word": "religion",
+"pos": "名词",
+"meaning": "宗教；宗教信仰",
+"example": "Is there always a conflict between science and religion?",
+"ipaUs": "/rɪˈlɪdʒən/",
+"ipaUk": "/rɪˈlɪdʒən/"
+},
+{
+"word": "remain",
+"pos": "动词",
+"meaning": "保持；依然；留下；剩余；逗留；残存",
+"example": "remain + adj., to remain silent",
+"ipaUs": "/rɪˈmeɪn/",
+"ipaUk": "/rɪˈmeɪn/"
+},
+{
+"word": "remark",
+"pos": "动词",
+"meaning": "评论；觉察；谈论",
+"example": "George Orwell once remarked",
+"ipaUs": "/rɪˈmɑːrk/",
+"ipaUk": "/rɪˈmɑːk/"
+},
+{
+"word": "represent",
+"pos": "动词",
+"meaning": "代表；表现；描绘；回忆；再赠送；代表；提出异议",
+"example": "The competition attracted over 500 contestants representing eight different countries.",
+"ipaUs": "/ˌreprɪˈzent/",
+"ipaUk": "/ˌreprɪˈzent/"
+},
+{
+"word": "representative",
+"pos": "名词",
+"meaning": "代表；典型；众议员",
+"example": "Our elected representatives in government should be doing something about this.",
+"ipaUs": "/ˌreprɪˈzentətɪv/",
+"ipaUk": "/ˌreprɪˈzentətɪv/"
+},
+{
+"word": "reputation",
+"pos": "名词",
+"meaning": "名声，名誉；声望",
+"example": "to have a good/bad reputation",
+"ipaUs": "/ˌrepjuˈteɪʃn/",
+"ipaUk": "/ˌrepjuˈteɪʃn/"
+},
+{
+"word": "require",
+"pos": "动词",
+"meaning": "需要；要求；命令",
+"example": "These pets require a lot of care and attention.",
+"ipaUs": "/rɪˈkwaɪər/",
+"ipaUk": "/rɪˈkwaɪə/"
+},
+{
+"word": "requirement",
+"pos": "名词",
+"meaning": "要求；必要条件；必需品",
+"example": "the basic requirements of life",
+"ipaUs": "/rɪˈkwaɪərmənt/",
+"ipaUk": "/rɪˈkwaɪəmənt/"
+},
+{
+"word": "rescue",
+"pos": "动词",
+"meaning": "营救；援救",
+"example": "The coastguard rescued six people from the sinking boat.",
+"ipaUs": "/ˈreskjuː/",
+"ipaUk": "/ˈreskjuː/"
+},
+{
+"word": "reservation",
+"pos": "名词",
+"meaning": "预约，预订；保留",
+"example": "I'll call the restaurant and make a reservation.",
+"ipaUs": "/ˌrezərˈveɪʃn/",
+"ipaUk": "/ˌrezəˈveɪʃn/"
+},
+{
+"word": "reserve",
+"pos": "动词",
+"meaning": "储备；保留；预约；预订",
+"example": "I'd like to reserve a table for three for eight o'clock.",
+"ipaUs": "/rɪˈzɜːrv/",
+"ipaUk": "/rɪˈzɜːv/"
+},
+{
+"word": "resident",
+"pos": "名词",
+"meaning": "居民；住院医生",
+"example": "a resident of the United States",
+"ipaUs": "/ˈrezɪdənt/",
+"ipaUk": "/ˈrezɪdənt/"
+},
+{
+"word": "resist",
+"pos": "动词",
+"meaning": "抵抗；忍耐，忍住；抵抗，抗拒；忍耐",
+"example": "They are determined to resist pressure to change the law.",
+"ipaUs": "/rɪˈzɪst/",
+"ipaUk": "/rɪˈzɪst/"
+},
+{
+"word": "resolve",
+"pos": "动词",
+"meaning": "决定；溶解；使…分解；决心要做…；解决；决心；分解",
+"example": "resolve something, to resolve an issue/a dispute/a conflict/a crisis",
+"ipaUs": "/rɪˈzɑːlv/",
+"ipaUk": "/rɪˈzɒlv/"
+},
+{
+"word": "resort",
+"pos": "名词",
+"meaning": "凭借，手段；度假胜地；常去之地",
+"example": "seaside/mountain resorts",
+"ipaUs": "/rɪˈzɔːrt/",
+"ipaUk": "/rɪˈzɔːt/"
+},
+{
+"word": "resource",
+"pos": "名词",
+"meaning": "资源，财力；办法；智谋",
+"example": "the exploitation of minerals and other natural resources",
+"ipaUs": "/ˈriːsɔːrs/",
+"ipaUk": "/rɪˈsɔːs/"
+},
+{
+"word": "respect",
+"pos": "动词",
+"meaning": "尊敬，尊重；遵守",
+"example": "I respect Jack's opinion on most subjects.",
+"ipaUs": "/rɪˈspekt/",
+"ipaUk": "/rɪˈspekt/"
+},
+{
+"word": "responsibility",
+"pos": "名词",
+"meaning": "责任，职责；义务",
+"example": "to be in a position of responsibility",
+"ipaUs": "/rɪˌspɑːnsəˈbɪləti/",
+"ipaUk": "/rɪˌspɒnsəˈbɪləti/"
+},
+{
+"word": "retain",
+"pos": "动词",
+"meaning": "保持；雇；记住",
+"example": "to retain your independence",
+"ipaUs": "/rɪˈteɪn/",
+"ipaUk": "/rɪˈteɪn/"
+},
+{
+"word": "retire",
+"pos": "动词",
+"meaning": "退休；撤退；退却；退休；离开；收回",
+"example": "He is retiring next year after 30 years with the company.",
+"ipaUs": "/rɪˈtaɪər/",
+"ipaUk": "/rɪˈtaɪə/"
+},
+{
+"word": "reveal",
+"pos": "动词",
+"meaning": "显示；透露；揭露；泄露",
+"example": "reveal something, to reveal a secret",
+"ipaUs": "/rɪˈviːl/",
+"ipaUk": "/rɪˈviːl/"
+},
+{
+"word": "revise",
+"pos": "动词",
+"meaning": "修订；校订；复习功课；修正；复习；校订",
+"example": "I can see I will have to revise my opinions of his abilities now.",
+"ipaUs": "/rɪˈvaɪz/",
+"ipaUk": "/rɪˈvaɪz/"
+},
+{
+"word": "revolution",
+"pos": "名词",
+"meaning": "革命；旋转；运行；循环",
+"example": "a socialist revolution",
+"ipaUs": "/ˌrevəˈluːʃn/",
+"ipaUk": "/ˌrevəˈluːʃn/"
+},
+{
+"word": "reward",
+"pos": "动词",
+"meaning": "奖励；奖赏",
+"example": "She was rewarded for her efforts with a cash bonus.",
+"ipaUs": "/rɪˈwɔːrd/",
+"ipaUk": "/rɪˈwɔːd/"
+},
+{
+"word": "rhythm",
+"pos": "名词",
+"meaning": "节奏；韵律",
+"example": "to dance to the rhythm of the music",
+"ipaUs": "/ˈrɪðəm/",
+"ipaUk": "/ˈrɪðəm/"
+},
+{
+"word": "risk",
+"pos": "动词",
+"meaning": "冒…的危险",
+"example": "He risked his life to save her.",
+"ipaUs": "/rɪsk/",
+"ipaUk": "/rɪsk/"
+},
+{
+"word": "robot",
+"pos": "名词",
+"meaning": "机器人；遥控设备，自动机械；机械般工作的人",
+"example": "These cars are built by robots.",
+"ipaUs": "/ˈrəʊbɑːt/",
+"ipaUk": "/ˈrəʊbɒt/"
+},
+{
+"word": "rubber",
+"pos": "名词",
+"meaning": "橡胶；橡皮；合成橡胶；按摩师",
+"example": "a ball made of rubber",
+"ipaUs": "/ˈrʌbər/",
+"ipaUk": "/ˈrʌbə/"
+},
+{
+"word": "rugby",
+"pos": "名词",
+"meaning": "rugby",
+"example": "to play a game of rugby",
+"ipaUs": "/ˈrʌɡbi/",
+"ipaUk": "/ˈrʌɡbi/"
+},
+{
+"word": "safety",
+"pos": "名词",
+"meaning": "安全；保险；安全设备；保险装置；安打",
+"example": "in safety, a place where children can play in safety",
+"ipaUs": "/ˈseɪfti/",
+"ipaUk": "/ˈseɪfti/"
+},
+{
+"word": "sailor",
+"pos": "名词",
+"meaning": "水手，海员；乘船者",
+"example": "a crew of two officers and 13 sailors",
+"ipaUs": "/ˈseɪlər/",
+"ipaUk": "/ˈseɪlə/"
+},
+{
+"word": "sample",
+"pos": "名词",
+"meaning": "样品；样本；例子",
+"example": "The interviews were given to a random sample of students.",
+"ipaUs": "/ˈsæmpl/",
+"ipaUk": "/ˈsɑːmpl/"
+},
+{
+"word": "satellite",
+"pos": "名词",
+"meaning": "卫星；人造卫星；随从；卫星国家",
+"example": "Let me give you an example with 'satellite'.",
+"ipaUs": "/ˈsætəlaɪt/",
+"ipaUk": "/ˈsætəlaɪt/"
+},
+{
+"word": "satisfy",
+"pos": "动词",
+"meaning": "令人满意；令人满足；满足；说服，使相信；使满意，使高兴",
+"example": "Nothing satisfies him—he's always complaining.",
+"ipaUs": "/ˈsætɪsfaɪ/",
+"ipaUk": "/ˈsætɪsfaɪ/"
+},
+{
+"word": "saving",
+"pos": "名词",
+"meaning": "节约；挽救；存款",
+"example": "Buy three and make a saving of 55p.",
+"ipaUs": "/ˈseɪvɪŋ/",
+"ipaUk": "/ˈseɪvɪŋ/"
+},
+{
+"word": "scale",
+"pos": "名词",
+"meaning": "规模；比例；鳞；刻度；天平；数值范围",
+"example": "They entertain on a large scale (= they hold expensive parties with a lot of guests).",
+"ipaUs": "/skeɪl/",
+"ipaUk": "/skeɪl/"
+},
+{
+"word": "scheme",
+"pos": "名词",
+"meaning": "scheme",
+"example": "a training scheme",
+"ipaUs": "/skiːm/",
+"ipaUk": "/skiːm/"
+},
+{
+"word": "scream",
+"pos": "动词",
+"meaning": "尖叫；呼啸；发出尖锐刺耳的声音；令人触目惊心；尖声喊叫；大叫大嚷着要求",
+"example": "There was a bang and I heard someone scream.",
+"ipaUs": "/skriːm/",
+"ipaUk": "/skriːm/"
+},
+{
+"word": "script",
+"pos": "名词",
+"meaning": "脚本；手迹；书写用的字母",
+"example": "That line isn't in the original script.",
+"ipaUs": "/skrɪpt/",
+"ipaUk": "/skrɪpt/"
+},
+{
+"word": "sculpture",
+"pos": "名词",
+"meaning": "雕塑；雕刻；刻蚀",
+"example": "a marble sculpture of Venus",
+"ipaUs": "/ˈskʌlptʃər/",
+"ipaUk": "/ˈskʌlptʃə/"
+},
+{
+"word": "sector",
+"pos": "名词",
+"meaning": "部门；扇形，扇区；象限仪；函数尺",
+"example": "the service/banking/manufacturing/financial sector",
+"ipaUs": "/ˈsektər/",
+"ipaUk": "/ˈsektə/"
+},
+{
+"word": "secure",
+"pos": "动词",
+"meaning": "保护；弄到；招致；缚住；获得安全；船抛锚；停止工作",
+"example": "secure something, to secure a contract/deal/funding",
+"ipaUs": "/sɪˈkjʊr/",
+"ipaUk": "/sɪˈkjʊə/"
+},
+{
+"word": "security",
+"pos": "名词",
+"meaning": "安全；保证；证券；抵押品",
+"example": "national/homeland security (= the defence of a country)",
+"ipaUs": "/sɪˈkjʊrəti/",
+"ipaUk": "/sɪˈkjʊərəti/"
+},
+{
+"word": "select",
+"pos": "动词",
+"meaning": "挑选；选拔；挑选",
+"example": "He hasn't been selected for the team.",
+"ipaUs": "/sɪˈlekt/",
+"ipaUk": "/sɪˈlekt/"
+},
+{
+"word": "selection",
+"pos": "名词",
+"meaning": "选择，挑选；选集；精选品",
+"example": "She took a long time to make her selection.",
+"ipaUs": "/sɪˈlekʃn/",
+"ipaUk": "/sɪˈlekʃn/"
+},
+{
+"word": "sequence",
+"pos": "名词",
+"meaning": "序列；顺序；续发事件",
+"example": "He described the sequence of events leading up to the robbery.",
+"ipaUs": "/ˈsiːkwəns/",
+"ipaUk": "/ˈsiːkwəns/"
+},
+{
+"word": "seriously",
+"pos": "副词",
+"meaning": "认真地；严重地，严肃地",
+"example": "to be seriously ill/injured/wounded/hurt",
+"ipaUs": "/ˈsɪriəsli/",
+"ipaUk": "/ˈsɪəriəsli/"
+},
+{
+"word": "servant",
+"pos": "名词",
+"meaning": "仆人，佣人；公务员；雇工",
+"example": "a domestic servant",
+"ipaUs": "/ˈsɜːrvənt/",
+"ipaUk": "/ˈsɜːvənt/"
+},
+{
+"word": "session",
+"pos": "名词",
+"meaning": "会议；（法庭的）开庭；（议会等的）开会；学期；讲习会",
+"example": "a training/practice session",
+"ipaUs": "/ˈseʃn/",
+"ipaUk": "/ˈseʃn/"
+},
+{
+"word": "setting",
+"pos": "名词",
+"meaning": "环境；安装；布置；沉落",
+"example": "a rural/an ideal/a beautiful/an idyllic setting",
+"ipaUs": "/ˈsetɪŋ/",
+"ipaUk": "/ˈsetɪŋ/"
+},
+{
+"word": "settle",
+"pos": "动词",
+"meaning": "解决；定居；沉淀；下陷；解决；安排；使…定居",
+"example": "settle something, to settle a dispute/a matter/an issue",
+"ipaUs": "/ˈsetl/",
+"ipaUk": "/ˈsetl/"
+},
+{
+"word": "shade",
+"pos": "名词",
+"meaning": "树荫；阴影；阴凉处；遮阳物；（照片等的）明暗度；少量、些微；细微的差别",
+"example": "The shade of the pine tree provided some protection from the sun.",
+"ipaUs": "/ʃeɪd/",
+"ipaUk": "/ʃeɪd/"
+},
+{
+"word": "shadow",
+"pos": "名词",
+"meaning": "阴影；影子；幽灵；庇护；隐蔽处",
+"example": "The children were having fun",
+"ipaUs": "/ˈʃædoʊ/",
+"ipaUk": "/ˈʃædəʊ/"
+},
+{
+"word": "shame",
+"pos": "名词",
+"meaning": "羞耻，羞愧；憾事，带来耻辱的人",
+"example": "She's retiring because of ill health",
+"ipaUs": "/ʃeɪm/",
+"ipaUk": "/ʃeɪm/"
+},
+{
+"word": "shell",
+"pos": "名词",
+"meaning": "壳，贝壳；炮弹；外形",
+"example": "We collected shells on the beach.",
+"ipaUs": "/ʃel/",
+"ipaUk": "/ʃel/"
+},
+{
+"word": "shelter",
+"pos": "动词",
+"meaning": "保护；使掩蔽；躲避，避难",
+"example": "Trees shelter the house from the wind.",
+"ipaUs": "/ˈʃeltər/",
+"ipaUk": "/ˈʃeltə/"
+},
+{
+"word": "shift",
+"pos": "名词",
+"meaning": "移动；变化；手段；轮班",
+"example": "to work a shift",
+"ipaUs": "/ʃɪft/",
+"ipaUk": "/ʃɪft/"
+},
+{
+"word": "shine",
+"pos": "动词",
+"meaning": "照射，擦亮；把…的光投向",
+"example": "The sun shone brightly in a cloudless sky.",
+"ipaUs": "/ʃaɪn/",
+"ipaUk": "/ʃaɪn/"
+},
+{
+"word": "shock",
+"pos": "动词",
+"meaning": "使休克；使震惊；使震动；使受电击；把…堆成禾束堆；感到震惊；受到震动；堆成禾束堆",
+"example": "President Kennedy's assassination in Dallas on November 22",
+"ipaUs": "/ʃɑːk/",
+"ipaUk": "/ʃɒk/"
+},
+{
+"word": "shoot",
+"pos": "动词",
+"meaning": "射击，射中；拍摄；发芽；使爆炸；给…注射；射击；发芽；拍电影",
+"example": "Don't shoot—I surrender.",
+"ipaUs": "/ʃuːt/",
+"ipaUk": "/ʃuːt/"
+},
+{
+"word": "shooting",
+"pos": "名词",
+"meaning": "射击；打猎；摄影；射门",
+"example": "Terrorist groups claimed responsibility for the shootings and bomb attacks.",
+"ipaUs": "/ˈʃuːtɪŋ/",
+"ipaUk": "/ˈʃuːtɪŋ/"
+},
+{
+"word": "sight",
+"pos": "名词",
+"meaning": "视力；景象；眼界；见解",
+"example": "to lose your sight (= to become blind)",
+"ipaUs": "/saɪt/",
+"ipaUk": "/saɪt/"
+},
+{
+"word": "silence",
+"pos": "名词",
+"meaning": "沉默；寂静；缄默；不谈；无声状态",
+"example": "Their footsteps echoed in the silence.",
+"ipaUs": "/ˈsaɪləns/",
+"ipaUk": "/ˈsaɪləns/"
+},
+{
+"word": "similarity",
+"pos": "名词",
+"meaning": "类似；相似点",
+"example": "The report highlights the similarity between the two groups.",
+"ipaUs": "/ˌsɪməˈlærəti/",
+"ipaUk": "/ˌsɪməˈlærəti/"
+},
+{
+"word": "similarly",
+"pos": "副词",
+"meaning": "同样地；类似于",
+"example": "It is a little cheaper than other similarly sized cars.",
+"ipaUs": "/ˈsɪmələrli/",
+"ipaUk": "/ˈsɪmələli/"
+},
+{
+"word": "slave",
+"pos": "名词",
+"meaning": "奴隶；从动装置",
+"example": "A former slave",
+"ipaUs": "/sleɪv/",
+"ipaUk": "/sleɪv/"
+},
+{
+"word": "slice",
+"pos": "动词",
+"meaning": "切下；把…分成部分；将…切成薄片；切开；割破",
+"example": "to slice (up) onions",
+"ipaUs": "/slaɪs/",
+"ipaUk": "/slaɪs/"
+},
+{
+"word": "slide",
+"pos": "动词",
+"meaning": "滑动；使滑动；悄悄地迅速放置；滑动；滑落；不知不觉陷入",
+"example": "As I turned left on a bend",
+"ipaUs": "/slaɪd/",
+"ipaUk": "/slaɪd/"
+},
+{
+"word": "slightly",
+"pos": "副词",
+"meaning": "些微地，轻微地；纤细地",
+"example": "a slightly different version",
+"ipaUs": "/ˈslaɪtli/",
+"ipaUk": "/ˈslaɪtli/"
+},
+{
+"word": "slope",
+"pos": "动词",
+"meaning": "倾斜；使倾斜；扛；倾斜；逃走",
+"example": "a sloping roof",
+"ipaUs": "/sloʊp/",
+"ipaUk": "/sləʊp/"
+},
+{
+"word": "software",
+"pos": "名词",
+"meaning": "软件",
+"example": "management/editing software",
+"ipaUs": "/ˈsɔːftwer/",
+"ipaUk": "/ˈsɒftweə/"
+},
+{
+"word": "solid",
+"pos": "名词",
+"meaning": "固体；立方体",
+"example": "liquids and solids",
+"ipaUs": "/ˈsɑːlɪd/",
+"ipaUk": "/ˈsɒlɪd/"
+},
+{
+"word": "somewhat",
+"pos": "副词",
+"meaning": "有点；多少；几分；稍微",
+"example": "somewhat different/similar",
+"ipaUs": "/ˈsʌmwʌt/",
+"ipaUk": "/ˈsʌmwɒt/"
+},
+{
+"word": "specialist",
+"pos": "名词",
+"meaning": "专家；专门医师",
+"example": "specialist in something, a specialist in Japanese history",
+"ipaUs": "/ˈspeʃəlɪst/",
+"ipaUk": "/ˈspeʃəlɪst/"
+},
+{
+"word": "species",
+"pos": "名词",
+"meaning": "物种；种类",
+"example": "a conservation area for endangered species",
+"ipaUs": "/ˈspiːʃiːz/",
+"ipaUk": "/ˈspiːʃiːz/"
+},
+{
+"word": "spending",
+"pos": "名词",
+"meaning": "花费；开销",
+"example": "Let me give you an example with 'spending'.",
+"ipaUs": "/ˈspendɪŋ/",
+"ipaUk": "/ˈspendɪŋ/"
+},
+{
+"word": "spirit",
+"pos": "名词",
+"meaning": "精神；心灵；情绪；志气；烈酒",
+"example": "You are underestimating the power of the human spirit to overcome difficulties.",
+"ipaUs": "/ˈspɪrɪt/",
+"ipaUk": "/ˈspɪrɪt/"
+},
+{
+"word": "split",
+"pos": "动词",
+"meaning": "分离；使分离；劈开；离开；分解；离开；被劈开；断绝关系",
+"example": "He was a member of the team that split the atom in 1932.",
+"ipaUs": "/splɪt/",
+"ipaUk": "/splɪt/"
+},
+{
+"word": "sponsor",
+"pos": "动词",
+"meaning": "赞助；发起",
+"example": "Sports events are no longer sponsored by the tobacco industry.",
+"ipaUs": "/ˈspɑːnsər/",
+"ipaUk": "/ˈspɒnsə/"
+},
+{
+"word": "spread",
+"pos": "动词",
+"meaning": "传播，散布；展开；伸展；铺开；传播；伸展",
+"example": "The news had spread and was causing great excitement.",
+"ipaUs": "/spred/",
+"ipaUk": "/spred/"
+},
+{
+"word": "stadium",
+"pos": "名词",
+"meaning": "体育场；露天大型运动场",
+"example": "a football/sports stadium",
+"ipaUs": "/ˈsteɪdiəm/",
+"ipaUk": "/ˈsteɪdiəm/"
+},
+{
+"word": "staff",
+"pos": "名词",
+"meaning": "职员；参谋；棒；支撑",
+"example": "Let me give you an example with 'staff'.",
+"ipaUs": "/stæf/",
+"ipaUk": "/stɑːf/"
+},
+{
+"word": "standard",
+"pos": "名词",
+"meaning": "标准；水准；旗；度量衡标准",
+"example": "There has been a fall in living standards.",
+"ipaUs": "/ˈstændərd/",
+"ipaUk": "/ˈstændəd/"
+},
+{
+"word": "stare",
+"pos": "动词",
+"meaning": "凝视，盯着看；凝视，盯着看；显眼",
+"example": "I screamed and everyone stared.",
+"ipaUs": "/ster/",
+"ipaUk": "/steə/"
+},
+{
+"word": "statistic",
+"pos": "名词",
+"meaning": "统计数值",
+"example": "Analysis of crime statistics showed high levels of violent crime within the area.",
+"ipaUs": "/stəˈtɪstɪk/",
+"ipaUk": "/stəˈtɪstɪk/"
+},
+{
+"word": "statue",
+"pos": "名词",
+"meaning": "雕像，塑像",
+"example": "a bronze/marble statue",
+"ipaUs": "/ˈstætʃuː/",
+"ipaUk": "/ˈstætʃuː/"
+},
+{
+"word": "status",
+"pos": "名词",
+"meaning": "地位；状态；情形；重要身份",
+"example": "They were granted refugee status.",
+"ipaUs": "/ˈsteɪtəs/",
+"ipaUk": "/ˈsteɪtəs/"
+},
+{
+"word": "steel",
+"pos": "名词",
+"meaning": "钢铁；钢制品；坚固",
+"example": "the iron and steel industry",
+"ipaUs": "/stiːl/",
+"ipaUk": "/stiːl/"
+},
+{
+"word": "stick",
+"pos": "动词",
+"meaning": "坚持；伸出；粘住；刺，戳；伸出；粘贴",
+"example": "He stuck a stamp on the envelope.",
+"ipaUs": "/stɪk/",
+"ipaUk": "/stɪk/"
+},
+{
+"word": "stranger",
+"pos": "名词",
+"meaning": "陌生人；外地人；局外人",
+"example": "There was a complete stranger sitting at my desk.",
+"ipaUs": "/ˈstreɪndʒər/",
+"ipaUk": "/ˈstreɪndʒə/"
+},
+{
+"word": "stream",
+"pos": "名词",
+"meaning": "溪流；流动；潮流；光线",
+"example": "a mountain stream",
+"ipaUs": "/striːm/",
+"ipaUk": "/striːm/"
+},
+{
+"word": "strength",
+"pos": "名词",
+"meaning": "力量；力气；兵力；长处",
+"example": "He pushed against the rock with all his strength.",
+"ipaUs": "/streŋkθ/",
+"ipaUk": "/streŋkθ/"
+},
+{
+"word": "stretch",
+"pos": "动词",
+"meaning": "伸展,张开；（大量地）使用，消耗（金钱，时间）",
+"example": "Is there any way of stretching shoes?",
+"ipaUs": "/stretʃ/",
+"ipaUk": "/stretʃ/"
+},
+{
+"word": "strike",
+"pos": "动词",
+"meaning": "打，打击；罢工；敲，敲击；抓；打动；穿透；打，击；罢工；撞击，冲击；侵袭；打动；到达",
+"example": "The ship struck a rock.",
+"ipaUs": "/straɪk/",
+"ipaUk": "/straɪk/"
+},
+{
+"word": "string",
+"pos": "名词",
+"meaning": "线，弦，细绳；一串，一行",
+"example": "Let me give you an example with 'string'.",
+"ipaUs": "/strɪŋ/",
+"ipaUk": "/strɪŋ/"
+},
+{
+"word": "strongly",
+"pos": "副词",
+"meaning": "强有力地；坚强地；激烈地；气味浓地",
+"example": "a strongly worded protest",
+"ipaUs": "/ˈstrɔːŋli/",
+"ipaUk": "/ˈstrɒŋli/"
+},
+{
+"word": "struggle",
+"pos": "动词",
+"meaning": "使劲移动；尽力使得；奋斗，努力；挣扎",
+"example": "life as a struggling artist (= one who is very poor)",
+"ipaUs": "/ˈstrʌɡl/",
+"ipaUk": "/ˈstrʌɡl/"
+},
+{
+"word": "studio",
+"pos": "名词",
+"meaning": "工作室；演播室；画室；电影制片厂",
+"example": "a television/recording studio",
+"ipaUs": "/ˈstuːdiəʊ/",
+"ipaUk": "/ˈstjuːdiəʊ/"
+},
+{
+"word": "stuff",
+"pos": "名词",
+"meaning": "东西；材料；填充物；素材资料",
+"example": "What's all that sticky stuff on the carpet?",
+"ipaUs": "/stʌf/",
+"ipaUk": "/stʌf/"
+},
+{
+"word": "submit",
+"pos": "动词",
+"meaning": "提交；服从；使服从；主张；呈递",
+"example": "submit something, to submit an application/a claim/a proposal",
+"ipaUs": "/səbˈmɪt/",
+"ipaUk": "/səbˈmɪt/"
+},
+{
+"word": "substance",
+"pos": "名词",
+"meaning": "物质；实质；资产；主旨",
+"example": "a sticky substance",
+"ipaUs": "/ˈsʌbstəns/",
+"ipaUk": "/ˈsʌbstəns/"
+},
+{
+"word": "successfully",
+"pos": "副词",
+"meaning": "成功地；顺利地",
+"example": "She had already successfully completed these courses.",
+"ipaUs": "/səkˈsesfəli/",
+"ipaUk": "/səkˈsesfəli/"
+},
+{
+"word": "suffer",
+"pos": "动词",
+"meaning": "遭受，忍受；受痛苦；经验；受损害；遭受；忍受；经历",
+"example": "I hate to see animals suffering.",
+"ipaUs": "/ˈsʌfər/",
+"ipaUk": "/ˈsʌfə/"
+},
+{
+"word": "summarize",
+"pos": "动词",
+"meaning": "总结；概述；作总结；作概括",
+"example": "This essay briefly summarizes some of our approaches.",
+"ipaUs": "/ˈsʌməraɪz/",
+"ipaUk": "/ˈsʌməraɪz/"
+},
+{
+"word": "summary",
+"pos": "名词",
+"meaning": "概要，摘要，总结",
+"example": "a news summary",
+"ipaUs": "/ˈsʌməri/",
+"ipaUk": "/ˈsʌməri/"
+},
+{
+"word": "supply",
+"pos": "动词",
+"meaning": "供给，提供；补充；供给；替代",
+"example": "The company supplied sports equipment to schools.",
+"ipaUs": "/səˈplaɪ/",
+"ipaUk": "/səˈplaɪ/"
+},
+{
+"word": "surface",
+"pos": "名词",
+"meaning": "表面；表层；外观",
+"example": "We need a flat",
+"ipaUs": "/ˈsɜːrfɪs/",
+"ipaUk": "/ˈsɜːfɪs/"
+},
+{
+"word": "surgery",
+"pos": "名词",
+"meaning": "外科；外科手术；手术室；诊疗室",
+"example": "major/minor surgery",
+"ipaUs": "/ˈsɜːrdʒəri/",
+"ipaUk": "/ˈsɜːdʒəri/"
+},
+{
+"word": "surround",
+"pos": "动词",
+"meaning": "围绕；包围",
+"example": "Tall trees surround the lake.",
+"ipaUs": "/səˈraʊnd/",
+"ipaUk": "/səˈraʊnd/"
+},
+{
+"word": "survive",
+"pos": "动词",
+"meaning": "幸存；活下来；幸存；生还；幸免于；比...活得长",
+"example": "She was the last surviving member of the family.",
+"ipaUs": "/sərˈvaɪv/",
+"ipaUk": "/səˈvaɪv/"
+},
+{
+"word": "suspect",
+"pos": "动词",
+"meaning": "怀疑；猜想；怀疑；猜想",
+"example": "As I had suspected all along",
+"ipaUs": "/səˈspekt/",
+"ipaUk": "/səˈspekt/"
+},
+{
+"word": "swear",
+"pos": "动词",
+"meaning": "发誓；咒骂；发誓，宣誓；诅咒",
+"example": "She fell over and swore loudly.",
+"ipaUs": "/swer/",
+"ipaUk": "/sweə/"
+},
+{
+"word": "sweep",
+"pos": "动词",
+"meaning": "扫除；猛拉；掸去；扫，打扫；席卷；扫视；袭击",
+"example": "sweep (something), to sweep the floor",
+"ipaUs": "/swiːp/",
+"ipaUk": "/swiːp/"
+},
+{
+"word": "switch",
+"pos": "动词",
+"meaning": "转换；抽打；换防；转换；用鞭子等抽打",
+"example": "We're in the process of switching over to a new system of invoicing.",
+"ipaUs": "/swɪtʃ/",
+"ipaUk": "/swɪtʃ/"
+},
+{
+"word": "sympathy",
+"pos": "名词",
+"meaning": "同情；慰问；赞同",
+"example": "sympathy for somebody, to express/feel sympathy for somebody",
+"ipaUs": "/ˈsɪmpəθi/",
+"ipaUk": "/ˈsɪmpəθi/"
+},
+{
+"word": "symptom",
+"pos": "名词",
+"meaning": "症状；征兆",
+"example": "Symptoms include a headache and sore throat.",
+"ipaUs": "/ˈsɪmptəm/",
+"ipaUk": "/ˈsɪmptəm/"
+},
+{
+"word": "talent",
+"pos": "名词",
+"meaning": "才能；天才；天资",
+"example": "The festival showcases the talent of young musicians.",
+"ipaUs": "/ˈtælənt/",
+"ipaUk": "/ˈtælənt/"
+},
+{
+"word": "technique",
+"pos": "名词",
+"meaning": "技巧，技术；手法",
+"example": "management techniques",
+"ipaUs": "/tekˈniːk/",
+"ipaUk": "/tekˈniːk/"
+},
+{
+"word": "theme",
+"pos": "名词",
+"meaning": "主题；主旋律；题目",
+"example": "Let me give you an example with 'theme'.",
+"ipaUs": "/θiːm/",
+"ipaUk": "/θiːm/"
+},
+{
+"word": "theory",
+"pos": "名词",
+"meaning": "理论；原理；学说；推测",
+"example": "theory of something, the theory of evolution/relativity",
+"ipaUs": "/ˈθiːəri/",
+"ipaUk": "/ˈθɪəri/"
+},
+{
+"word": "therapy",
+"pos": "名词",
+"meaning": "治疗，疗法",
+"example": "He is receiving therapy for cancer.",
+"ipaUs": "/ˈθerəpi/",
+"ipaUk": "/ˈθerəpi/"
+},
+{
+"word": "therefore",
+"pos": "副词",
+"meaning": "因此；所以",
+"example": "He's only 17 and therefore not eligible to vote.",
+"ipaUs": "/ˈðerfɔːr/",
+"ipaUk": "/ˈðeəfɔː/"
+},
+{
+"word": "threat",
+"pos": "名词",
+"meaning": "威胁，恐吓；凶兆",
+"example": "threat against somebody/something, to make threats against somebody",
+"ipaUs": "/θret/",
+"ipaUk": "/θret/"
+},
+{
+"word": "threaten",
+"pos": "动词",
+"meaning": "威胁；恐吓；预示；威胁；可能来临",
+"example": "They broke my windows and threatened me.",
+"ipaUs": "/ˈθretn/",
+"ipaUk": "/ˈθretn/"
+},
+{
+"word": "throat",
+"pos": "名词",
+"meaning": "喉咙；嗓子，嗓音；窄路",
+"example": "a sore throat",
+"ipaUs": "/θroʊt/",
+"ipaUk": "/θrəʊt/"
+},
+{
+"word": "throughout",
+"pos": "副词",
+"meaning": "自始至终，到处；全部",
+"example": "They export their products to markets throughout the world.",
+"ipaUs": "/θruːˈaʊt/",
+"ipaUk": "/θruːˈaʊt/"
+},
+{
+"word": "tongue",
+"pos": "名词",
+"meaning": "舌头；语言",
+"example": "He clicked his tongue to attract their attention.",
+"ipaUs": "/tʌŋ/",
+"ipaUk": "/tʌŋ/"
+},
+{
+"word": "total",
+"pos": "名词",
+"meaning": "总数，合计",
+"example": "You got 47 points on the written examination and 18 on the oral",
+"ipaUs": "/ˈtoʊtl/",
+"ipaUk": "/ˈtəʊtl/"
+},
+{
+"word": "totally",
+"pos": "副词",
+"meaning": "完全地",
+"example": "They come from totally different cultures.",
+"ipaUs": "/ˈtoʊtəli/",
+"ipaUk": "/ˈtəʊtəli/"
+},
+{
+"word": "transfer",
+"pos": "动词",
+"meaning": "使转移；调任；转让；转学；换车",
+"example": "The film studio is transferring to Hollywood.",
+"ipaUs": "/trænsˈfɜːr/",
+"ipaUk": "/trænsˈfɜː/"
+},
+{
+"word": "transform",
+"pos": "动词",
+"meaning": "改变，使…变形；转换；变换，改变；转化",
+"example": "The photochemical reactions transform the light into electrical impulses.",
+"ipaUs": "/trænsˈfɔːrm/",
+"ipaUk": "/trænsˈfɔːm/"
+},
+{
+"word": "translate",
+"pos": "动词",
+"meaning": "翻译；转化；解释；转变为；调动；翻译",
+"example": "He translated the letter into English.",
+"ipaUs": "/trænzˈleɪt/",
+"ipaUk": "/trænzˈleɪt/"
+},
+{
+"word": "translation",
+"pos": "名词",
+"meaning": "翻译；译文；转化；调任",
+"example": "an error in translation",
+"ipaUs": "/trænzˈleɪʃn/",
+"ipaUk": "/trænzˈleɪʃn/"
+},
+{
+"word": "treat",
+"pos": "动词",
+"meaning": "探讨；请客；协商；治疗；对待；探讨；视为",
+"example": "treat somebody/something with something, to treat people with respect",
+"ipaUs": "/triːt/",
+"ipaUk": "/triːt/"
+},
+{
+"word": "treatment",
+"pos": "名词",
+"meaning": "治疗，疗法；处理；对待",
+"example": "The drug is used in the treatment of depression.",
+"ipaUs": "/ˈtriːtmənt/",
+"ipaUk": "/ˈtriːtmənt/"
+},
+{
+"word": "trend",
+"pos": "名词",
+"meaning": "趋势，倾向；走向",
+"example": "social/economic/political/demographic trends",
+"ipaUs": "/trend/",
+"ipaUk": "/trend/"
+},
+{
+"word": "trial",
+"pos": "名词",
+"meaning": "试验；审讯；努力；磨炼",
+"example": "a murder/criminal trial",
+"ipaUs": "/ˈtraɪəl/",
+"ipaUk": "/ˈtraɪəl/"
+},
+{
+"word": "trick",
+"pos": "动词",
+"meaning": "欺骗；哄骗；装饰；打扮；哄骗；戏弄",
+"example": "I'd been tricked and I felt stupid.",
+"ipaUs": "/trɪk/",
+"ipaUk": "/trɪk/"
+},
+{
+"word": "trust",
+"pos": "动词",
+"meaning": "信任，信赖；盼望；赊卖给；信任，信赖；依靠",
+"example": "She trusts Alan implicitly.",
+"ipaUs": "/trʌst/",
+"ipaUk": "/trʌst/"
+},
+{
+"word": "truth",
+"pos": "名词",
+"meaning": "真理；事实；诚实；实质",
+"example": "Do you think she's telling the truth?",
+"ipaUs": "/truːθ/",
+"ipaUk": "/truːθ/"
+},
+{
+"word": "tunnel",
+"pos": "名词",
+"meaning": "隧道；坑道；洞穴通道",
+"example": "a railway/railroad tunnel",
+"ipaUs": "/ˈtʌnl/",
+"ipaUk": "/ˈtʌnl/"
+},
+{
+"word": "ultimately",
+"pos": "副词",
+"meaning": "最后；根本；基本上",
+"example": "A poor diet will ultimately lead to illness.",
+"ipaUs": "/ˈʌltɪmətli/",
+"ipaUk": "/ˈʌltɪmətli/"
+},
+{
+"word": "underwear",
+"pos": "名词",
+"meaning": "内衣物",
+"example": "I never wear underwear.",
+"ipaUs": "/ˈʌndərwer/",
+"ipaUk": "/ˈʌndəweə/"
+},
+{
+"word": "unemployment",
+"pos": "名词",
+"meaning": "失业；失业率；失业人数",
+"example": "an area of high/low unemployment",
+"ipaUs": "/ˌʌnɪmˈplɔɪmənt/",
+"ipaUk": "/ˌʌnɪmˈplɔɪmənt/"
+},
+{
+"word": "union",
+"pos": "名词",
+"meaning": "联盟，协会；工会；联合",
+"example": "I've joined the union.",
+"ipaUs": "/ˈjuːniən/",
+"ipaUk": "/ˈjuːniən/"
+},
+{
+"word": "universe",
+"pos": "名词",
+"meaning": "宇宙；世界；领域",
+"example": "Could there be intelligent life elsewhere in the universe?",
+"ipaUs": "/ˈjuːnɪvɜːrs/",
+"ipaUk": "/ˈjuːnɪvɜːs/"
+},
+{
+"word": "upset",
+"pos": "动词",
+"meaning": "使心烦；颠覆；扰乱；翻倒",
+"example": "This decision is likely to upset a lot of people.",
+"ipaUs": "/ʌpˈset/",
+"ipaUk": "/ʌpˈset/"
+},
+{
+"word": "upwards",
+"pos": "副词",
+"meaning": "upwards",
+"example": "Place your hands on the table with the palms facing upwards.",
+"ipaUs": "/ˈʌpwərdz/",
+"ipaUk": "/ˈʌpwədz/"
+},
+{
+"word": "value",
+"pos": "名词",
+"meaning": "值；价值；价格；重要性；确切涵义",
+"example": "Let me give you an example with 'value'.",
+"ipaUs": "/ˈvæljuː/",
+"ipaUk": "/ˈvæljuː/"
+},
+{
+"word": "venue",
+"pos": "名词",
+"meaning": "审判地；犯罪地点；发生地点；集合地点",
+"example": "The band will be playing at 20 different venues on their UK tour.",
+"ipaUs": "/ˈvenjuː/",
+"ipaUk": "/ˈvenjuː/"
+},
+{
+"word": "version",
+"pos": "名词",
+"meaning": "版本；译文；倒转术",
+"example": "version of something, the latest version of the software package",
+"ipaUs": "/ˈvɜːrʒn/",
+"ipaUk": "/ˈvɜːʃn/"
+},
+{
+"word": "victim",
+"pos": "名词",
+"meaning": "受害人；牺牲品；牺牲者",
+"example": "shooting/murder victims",
+"ipaUs": "/ˈvɪktɪm/",
+"ipaUk": "/ˈvɪktɪm/"
+},
+{
+"word": "victory",
+"pos": "名词",
+"meaning": "胜利；成功；克服",
+"example": "to win a narrow victory",
+"ipaUs": "/ˈvɪktəri/",
+"ipaUk": "/ˈvɪktəri/"
+},
+{
+"word": "viewer",
+"pos": "名词",
+"meaning": "观察者；观看者；观众；指示器",
+"example": "The programme attracted millions of viewers.",
+"ipaUs": "/ˈvjuːər/",
+"ipaUk": "/ˈvjuːə/"
+},
+{
+"word": "violence",
+"pos": "名词",
+"meaning": "暴力；侵犯；激烈；歪曲",
+"example": "Police do not think this killing was a random act of violence.",
+"ipaUs": "/ˈvaɪələns/",
+"ipaUk": "/ˈvaɪələns/"
+},
+{
+"word": "vision",
+"pos": "名词",
+"meaning": "视力；美景；眼力；幻象；想象力；幻视（漫威漫画旗下超级英雄）",
+"example": "to have good/perfect/poor/blurred/normal vision",
+"ipaUs": "/ˈvɪʒn/",
+"ipaUk": "/ˈvɪʒn/"
+},
+{
+"word": "vitamin",
+"pos": "名词",
+"meaning": "维生素；维他命",
+"example": "Let me give you an example with 'vitamin'.",
+"ipaUs": "/ˈvaɪtəmɪn/",
+"ipaUk": "/ˈvɪtəmɪn/"
+},
+{
+"word": "volume",
+"pos": "名词",
+"meaning": "量；体积；卷；音量；大量；册",
+"example": "How do you measure the volume of a gas?",
+"ipaUs": "/ˈvɑːljəm/",
+"ipaUk": "/ˈvɒljuːm/"
+},
+{
+"word": "volunteer",
+"pos": "动词",
+"meaning": "自愿；自愿",
+"example": "He has been volunteering for 11 years now.",
+"ipaUs": "/ˌvɑːlənˈtɪr/",
+"ipaUk": "/ˌvɒlənˈtɪə/"
+},
+{
+"word": "warning",
+"pos": "名词",
+"meaning": "警告；预兆；预告",
+"example": "I had absolutely no warning.",
+"ipaUs": "/ˈwɔːrnɪŋ/",
+"ipaUk": "/ˈwɔːnɪŋ/"
+},
+{
+"word": "waste",
+"pos": "动词",
+"meaning": "浪费；消耗；使荒芜；浪费；变消瘦；挥霍钱财",
+"example": "Stop wasting time and just get on with it!",
+"ipaUs": "/weɪst/",
+"ipaUk": "/weɪst/"
+},
+{
+"word": "weakness",
+"pos": "名词",
+"meaning": "弱点；软弱；嗜好",
+"example": "The disease causes progressive muscle weakness.",
+"ipaUs": "/ˈwiːknəs/",
+"ipaUk": "/ˈwiːknəs/"
+},
+{
+"word": "wealth",
+"pos": "名词",
+"meaning": "财富；大量；富有",
+"example": "the desire to gain wealth and power",
+"ipaUs": "/welθ/",
+"ipaUk": "/welθ/"
+},
+{
+"word": "weapon",
+"pos": "名词",
+"meaning": "武器，兵器",
+"example": "Modern nuclear weapons are much more destructive than either biological or chemical weapons.",
+"ipaUs": "/ˈwepən/",
+"ipaUk": "/ˈwepən/"
+},
+{
+"word": "weigh",
+"pos": "动词",
+"meaning": "权衡；考虑；称…重量；重量为…；具有重要性；成为…的重荷；起锚",
+"example": "How much do you weigh (= how heavy are you)?",
+"ipaUs": "/weɪ/",
+"ipaUk": "/weɪ/"
+},
+{
+"word": "whatever",
+"pos": "代词",
+"meaning": "无论什么；诸如此类",
+"example": "Take whatever action is needed.",
+"ipaUs": "/wətˈevər/",
+"ipaUk": "/wɒtˈevə/"
+},
+{
+"word": "whenever",
+"pos": "连词",
+"meaning": "每当；无论何时",
+"example": "You can ask for help whenever you need it.",
+"ipaUs": "/wenˈevər/",
+"ipaUk": "/wenˈevə/"
+},
+{
+"word": "whereas",
+"pos": "连词",
+"meaning": "然而；鉴于；反之",
+"example": "Some of the studies show positive results",
+"ipaUs": "/ˌwerˈæz/",
+"ipaUk": "/ˌweərˈæz/"
+},
+{
+"word": "wherever",
+"pos": "连词",
+"meaning": "无论在哪里；无论什么情况下",
+"example": "Sit wherever you like.",
+"ipaUs": "/werˈevər/",
+"ipaUk": "/weərˈevə/"
+},
+{
+"word": "whether",
+"pos": "连词",
+"meaning": "是否；不论",
+"example": "He seemed undecided whether to go or stay.",
+"ipaUs": "/ˈweðər/",
+"ipaUk": "/ˈweðə/"
+},
+{
+"word": "whisper",
+"pos": "动词",
+"meaning": "耳语；密谈；飒飒地响；低声说出",
+"example": "Don't you know it's rude to whisper?",
+"ipaUs": "/ˈwɪspər/",
+"ipaUk": "/ˈwɪspə/"
+},
+{
+"word": "wildlife",
+"pos": "名词",
+"meaning": "野生动植物",
+"example": "policies designed to protect wildlife",
+"ipaUs": "/ˈwaɪldlaɪf/",
+"ipaUk": "/ˈwaɪldlaɪf/"
+},
+{
+"word": "witness",
+"pos": "动词",
+"meaning": "目击；证明；为…作证；作证人",
+"example": "to witness an accident/a murder/an attack",
+"ipaUs": "/ˈwɪtnəs/",
+"ipaUk": "/ˈwɪtnəs/"
+},
+{
+"word": "wonder",
+"pos": "动词",
+"meaning": "怀疑；想知道；惊讶；怀疑；惊奇；对…感到惊讶",
+"example": "‘Why do you want to know?’ ‘No particular reason. I was just wondering.’",
+"ipaUs": "/ˈwʌndər/",
+"ipaUk": "/ˈwʌndə/"
+},
+{
+"word": "wound",
+"pos": "动词",
+"meaning": "使受伤；受伤，伤害",
+"example": "He had been wounded in the arm.",
+"ipaUs": "/wuːnd/",
+"ipaUk": "/wuːnd/"
+},
+{
+"word": "youth",
+"pos": "名词",
+"meaning": "青年；青春；年轻；青少年时期",
+"example": "He had been a talented musician in his youth.",
+"ipaUs": "/juːθ/",
+"ipaUk": "/juːθ/"
+},
+{
+"word": "affair",
+"pos": "名词",
+"meaning": "事情；事务；私事；（尤指关系不长久的）风流韵事",
+"example": "world/international affairs",
+"ipaUs": "/əˈfer/",
+"ipaUk": "/əˈfeə/"
+},
+{
+"word": "aircraft",
+"pos": "名词",
+"meaning": "飞机，航空器",
+"example": "Let me give you an example with 'aircraft'.",
+"ipaUs": "/ˈerkræft/",
+"ipaUk": "/ˈeəkrɑːft/"
+},
+{
+"word": "chairman",
+"pos": "名词",
+"meaning": "主席，会长；董事长",
+"example": "Sir Herbert took it upon himself to act as chairman.",
+"ipaUs": "/ˈtʃermən/",
+"ipaUk": "/ˈtʃeəmən/"
+},
+{
+"word": "deliver",
+"pos": "动词",
+"meaning": "交付；发表；递送；释放；给予（打击）；给…接生；实现；传送；履行；投递",
+"example": "I get my food delivered from the supermarket to save time.",
+"ipaUs": "/dɪˈlɪvər/",
+"ipaUk": "/dɪˈlɪvə/"
+},
+{
+"word": "portrait",
+"pos": "名词",
+"meaning": "肖像；描写；半身雕塑像",
+"example": "portrait of somebody, a portrait of his wife",
+"ipaUs": "/ˈpɔːrtrət/",
+"ipaUk": "/ˈpɔːtreɪt/"
+},
+{
+"word": "supporter",
+"pos": "名词",
+"meaning": "支持者；拥护者",
+"example": "Let me give you an example with 'supporter'.",
+"ipaUs": "/səˈpɔːrtər/",
+"ipaUk": "/səˈpɔːtə/"
+},
+{
+"word": "transition",
+"pos": "名词",
+"meaning": "过渡；转变；转换；变调",
+"example": "transition from something to something, the transition from school to full-time work",
+"ipaUs": "/trænˈzɪʃn/",
+"ipaUk": "/trænˈzɪʃn/"
+},
+{
+"word": "friendship",
+"pos": "名词",
+"meaning": "友谊；友爱；友善",
+"example": "They formed a close friendship at college.",
+"ipaUs": "/ˈfrendʃɪp/",
+"ipaUk": "/ˈfrendʃɪp/"
+},
+{
+"word": "leadership",
+"pos": "名词",
+"meaning": "领导能力；领导阶层",
+"example": "a leadership role/position",
+"ipaUs": "/ˈliːdərʃɪp/",
+"ipaUk": "/ˈliːdəʃɪp/"
+},
+{
+"word": "package",
+"pos": "名词",
+"meaning": "包，包裹；套装软件，程序包",
+"example": "A large package has arrived for you.",
+"ipaUs": "/ˈpækɪdʒ/",
+"ipaUk": "/ˈpækɪdʒ/"
+},
+{
+"word": "shelf",
+"pos": "名词",
+"meaning": "架子；搁板；搁板状物；暗礁",
+"example": "I helped him put up some shelves in his bedroom.",
+"ipaUs": "/ʃelf/",
+"ipaUk": "/ʃelf/"
+},
+{
+"word": "border",
+"pos": "名词",
+"meaning": "边境；边界；国界",
+"example": "I live in a small town in the US",
+"ipaUs": "/ˈbɔːrdər/",
+"ipaUk": "/ˈbɔːdə/"
+},
+{
+"word": "custom",
+"pos": "名词",
+"meaning": "习惯，惯例；风俗；海关，关税；经常光顾；（经常性的）顾客",
+"example": "It's a local custom.",
+"ipaUs": "/ˈkʌstəm/",
+"ipaUk": "/ˈkʌstəm/"
+},
+{
+"word": "declare",
+"pos": "动词",
+"meaning": "宣布，声明；断言，宣称；声明，宣布",
+"example": "The government has declared a state of emergency.",
+"ipaUs": "/dɪˈkler/",
+"ipaUk": "/dɪˈkleə/"
+},
+{
+"word": "origin",
+"pos": "名词",
+"meaning": "起源；原点；出身；开端",
+"example": "origin of something, the origins of life on earth",
+"ipaUs": "/ˈɔːrɪdʒɪn/",
+"ipaUk": "/ˈɒrɪdʒɪn/"
+},
+{
+"word": "originally",
+"pos": "副词",
+"meaning": "最初，起初；本来",
+"example": "The school was originally very small.",
+"ipaUs": "/əˈrɪdʒənəli/",
+"ipaUk": "/əˈrɪdʒənəli/"
+},
+{
+"word": "commercial",
+"pos": "名词",
+"meaning": "商业广告",
+"example": "a TV/television commercial",
+"ipaUs": "/kəˈmɜːrʃl/",
+"ipaUk": "/kəˈmɜːʃl/"
+},
+{
+"word": "currency",
+"pos": "名词",
+"meaning": "货币；通货",
+"example": "trading in foreign currencies",
+"ipaUs": "/ˈkɜːrənsi/",
+"ipaUk": "/ˈkʌrənsi/"
+},
+{
+"word": "exchange",
+"pos": "动词",
+"meaning": "交换；交易；兑换；交换；交易；兑换",
+"example": "exchange something, to exchange news/information",
+"ipaUs": "/ɪksˈtʃeɪndʒ/",
+"ipaUk": "/ɪksˈtʃeɪndʒ/"
+},
+{
+"word": "export",
+"pos": "动词",
+"meaning": "输出，出口；输出物资",
+"example": "The islands export sugar and fruit.",
+"ipaUs": "/ɪkˈspɔːrt/",
+"ipaUk": "/ɪkˈspɔːt/"
+},
+{
+"word": "finance",
+"pos": "动词",
+"meaning": "负担经费，供给…经费；筹措资金",
+"example": "He took a job to finance his stay in Germany.",
+"ipaUs": "/ˈfaɪnæns/",
+"ipaUk": "/ˈfaɪnæns/"
+},
+{
+"word": "import",
+"pos": "动词",
+"meaning": "输入，进口；含…的意思；输入，进口",
+"example": "The country has to import most of its raw materials.",
+"ipaUs": "/ɪmˈpɔːrt/",
+"ipaUk": "/ɪmˈpɔːt/"
+},
+{
+"word": "importance",
+"pos": "名词",
+"meaning": "价值；重要；重大；傲慢",
+"example": "She stressed the importance of careful preparation.",
+"ipaUs": "/ɪmˈpɔːrtns/",
+"ipaUk": "/ɪmˈpɔːtns/"
+},
+{
+"word": "payment",
+"pos": "名词",
+"meaning": "付款，支付；报酬，报答；偿还；惩罚，报应",
+"example": "What method of payment do you prefer?",
+"ipaUs": "/ˈpeɪmənt/",
+"ipaUk": "/ˈpeɪmənt/"
+},
+{
+"word": "trade",
+"pos": "动词",
+"meaning": "用…进行交换；交易，买卖；以物易物",
+"example": "The firm openly traded in arms.",
+"ipaUs": "/treɪd/",
+"ipaUk": "/treɪd/"
+},
+{
+"word": "obligation",
+"pos": "名词",
+"meaning": "义务；职责；债务",
+"example": "You are under no obligation to buy anything.",
+"ipaUs": "/ˌɑːblɪˈɡeɪʃn/",
+"ipaUk": "/ˌɒblɪˈɡeɪʃn/"
+},
+{
+"word": "signal",
+"pos": "动词",
+"meaning": "标志；用信号通知；表示；发信号",
+"example": "Don't fire until I signal.",
+"ipaUs": "/ˈsɪɡnəl/",
+"ipaUk": "/ˈsɪɡnəl/"
+},
+{
+"word": "significantly",
+"pos": "副词",
+"meaning": "显著地；相当数量地",
+"example": "significantly higher/lower/larger/smaller",
+"ipaUs": "/sɪɡˈnɪfɪkəntli/",
+"ipaUk": "/sɪɡˈnɪfɪkəntli/"
+},
+{
+"word": "apologize",
+"pos": "动词",
+"meaning": "道歉；辩解；赔不是；道歉；谢罪；辩白",
+"example": "Why should I apologize?",
+"ipaUs": "/əˈpɑːlədʒaɪz/",
+"ipaUk": "/əˈpɒlədʒaɪz/"
+},
+{
+"word": "attach",
+"pos": "动词",
+"meaning": "附加；附属；伴随；使依附；贴上；系上；使依恋",
+"example": "I attach a copy of my notes for your information.",
+"ipaUs": "/əˈtætʃ/",
+"ipaUk": "/əˈtætʃ/"
+},
+{
+"word": "basically",
+"pos": "副词",
+"meaning": "主要地，基本上",
+"example": "I think we are basically saying the same thing.",
+"ipaUs": "/ˈbeɪsɪkli/",
+"ipaUk": "/ˈbeɪsɪkli/"
+},
+{
+"word": "confirm",
+"pos": "动词",
+"meaning": "确认；确定；证实；批准；使巩固",
+"example": "His guilty expression confirmed my suspicions.",
+"ipaUs": "/kənˈfɜːrm/",
+"ipaUk": "/kənˈfɜːm/"
+},
+{
+"word": "feedback",
+"pos": "名词",
+"meaning": "反馈；成果，资料；回复",
+"example": "customer/user feedback",
+"ipaUs": "/ˈfiːdbæk/",
+"ipaUk": "/ˈfiːdbæk/"
+},
+{
+"word": "inform",
+"pos": "动词",
+"meaning": "告发；告密；通知；告诉；报告",
+"example": "The government took this decision without consulting Parliament or informing the public.",
+"ipaUs": "/ɪnˈfɔːrm/",
+"ipaUk": "/ɪnˈfɔːm/"
+},
+{
+"word": "recall",
+"pos": "动词",
+"meaning": "召回；回想起，记起；取消",
+"example": "She could not recall his name.",
+"ipaUs": "/rɪˈkɔːl/",
+"ipaUk": "/rɪˈkɔːl/"
+},
+{
+"word": "regard",
+"pos": "动词",
+"meaning": "注意，注重；注视；注重，考虑；看待；尊敬；把…看作；与…有关",
+"example": "They regarded people outside their own town with suspicion.",
+"ipaUs": "/rɪˈɡɑːrd/",
+"ipaUk": "/rɪˈɡɑːd/"
+},
+{
+"word": "remind",
+"pos": "动词",
+"meaning": "提醒；使想起",
+"example": "I've forgotten your name. Can you remind me?",
+"ipaUs": "/rɪˈmaɪnd/",
+"ipaUk": "/rɪˈmaɪnd/"
+},
+{
+"word": "specifically",
+"pos": "副词",
+"meaning": "特别地；明确地",
+"example": "liquid vitamins specifically designed for children",
+"ipaUs": "/spəˈsɪfɪkli/",
+"ipaUk": "/spəˈsɪfɪkli/"
+},
+{
+"word": "typically",
+"pos": "副词",
+"meaning": "代表性地；作为特色地",
+"example": "The standard chips are typically used for databases and other business software.",
+"ipaUs": "/ˈtɪpɪkli/",
+"ipaUk": "/ˈtɪpɪkli/"
+},
+{
+"word": "update",
+"pos": "动词",
+"meaning": "更新；校正，修正；使现代化",
+"example": "an updated version of the app",
+"ipaUs": "/ˌʌpˈdeɪt/",
+"ipaUk": "/ˌʌpˈdeɪt/"
+}
+]
