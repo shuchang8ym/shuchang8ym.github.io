@@ -29,21 +29,29 @@
       .replace(/'/g, '&#39;');
   }
 
+  function isIosDevice() {
+    const ua = global.navigator.userAgent || '';
+    if (/iPad|iPhone|iPod/.test(ua)) return true;
+    return global.navigator.platform === 'MacIntel' && global.navigator.maxTouchPoints > 1;
+  }
+
   SpeakDeck.Utils = {
     shuffle: shuffle,
-    escapeHtml: escapeHtml
+    escapeHtml: escapeHtml,
+    isIosDevice: isIosDevice
   };
 
+  const SEED_LISTS = (SpeakDeck.VOCAB_LISTS || []).concat(SpeakDeck.SEED_LISTS || []);
+  const SEED_WORDS = (SpeakDeck.VOCAB_WORDS || []).concat(SpeakDeck.SEED_WORDS || []);
+  const SEED_LIST_ID_SET = new Set(SEED_LISTS.map(function (l) { return l.id; }));
+  const SEED_ID_SET = new Set(SEED_WORDS.map(function (w) { return w.id; }));
+
   function allSeedLists() {
-    return (SpeakDeck.VOCAB_LISTS || []).concat(SpeakDeck.SEED_LISTS || []);
+    return SEED_LISTS;
   }
 
   function allSeedWords() {
-    return (SpeakDeck.VOCAB_WORDS || []).concat(SpeakDeck.SEED_WORDS || []);
-  }
-
-  function seedIdSet() {
-    return new Set(allSeedWords().map(function (w) { return w.id; }));
+    return SEED_WORDS;
   }
 
   function defaultPrefs() {
@@ -195,9 +203,9 @@
   function readLegacyBag() {
     try {
       const raw = global.localStorage.getItem(STORAGE_KEY) || global.localStorage.getItem(LEGACY_KEY);
-      if (!raw) return { prefs: defaultPrefs(), added: allSeedWords().length };
+      if (!raw) return { prefs: defaultPrefs(), _added: allSeedWords().length };
       const parsed = JSON.parse(raw);
-      if (!parsed) return { prefs: defaultPrefs(), added: allSeedWords().length };
+      if (!parsed) return { prefs: defaultPrefs(), _added: allSeedWords().length };
 
       if (parsed.version === 2 || parsed.stats) {
         const prev = Number(parsed.seedRevision) || 0;
@@ -211,18 +219,16 @@
 
       const stats = {};
       const customWords = [];
-      const seedIds = seedIdSet();
       (parsed.words || []).forEach(function (w) {
         if (!w || !w.id) return;
-        if (seedIds.has(w.id)) {
+        if (SEED_ID_SET.has(w.id)) {
           if (w.stats) stats[w.id] = w.stats;
         } else {
           customWords.push(w);
         }
       });
-      const builtinListIds = new Set(allSeedLists().map(function (l) { return l.id; }));
       const userLists = (parsed.lists || []).filter(function (l) {
-        return l && l.id && !builtinListIds.has(l.id);
+        return l && l.id && !SEED_LIST_ID_SET.has(l.id);
       });
       return {
         prefs: parsed.prefs || defaultPrefs(),
@@ -235,7 +241,7 @@
         _added: allSeedWords().length
       };
     } catch (err) {
-      return { prefs: defaultPrefs(), added: allSeedWords().length, _added: allSeedWords().length };
+      return { prefs: defaultPrefs(), _added: allSeedWords().length };
     }
   }
 
@@ -245,20 +251,85 @@
   let state = assembleState(loadedBag);
   const listeners = new Set();
   let wordIndex = new Map();
+  let listWordsMap = new Map();
+  let wrongCountMap = new Map();
+  let masteredCountMap = new Map();
+  let scenariosByList = new Map();
+  let searchHaystackMap = new Map();
+  let dataVersion = 1;
+
+  function buildSearchHaystack(w) {
+    return [
+      w.word,
+      w.meaning,
+      w.example,
+      w.exampleZh,
+      w.collocation,
+      w.scenario,
+      w.ipaUs,
+      w.ipaUk,
+      w.syllables,
+      w.pronNote,
+      w.pos
+    ].join('\n').toLowerCase();
+  }
 
   function reindex() {
     wordIndex = new Map();
+    listWordsMap = new Map();
+    wrongCountMap = new Map();
+    masteredCountMap = new Map();
+    scenariosByList = new Map();
+    searchHaystackMap = new Map();
+
+    const allScenarios = new Set();
+    let totalWrong = 0;
+    let totalMastered = 0;
+
     state.words.forEach(function (w) {
       wordIndex.set(w.id, w);
+      searchHaystackMap.set(w.id, buildSearchHaystack(w));
+
+      let bucket = listWordsMap.get(w.listId);
+      if (!bucket) {
+        bucket = [];
+        listWordsMap.set(w.listId, bucket);
+      }
+      bucket.push(w);
+
+      if (w.stats.inWrongBook) {
+        totalWrong += 1;
+        wrongCountMap.set(w.listId, (wrongCountMap.get(w.listId) || 0) + 1);
+      }
+      if (w.stats.mastered) {
+        totalMastered += 1;
+        masteredCountMap.set(w.listId, (masteredCountMap.get(w.listId) || 0) + 1);
+      }
+      if (w.scenario) {
+        allScenarios.add(w.scenario);
+        let scSet = scenariosByList.get(w.listId);
+        if (!scSet) {
+          scSet = new Set();
+          scenariosByList.set(w.listId, scSet);
+        }
+        scSet.add(w.scenario);
+      }
     });
+
+    wrongCountMap.set('all', totalWrong);
+    masteredCountMap.set('all', totalMastered);
+    scenariosByList.set('all', Array.from(allScenarios));
+    scenariosByList.forEach(function (val, key) {
+      if (val instanceof Set) scenariosByList.set(key, Array.from(val));
+    });
+    dataVersion += 1;
   }
 
   function compactPayload() {
-    const seedIds = seedIdSet();
     const stats = {};
     const customWords = [];
     state.words.forEach(function (w) {
-      if (seedIds.has(w.id)) {
+      if (SEED_ID_SET.has(w.id)) {
         const st = w.stats || emptyStats();
         if (st.reviewed || st.correct || st.wrong || st.inWrongBook || st.mastered) {
           stats[w.id] = st;
@@ -267,13 +338,12 @@
         customWords.push(w);
       }
     });
-    const seedListIds = new Set(allSeedLists().map(function (l) { return l.id; }));
     return {
       version: 2,
       seedRevision: state.seedRevision,
       prefs: state.prefs,
       session: state.session,
-      lists: state.lists.filter(function (l) { return !seedListIds.has(l.id); }),
+      lists: state.lists.filter(function (l) { return !SEED_LIST_ID_SET.has(l.id); }),
       customWords: customWords,
       stats: stats,
       overrides: state.overrides || {},
@@ -289,8 +359,10 @@
     }
   }
 
-  function notify() {
-    reindex();
+  function notify(opts) {
+    if (!opts || !opts.skipReindex) {
+      reindex();
+    }
     save();
     listeners.forEach(function (fn) {
       fn(state);
@@ -300,10 +372,10 @@
   reindex();
 
   function getPoolWords(listId, wrongOnly) {
-    return state.words.filter(function (w) {
-      if (listId && listId !== 'all' && w.listId !== listId) return false;
-      if (wrongOnly && !w.stats.inWrongBook) return false;
-      return true;
+    const base = (!listId || listId === 'all') ? state.words : (listWordsMap.get(listId) || []);
+    if (!wrongOnly) return base.slice();
+    return base.filter(function (w) {
+      return w.stats.inWrongBook;
     });
   }
 
@@ -375,6 +447,10 @@
       return state.lists;
     },
 
+    isBuiltinList: function (id) {
+      return SEED_LIST_ID_SET.has(id);
+    },
+
     getListById: function (id) {
       return state.lists.find(function (l) { return l.id === id; }) || null;
     },
@@ -387,19 +463,33 @@
       return wordIndex.get(id) || null;
     },
 
+    getDataVersion: function () {
+      return dataVersion;
+    },
+
     getWordsInList: function (listId) {
       if (!listId || listId === 'all') return state.words;
-      return state.words.filter(function (w) { return w.listId === listId; });
+      return listWordsMap.get(listId) || [];
+    },
+
+    getListWordCount: function (listId) {
+      if (!listId || listId === 'all') return state.words.length;
+      const bucket = listWordsMap.get(listId);
+      return bucket ? bucket.length : 0;
     },
 
     getWrongCount: function (listId) {
-      return getPoolWords(listId || state.prefs.practiceListId, true).length;
+      const key = listId || state.prefs.practiceListId || 'all';
+      return wrongCountMap.get(key) || 0;
     },
 
     getMasteredCount: function (listId) {
-      return getPoolWords(listId || state.prefs.practiceListId, false).filter(function (w) {
-        return w.stats.mastered;
-      }).length;
+      const key = listId || state.prefs.practiceListId || 'all';
+      return masteredCountMap.get(key) || 0;
+    },
+
+    getSearchHaystack: function (wordId) {
+      return searchHaystackMap.get(wordId) || '';
     },
 
     consumeSeedMergeNotice: function () {
@@ -409,12 +499,8 @@
     },
 
     getScenarios: function (listId) {
-      const words = this.getWordsInList(listId);
-      const set = new Set();
-      words.forEach(function (w) {
-        if (w.scenario) set.add(w.scenario);
-      });
-      return Array.from(set);
+      const key = listId || 'all';
+      return scenariosByList.get(key) || [];
     },
 
     setPref: function (key, value, shouldRebuildSession) {
@@ -423,7 +509,7 @@
       if (shouldRebuildSession) {
         rebuildSession();
       }
-      notify();
+      notify({ skipReindex: true });
     },
 
     startPracticeSession: function (options) {
@@ -434,10 +520,10 @@
       if (opts.wrongOnly !== undefined) state.prefs.wrongOnly = opts.wrongOnly;
       state.prefs.activeView = 'practice';
       rebuildSession(opts);
-      notify();
+      notify({ skipReindex: true });
     },
 
-    recordAnswer: function (wordId, isCorrect) {
+    recordAnswer: function (wordId, isCorrect, options) {
       const word = this.getWordById(wordId);
       if (!word) return;
 
@@ -457,6 +543,14 @@
           state.session.roundWrongIds.push(wordId);
         }
       }
+
+      if (options && options.advance) {
+        if (state.session.index + 1 < state.session.queue.length) {
+          state.session.index += 1;
+        } else {
+          state.session.completed = true;
+        }
+      }
       notify();
     },
 
@@ -466,7 +560,7 @@
       } else {
         state.session.completed = true;
       }
-      notify();
+      notify({ skipReindex: true });
     },
 
     addWord: function (payload) {
@@ -511,7 +605,7 @@
         if (patch[key] === undefined) return;
         word[key] = String(patch[key] || '').trim();
       });
-      if (seedIdSet().has(id)) {
+      if (SEED_ID_SET.has(id)) {
         state.overrides[id] = Object.assign({}, state.overrides[id] || {}, patch);
       }
       notify();
@@ -535,7 +629,7 @@
       if (payload.listId && this.getListById(payload.listId)) {
         word.listId = payload.listId;
       }
-      if (seedIdSet().has(id)) {
+      if (SEED_ID_SET.has(id)) {
         state.overrides[id] = {
           word: word.word,
           meaning: word.meaning,
@@ -559,7 +653,7 @@
     deleteWord: function (id) {
       const idx = state.words.findIndex(function (w) { return w.id === id; });
       if (idx === -1) return false;
-      if (seedIdSet().has(id) && state.deletedSeedIds.indexOf(id) === -1) {
+      if (SEED_ID_SET.has(id) && state.deletedSeedIds.indexOf(id) === -1) {
         state.deletedSeedIds.push(id);
       }
       delete state.overrides[id];
@@ -606,8 +700,7 @@
     },
 
     deleteList: function (id) {
-      const builtin = new Set(allSeedLists().map(function (l) { return l.id; }));
-      if (builtin.has(id)) return false;
+      if (SEED_LIST_ID_SET.has(id)) return false;
       if (state.lists.length <= 1) return false;
       const idx = state.lists.findIndex(function (l) { return l.id === id; });
       if (idx === -1) return false;
@@ -653,15 +746,21 @@
     },
 
     importData: function (jsonText) {
-      const parsed = JSON.parse(jsonText);
-      if (!parsed) throw new Error('无效的词本数据格式');
-      const seedIds = seedIdSet();
+      let parsed;
+      try {
+        parsed = JSON.parse(jsonText);
+      } catch (err) {
+        throw new Error('JSON 格式有误，无法解析');
+      }
+      if (!parsed || typeof parsed !== 'object' || (!Array.isArray(parsed.words) && !Array.isArray(parsed.customWords) && !parsed.stats)) {
+        throw new Error('不是有效的 SpeakDeck 备份文件');
+      }
       const stats = parsed.stats && typeof parsed.stats === 'object' ? parsed.stats : {};
       const customWords = Array.isArray(parsed.customWords) ? parsed.customWords.slice() : [];
       if (Array.isArray(parsed.words)) {
         parsed.words.forEach(function (w) {
           if (!w || !w.id) return;
-          if (seedIds.has(w.id)) {
+          if (SEED_ID_SET.has(w.id)) {
             if (w.stats) stats[w.id] = w.stats;
           } else {
             customWords.push(w);

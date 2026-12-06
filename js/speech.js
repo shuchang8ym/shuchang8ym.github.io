@@ -7,12 +7,14 @@
   let voices = [];
   let playToken = 0;
   let loopTimer = null;
+  let loadTimer = null;
   let player = null;
   let audioUnlocked = false;
   const listeners = new Set();
 
   const status = {
     speaking: false,
+    loading: false,
     looping: false,
     activeTag: null,
     activeText: ''
@@ -112,6 +114,9 @@
   }
 
   function isIosDevice() {
+    if (SpeakDeck.Utils && typeof SpeakDeck.Utils.isIosDevice === 'function') {
+      return SpeakDeck.Utils.isIosDevice();
+    }
     const ua = global.navigator.userAgent || '';
     if (/iPad|iPhone|iPod/.test(ua)) return true;
     return global.navigator.platform === 'MacIntel' && global.navigator.maxTouchPoints > 1;
@@ -143,9 +148,35 @@
     }
   }
 
+  function clearLoadTimer() {
+    if (loadTimer !== null) {
+      global.clearTimeout(loadTimer);
+      loadTimer = null;
+    }
+  }
+
+  function setActiveState(loading, speaking) {
+    if (status.loading === loading && status.speaking === speaking) return;
+    status.loading = loading;
+    status.speaking = speaking;
+    emit();
+  }
+
+  function notifyAudioError(opts) {
+    if (opts && opts.auto) return;
+    if (SpeakDeck.UI && typeof SpeakDeck.UI.toast === 'function') {
+      SpeakDeck.UI.toast('发音暂不可用，请检查网络或系统语音', 'error');
+    }
+  }
+
   function stopAudio() {
+    clearLoadTimer();
     if (!player) return;
     try {
+      player.onplaying = null;
+      player.onended = null;
+      player.onerror = null;
+      player.onloadedmetadata = null;
       player.pause();
       player.removeAttribute('src');
       player.load();
@@ -162,8 +193,9 @@
         synth.cancel();
       } catch (err) {}
     }
-    if (status.speaking || status.looping || status.activeTag !== null) {
+    if (status.speaking || status.loading || status.looping || status.activeTag !== null) {
       status.speaking = false;
+      status.loading = false;
       status.looping = false;
       status.activeTag = null;
       status.activeText = '';
@@ -173,6 +205,7 @@
 
   function runUtterance(text, options, token, onDone) {
     if (!synth || typeof global.SpeechSynthesisUtterance !== 'function') {
+      notifyAudioError(options);
       if (onDone) onDone();
       return false;
     }
@@ -188,15 +221,25 @@
     if (voice) utterance.voice = voice;
 
     let settled = false;
-    function finish() {
+    function finish(hadError) {
       if (settled) return;
       settled = true;
       if (token !== playToken) return;
+      if (hadError && !status.speaking) {
+        notifyAudioError(options);
+      }
       if (onDone) onDone();
     }
 
-    utterance.onend = finish;
-    utterance.onerror = finish;
+    utterance.onstart = function () {
+      if (token !== playToken) return;
+      setActiveState(false, true);
+    };
+    utterance.onend = function () { finish(false); };
+    utterance.onerror = function (evt) {
+      const code = evt && evt.error;
+      finish(code !== 'canceled' && code !== 'interrupted');
+    };
 
     try {
       if (synth.paused) synth.resume();
@@ -210,12 +253,13 @@
     }
 
     try {
+      setActiveState(false, true);
       synth.speak(utterance);
       if (isIosDevice()) {
         try { synth.resume(); } catch (err2) {}
       }
     } catch (err) {
-      finish();
+      finish(true);
       return false;
     }
     return true;
@@ -239,6 +283,10 @@
       const hosted = googleTtsUrl(text, opts.lang || getAccent());
       if (!hosted) return true;
       const audio = ensurePlayer();
+      audio.onplaying = function () {
+        if (token !== playToken) return;
+        setActiveState(false, true);
+      };
       audio.onended = function () {
         if (token !== playToken) return;
         if (onDone) onDone();
@@ -253,6 +301,7 @@
           playPromise.then(function () {
             if (token !== playToken) return;
             audioTookOver = true;
+            setActiveState(false, true);
             if (synth) {
               try { synth.cancel(); } catch (err) {}
             }
@@ -272,11 +321,14 @@
     function finish() {
       if (settled) return;
       settled = true;
+      clearLoadTimer();
       if (token !== playToken) return;
       if (onDone) onDone();
     }
 
     function detach() {
+      clearLoadTimer();
+      audio.onplaying = null;
       audio.onended = null;
       audio.onerror = null;
       audio.onloadedmetadata = null;
@@ -286,13 +338,25 @@
       if (token !== playToken || settled) return;
       if (index >= urls.length) {
         detach();
-        runUtterance(text, options, token, finish);
+        runUtterance(text, opts, token, finish);
         return;
       }
 
       const url = urls[index];
       index += 1;
       detach();
+      setActiveState(true, false);
+
+      loadTimer = global.setTimeout(function () {
+        if (token !== playToken || settled) return;
+        tryNext();
+      }, 4500);
+
+      audio.onplaying = function () {
+        if (token !== playToken || settled) return;
+        clearLoadTimer();
+        setActiveState(false, true);
+      };
       audio.onerror = function () {
         tryNext();
       };
@@ -334,13 +398,15 @@
     stop({ keepSynth: isIosDevice() });
 
     const token = ++playToken;
-    status.speaking = true;
+    status.loading = true;
+    status.speaking = false;
     status.looping = false;
     status.activeTag = opts.tag || null;
     status.activeText = clean;
     emit();
 
     return playOnce(clean, opts, token, function () {
+      status.loading = false;
       status.speaking = false;
       status.activeTag = null;
       status.activeText = '';
@@ -357,7 +423,8 @@
     audioUnlocked = true;
     stop();
     const token = ++playToken;
-    status.speaking = true;
+    status.loading = true;
+    status.speaking = false;
     status.looping = true;
     status.activeTag = opts.tag || 'loop';
     status.activeText = clean;
@@ -365,10 +432,12 @@
 
     function cycle() {
       if (token !== playToken) return;
-      status.speaking = true;
+      status.loading = true;
+      status.speaking = false;
       emit();
       playOnce(clean, opts, token, function () {
         if (token !== playToken) return;
+        status.loading = false;
         status.speaking = false;
         emit();
         clearLoopTimer();

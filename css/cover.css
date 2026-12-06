@@ -108,7 +108,7 @@ html.cover-boot .cover-root[hidden] {
 
 .cover-nav {
   display: grid;
-  grid-template-columns: 64px 1fr 64px;
+  grid-template-columns: minmax(84px, 1fr) auto minmax(84px, 1fr);
   align-items: center;
   min-height: 44px;
   padding: 4px 12px 0;
@@ -121,6 +121,7 @@ html.cover-boot .cover-root[hidden] {
   border: none;
   padding: 8px 4px;
   text-align: left;
+  white-space: nowrap;
 }
 
 .cover-nav-side.is-end {
@@ -184,6 +185,12 @@ html.cover-boot .cover-root[hidden] {
   padding: 12px 14px;
   margin-bottom: 8px;
   box-shadow: 0 1px 2px rgba(60, 50, 20, 0.04);
+  transition: transform 0.1s ease, background 0.14s ease;
+}
+
+.cover-card:active {
+  transform: scale(0.99);
+  background: #F4EFE0;
 }
 
 .cover-card-top {
@@ -276,9 +283,16 @@ html.cover-boot .cover-root[hidden] {
 
 .cover-pin-sub {
   margin: 0 0 22px;
+  min-height: 20px;
   font-size: 14px;
   color: var(--cover-muted);
   text-align: center;
+  transition: color 0.16s ease;
+}
+
+.cover-pin-sub.is-error {
+  color: #D93036;
+  font-weight: 500;
 }
 
 .cover-pin-dots {
@@ -293,11 +307,13 @@ html.cover-boot .cover-root[hidden] {
   border-radius: 50%;
   border: 1.5px solid #C7C7CC;
   background: transparent;
+  transition: background 0.12s ease, border-color 0.12s ease, transform 0.12s ease;
 }
 
 .cover-pin-dot.is-on {
   background: var(--cover-ink);
   border-color: var(--cover-ink);
+  transform: scale(1.1);
 }
 
 .cover-pin.is-shake .cover-pin-dots {
@@ -313,27 +329,34 @@ html.cover-boot .cover-root[hidden] {
 }
 
 .cover-keys {
-  width: min(280px, 100%);
+  width: min(264px, 100%);
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  justify-items: center;
   gap: 14px 18px;
   margin-top: auto;
 }
 
 .cover-key {
-  height: 64px;
+  width: 68px;
+  height: 68px;
   border-radius: 50%;
   border: none;
   background: #E8E4D8;
   color: var(--cover-ink);
   font-size: 28px;
   font-weight: 400;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
+  transition: background 0.1s ease, transform 0.08s ease;
 }
 
 .cover-key:active {
   background: #D8D3C6;
+  transform: scale(0.95);
 }
 
 .cover-key.is-ghost {

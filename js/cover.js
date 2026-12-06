@@ -6,7 +6,7 @@
   const DESKTOP_TITLE = 'SpeakDeck · 供应链商务口语';
   const COVER_TITLE = '备忘';
   const COVER_THEME = '#F7F3E8';
-  const DESKTOP_THEME = '#F6F7F9';
+  const DESKTOP_THEME = '#F5F6FA';
 
   const NOTES = [
     {
@@ -45,6 +45,7 @@
 
   const LOCK_SVG = '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>';
   const LOCK_LG_SVG = '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>';
+  const BACKSPACE_SVG = '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"></path><line x1="18" y1="9" x2="12" y2="15"></line><line x1="12" y1="9" x2="18" y2="15"></line></svg>';
 
   let camouflage = false;
   let sessionUnlocked = false;
@@ -52,10 +53,22 @@
   let pinBuffer = '';
   let pinPending = '';
   let pinMode = 'unlock';
-  let splashTimer = null;
+  let pinBusy = false;
+  let pinError = '';
   let root = null;
   let main = null;
   let splash = null;
+
+  function escapeHtml(str) {
+    if (SpeakDeck.Utils && typeof SpeakDeck.Utils.escapeHtml === 'function') {
+      return SpeakDeck.Utils.escapeHtml(str);
+    }
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
 
   function isStandalone() {
     return global.navigator.standalone === true ||
@@ -66,6 +79,9 @@
   }
 
   function isIosDevice() {
+    if (SpeakDeck.Utils && typeof SpeakDeck.Utils.isIosDevice === 'function') {
+      return SpeakDeck.Utils.isIosDevice();
+    }
     const ua = global.navigator.userAgent || '';
     if (/iPad|iPhone|iPod/.test(ua)) return true;
     return global.navigator.platform === 'MacIntel' && global.navigator.maxTouchPoints > 1;
@@ -141,24 +157,14 @@
     return Boolean(readStore().pinHash);
   }
 
-  function escapeHtml(str) {
-    return String(str || '')
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
-  }
-
   function setCoverVisible(visible) {
     if (!root) return;
     root.hidden = !visible;
     document.body.classList.toggle('is-cover-visible', visible);
-    if (visible) {
-      const shell = document.querySelector('.app-shell');
-      if (shell) shell.setAttribute('inert', '');
-    } else {
-      const shell = document.querySelector('.app-shell');
-      if (shell) shell.removeAttribute('inert');
+    const shell = document.querySelector('.app-shell');
+    if (shell) {
+      if (visible) shell.setAttribute('inert', '');
+      else shell.removeAttribute('inert');
     }
   }
 
@@ -167,7 +173,7 @@
     splash.classList.add('is-gone');
     global.setTimeout(function () {
       if (splash) splash.hidden = true;
-    }, 300);
+    }, 240);
   }
 
   function renderList() {
@@ -194,7 +200,7 @@
     screen = 'note';
     main.innerHTML =
       '<div class="cover-note">' +
-        '<div class="cover-nav"><button type="button" class="cover-nav-side" data-cover-action="list">‹ 备忘录</button><h1 class="cover-nav-title"></h1><span></span></div>' +
+        '<div class="cover-nav"><button type="button" class="cover-nav-side" data-cover-action="list" aria-label="返回备忘录">‹ 备忘录</button><h1 class="cover-nav-title"></h1><span></span></div>' +
         '<div class="cover-note-body"><h3 class="cover-note-title">' + escapeHtml(note.title) + '</h3>' + escapeHtml(note.body) + '</div>' +
       '</div>';
   }
@@ -206,8 +212,23 @@
   }
 
   function pinSub() {
+    if (pinError) return pinError;
     if (pinMode === 'setup' || pinMode === 'change') return '请输入四位数字密码';
     return '输入密码查看';
+  }
+
+  function syncPinView() {
+    const titleEl = document.getElementById('coverPinTitle');
+    const subEl = document.getElementById('coverPinSub');
+    const dots = main ? main.querySelectorAll('.cover-pin-dot') : [];
+    if (titleEl) titleEl.textContent = pinTitle();
+    if (subEl) {
+      subEl.textContent = pinSub();
+      subEl.classList.toggle('is-error', Boolean(pinError));
+    }
+    dots.forEach(function (dot, idx) {
+      dot.classList.toggle('is-on', idx < pinBuffer.length);
+    });
   }
 
   function renderPin() {
@@ -217,18 +238,18 @@
     }).join('');
     const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', 'del'];
     const keyHtml = keys.map(function (key) {
-      if (key === '') return '<span class="cover-key is-ghost"></span>';
-      if (key === 'del') return '<button type="button" class="cover-key is-ghost" data-cover-key="del">⌫</button>';
+      if (key === '') return '<span class="cover-key is-ghost" aria-hidden="true"></span>';
+      if (key === 'del') return '<button type="button" class="cover-key is-ghost" data-cover-key="del" aria-label="删除">' + BACKSPACE_SVG + '</button>';
       return '<button type="button" class="cover-key" data-cover-key="' + key + '">' + key + '</button>';
     }).join('');
     const backAction = pinMode === 'change' ? 'cancel-change' : 'list';
     main.innerHTML =
       '<div class="cover-pin" id="coverPinPanel">' +
-        '<div class="cover-nav" style="width:100%"><button type="button" class="cover-nav-side" data-cover-action="' + backAction + '">‹ 备忘录</button><span></span><span></span></div>' +
+        '<div class="cover-nav" style="width:100%"><button type="button" class="cover-nav-side" data-cover-action="' + backAction + '" aria-label="返回备忘录">‹ 备忘录</button><span></span><span></span></div>' +
         '<div class="cover-pin-icon">' + LOCK_LG_SVG + '</div>' +
-        '<h2 class="cover-pin-title">' + escapeHtml(pinTitle()) + '</h2>' +
-        '<p class="cover-pin-sub">' + escapeHtml(pinSub()) + '</p>' +
-        '<div class="cover-pin-dots">' + dots + '</div>' +
+        '<h2 class="cover-pin-title" id="coverPinTitle">' + escapeHtml(pinTitle()) + '</h2>' +
+        '<p class="cover-pin-sub' + (pinError ? ' is-error' : '') + '" id="coverPinSub" aria-live="polite">' + escapeHtml(pinSub()) + '</p>' +
+        '<div class="cover-pin-dots" aria-hidden="true">' + dots + '</div>' +
         '<div class="cover-keys">' + keyHtml + '</div>' +
       '</div>';
   }
@@ -247,6 +268,8 @@
   function openLockedFlow() {
     pinBuffer = '';
     pinPending = '';
+    pinError = '';
+    pinBusy = false;
     pinMode = hasPin() ? 'unlock' : 'setup';
     renderPin();
   }
@@ -255,6 +278,8 @@
     sessionUnlocked = true;
     pinBuffer = '';
     pinPending = '';
+    pinError = '';
+    pinBusy = false;
     document.documentElement.classList.remove('cover-boot');
     setCoverVisible(false);
     const hint = document.getElementById('pwaInstallHint');
@@ -270,22 +295,29 @@
       if (!pinPending) {
         pinPending = pin;
         pinBuffer = '';
-        renderPin();
+        pinError = '';
+        pinBusy = false;
+        syncPinView();
         return;
       }
       if (pinPending !== pin) {
         pinPending = '';
         pinBuffer = '';
+        pinError = '两次输入不一致，请重新设置';
         shakePin();
-        global.setTimeout(renderPin, 280);
+        global.setTimeout(function () {
+          pinBusy = false;
+          syncPinView();
+        }, 280);
         return;
       }
       hashPin(pin).then(function (digest) {
         writeStore({ pinHash: digest });
         pinPending = '';
+        const wasChange = pinMode === 'change';
         finishUnlock();
-        if (SpeakDeck.UI && SpeakDeck.UI.toast && pinMode === 'change') {
-          SpeakDeck.UI.toast('已更新锁定密码');
+        if (SpeakDeck.UI && SpeakDeck.UI.toast && wasChange) {
+          SpeakDeck.UI.toast('已更新锁定密码', 'success');
         }
       });
       return;
@@ -297,21 +329,29 @@
         return;
       }
       pinBuffer = '';
+      pinError = '密码错误，请重试';
       shakePin();
-      global.setTimeout(renderPin, 280);
+      global.setTimeout(function () {
+        pinBusy = false;
+        syncPinView();
+      }, 280);
     });
   }
 
   function onKey(key) {
+    if (pinBusy) return;
     if (key === 'del') {
+      if (!pinBuffer.length) return;
       pinBuffer = pinBuffer.slice(0, -1);
-      renderPin();
+      syncPinView();
       return;
     }
     if (!/^\d$/.test(key) || pinBuffer.length >= 4) return;
+    if (pinError) pinError = '';
     pinBuffer += key;
-    renderPin();
+    syncPinView();
     if (pinBuffer.length === 4) {
+      pinBusy = true;
       const pin = pinBuffer;
       global.setTimeout(function () {
         handlePinComplete(pin);
@@ -331,10 +371,14 @@
       if (action === 'list') {
         pinBuffer = '';
         pinPending = '';
+        pinError = '';
+        pinBusy = false;
         renderList();
       } else if (action === 'cancel-change') {
         pinBuffer = '';
         pinPending = '';
+        pinError = '';
+        pinBusy = false;
         finishUnlock();
       }
       return;
@@ -360,6 +404,8 @@
     sessionUnlocked = false;
     pinBuffer = '';
     pinPending = '';
+    pinError = '';
+    pinBusy = false;
     pinMode = 'unlock';
     closeAppChrome();
     setCoverVisible(true);
@@ -375,6 +421,8 @@
     sessionUnlocked = true;
     pinBuffer = '';
     pinPending = '';
+    pinError = '';
+    pinBusy = false;
     pinMode = 'change';
     setCoverVisible(true);
     renderPin();
@@ -423,10 +471,8 @@
     });
     bindPrivacy();
 
-    const delay = document.documentElement.classList.contains('cover-boot') ? 520 : 360;
-    splashTimer = global.setTimeout(function () {
-      hideSplash();
-    }, delay);
+    const delay = document.documentElement.classList.contains('cover-boot') ? 220 : 160;
+    global.setTimeout(hideSplash, delay);
   }
 
   SpeakDeck.Cover = {

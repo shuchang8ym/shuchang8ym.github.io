@@ -9,13 +9,16 @@
     slow: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 15 14"></polyline></svg>',
     loop: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>',
     speakerSm: '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>',
-    edit: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>'
+    edit: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>',
+    check: '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>',
+    cross: '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>',
+    emptyDeck: '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"></rect><line x1="8" y1="10" x2="16" y2="10"></line><line x1="8" y1="14" x2="13" y2="14"></line></svg>',
+    checkCircle: '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>'
   };
 
   const escapeHtml = SpeakDeck.Utils.escapeHtml;
   const shuffle = SpeakDeck.Utils.shuffle;
 
-  // Transient UI state per active card (resets cleanly on card change)
   let cardState = {
     key: '',
     revealed: false,
@@ -25,8 +28,18 @@
   };
 
   let els = {};
+  let lastListSelectSig = '';
+  let lastRenderedCardKey = '';
+  let advanceLockUntil = 0;
   const zhPending = new Set();
   const zhFailed = new Set();
+
+  function canAdvanceNow() {
+    const now = Date.now();
+    if (now < advanceLockUntil) return false;
+    advanceLockUntil = now + 180;
+    return true;
+  }
 
   function buildQuizOptions(targetWord) {
     const allWords = SpeakDeck.Store.getWords();
@@ -76,12 +89,19 @@
   function renderToolbar(state) {
     const lists = state.lists;
     const totalCount = state.words.length;
-    let html = '<option value="all">全部词单 (' + totalCount + ')</option>';
-    lists.forEach(function (l) {
-      const count = SpeakDeck.Store.getWordsInList(l.id).length;
-      html += '<option value="' + escapeHtml(l.id) + '">' + escapeHtml(l.name) + ' (' + count + ')</option>';
-    });
-    els.listSelect.innerHTML = html;
+    const sig = SpeakDeck.Store.getDataVersion() + ':' + lists.map(function (l) {
+      return l.id + '=' + l.name;
+    }).join('|');
+
+    if (sig !== lastListSelectSig) {
+      let html = '<option value="all">全部词单 (' + totalCount + ')</option>';
+      lists.forEach(function (l) {
+        const count = SpeakDeck.Store.getListWordCount(l.id);
+        html += '<option value="' + escapeHtml(l.id) + '">' + escapeHtml(l.name) + ' (' + count + ')</option>';
+      });
+      els.listSelect.innerHTML = html;
+      lastListSelectSig = sig;
+    }
     els.listSelect.value = state.prefs.practiceListId;
 
     els.modeBtns.forEach(function (btn) {
@@ -110,6 +130,9 @@
     const mastered = SpeakDeck.Store.getMasteredCount(state.prefs.practiceListId);
 
     els.progressFill.style.width = pct + '%';
+    if (els.progressTrack) {
+      els.progressTrack.setAttribute('aria-valuenow', String(pct));
+    }
     els.counter.textContent = total > 0
       ? (state.session.completed ? total : state.session.index + 1) + ' / ' + total
       : '0 / 0';
@@ -135,7 +158,7 @@
     fetch(url).then(function (res) {
       return res.json();
     }).then(function (data) {
-      let zh = String((((data || {}).responseData || {}).translatedText || '')).trim();
+      const zh = String((((data || {}).responseData || {}).translatedText || '')).trim();
       if (!zh || /MYMEMORY WARNING/i.test(zh) || /QUOTA/i.test(zh)) {
         zhFailed.add(word.id);
         return;
@@ -158,7 +181,7 @@
     const zh = word.exampleZh
       ? '<p class="example-zh">' + escapeHtml(word.exampleZh) + '</p>'
       : (zhPending.has(word.id)
-        ? '<p class="example-zh is-loading">正在加载中文翻译…</p>'
+        ? '<p class="example-zh is-loading">正在翻译例句…</p>'
         : '');
     return (
       '<div class="example-box">' +
@@ -178,7 +201,7 @@
     );
   }
 
-  function renderFlashcard(word) {
+  function renderFlashcard(word, isNewCard) {
     const scenarioTag = word.scenario
       ? '<span class="tag-scenario">' + escapeHtml(word.scenario) + '</span>'
       : '';
@@ -196,22 +219,21 @@
           renderCollocation(word) +
           SpeakDeck.Pron.renderBlock(word, { showNote: true, showPos: false, showIpa: false, showSyllables: false }) +
           renderExampleBox(word) +
-          '<p class="card-swipe-hint">点「生疏」或「已掌握」进入下一张，也可左右滑动</p>' +
         '</div>' +
         '<div class="card-action-bar">' +
-          '<button type="button" class="btn btn-lg btn-danger-soft" data-action="mark-wrong">生疏</button>' +
-          '<button type="button" class="btn btn-lg btn-success" data-action="mark-correct">已掌握</button>' +
+          '<button type="button" class="btn btn-lg btn-danger-soft" data-action="mark-wrong" title="快捷键：1 或 ←">生疏</button>' +
+          '<button type="button" class="btn btn-lg btn-success" data-action="mark-correct" title="快捷键：2 或 →">已掌握</button>' +
         '</div>'
       )
       : (
-        '<p class="card-kbd-hint">先听词典真人发音，对照音标开口。空格查看释义 · P 播放 · S 慢速</p>' +
         '<div class="card-action-bar is-single">' +
-          '<button type="button" class="btn btn-lg btn-secondary" data-action="reveal">查看释义</button>' +
+          '<button type="button" class="btn btn-lg btn-secondary" data-action="reveal" title="快捷键：空格">查看释义</button>' +
         '</div>'
       );
 
+    const cardCls = 'study-card has-fixed-bar' + (isNewCard ? ' is-entering' : '');
     els.stage.innerHTML =
-      '<article class="study-card">' +
+      '<article class="' + cardCls + '" id="activeStudyCard">' +
         '<div class="card-top-row">' +
           '<div class="card-tags">' + posTag + scenarioTag + statusTag + '</div>' +
           '<button type="button" class="icon-btn" data-action="edit-word" data-word-id="' + escapeHtml(word.id) + '" title="编辑单词" aria-label="编辑单词">' +
@@ -219,17 +241,17 @@
           '</button>' +
         '</div>' +
         '<div class="word-hero">' +
-          '<h1 class="word-display" data-audio-action="word-play" title="点击跟读">' + escapeHtml(word.word) + '</h1>' +
+          '<h1 class="word-display" data-audio-action="word-play" title="点击播放发音 (P)">' + escapeHtml(word.word) + '</h1>' +
           SpeakDeck.Pron.renderBlock(word, { showNote: false, showPos: false }) +
         '</div>' +
         '<div class="audio-dock">' +
-          '<button type="button" class="audio-btn audio-btn-primary" data-audio-action="word-play" data-audio-tag="word-play">' +
+          '<button type="button" class="audio-btn audio-btn-primary" data-audio-action="word-play" data-audio-tag="word-play" title="快捷键：P">' +
             ICONS.play + '<span>播放</span>' +
           '</button>' +
-          '<button type="button" class="audio-btn" data-audio-action="word-slow" data-audio-tag="word-slow">' +
+          '<button type="button" class="audio-btn" data-audio-action="word-slow" data-audio-tag="word-slow" title="快捷键：S">' +
             ICONS.slow + '<span>慢速</span>' +
           '</button>' +
-          '<button type="button" class="audio-btn" data-audio-action="word-loop" data-audio-tag="word-loop">' +
+          '<button type="button" class="audio-btn" data-audio-action="word-loop" data-audio-tag="word-loop" aria-pressed="false" title="快捷键：R">' +
             ICONS.loop + '<span>循环</span>' +
           '</button>' +
         '</div>' +
@@ -237,7 +259,7 @@
       '</article>';
   }
 
-  function renderListenQuiz(word) {
+  function renderListenQuiz(word, isNewCard) {
     const answered = cardState.selectedOptionId !== null;
     const scenarioTag = answered && word.scenario
       ? '<span class="tag-scenario">' + escapeHtml(word.scenario) + '</span>'
@@ -249,17 +271,28 @@
       ? '<span class="tag-status is-wrong">错词</span>'
       : '';
 
-    const optionsHtml = cardState.options.map(function (opt) {
+    const optionsHtml = cardState.options.map(function (opt, idx) {
       let cls = 'quiz-option';
+      let rightMark = '<span class="quiz-option-index" aria-hidden="true">' + (idx + 1) + '</span>';
       if (answered) {
-        if (opt.id === word.id) cls += ' is-correct';
-        else if (opt.id === cardState.selectedOptionId) cls += ' is-wrong';
-        else cls += ' is-dimmed';
+        if (opt.id === word.id) {
+          cls += ' is-correct';
+          rightMark = '<span class="quiz-option-mark" aria-label="正确">' + ICONS.check + '</span>';
+        } else if (opt.id === cardState.selectedOptionId) {
+          cls += ' is-wrong';
+          rightMark = '<span class="quiz-option-mark" aria-label="错误">' + ICONS.cross + '</span>';
+        } else {
+          cls += ' is-dimmed';
+          rightMark = '';
+        }
       }
       return (
         '<button type="button" class="' + cls + '" data-quiz-option="' + escapeHtml(opt.id) + '"' + (answered ? ' disabled' : '') + '>' +
-          '<span class="quiz-option-word">' + escapeHtml(opt.word) + '</span>' +
-          (answered ? '<span class="quiz-option-meaning">' + escapeHtml(opt.meaning) + '</span>' : '') +
+          '<span class="quiz-option-body">' +
+            '<span class="quiz-option-word">' + escapeHtml(opt.word) + '</span>' +
+            (answered ? '<span class="quiz-option-meaning">' + escapeHtml(opt.meaning) + '</span>' : '') +
+          '</span>' +
+          rightMark +
         '</button>'
       );
     }).join('');
@@ -273,17 +306,14 @@
           renderExampleBox(word) +
         '</div>' +
         '<div class="card-action-bar is-single">' +
-          '<button type="button" class="btn btn-lg btn-primary" data-action="next-card">下一题</button>' +
+          '<button type="button" class="btn btn-lg btn-primary" data-action="next-card" title="快捷键：Enter 或空格">下一题</button>' +
         '</div>'
       )
       : '';
 
-    const listenHint = answered
-      ? ''
-      : '<p class="listen-hint">听词典真人发音，选出你听到的词。听不清就点慢速，US / UK 会同步音标。</p>';
-
+    const cardCls = 'study-card' + (answered ? ' has-fixed-bar' : '') + (isNewCard ? ' is-entering' : '');
     els.stage.innerHTML =
-      '<article class="study-card">' +
+      '<article class="' + cardCls + '" id="activeStudyCard">' +
         '<div class="card-top-row">' +
           '<div class="card-tags">' + posTag + scenarioTag + statusTag + '</div>' +
           '<button type="button" class="icon-btn" data-action="edit-word" data-word-id="' + escapeHtml(word.id) + '" title="编辑单词" aria-label="编辑单词">' +
@@ -291,18 +321,17 @@
           '</button>' +
         '</div>' +
         '<div class="listen-stage">' +
-          '<button type="button" class="listen-play-circle" data-audio-action="word-play" data-audio-tag="word-play" aria-label="播放发音">' +
+          '<button type="button" class="listen-play-circle" data-audio-action="word-play" data-audio-tag="word-play" aria-label="播放发音" title="快捷键：P">' +
             ICONS.playLg +
           '</button>' +
           '<div class="soundwave" id="listenWave" aria-hidden="true">' +
             '<span></span><span></span><span></span><span></span><span></span>' +
           '</div>' +
-          listenHint +
           '<div class="audio-dock">' +
-            '<button type="button" class="audio-btn" data-audio-action="word-slow" data-audio-tag="word-slow">' +
+            '<button type="button" class="audio-btn" data-audio-action="word-slow" data-audio-tag="word-slow" title="快捷键：S">' +
               ICONS.slow + '<span>慢速</span>' +
             '</button>' +
-            '<button type="button" class="audio-btn" data-audio-action="word-loop" data-audio-tag="word-loop">' +
+            '<button type="button" class="audio-btn" data-audio-action="word-loop" data-audio-tag="word-loop" aria-pressed="false" title="快捷键：R">' +
               ICONS.loop + '<span>循环</span>' +
             '</button>' +
           '</div>' +
@@ -328,8 +357,8 @@
 
     els.stage.innerHTML =
       '<div class="summary-card">' +
+        '<div class="empty-icon">' + ICONS.checkCircle + '</div>' +
         '<h2 class="summary-title">本轮完成</h2>' +
-        '<p class="summary-lead">对照音标再跟读一遍错词，比只看释义更不容易回生。</p>' +
         '<div class="summary-stats">' +
           '<div class="stat-tile"><span class="stat-value is-success">' + correct + '</span><span class="stat-label">掌握</span></div>' +
           '<div class="stat-tile"><span class="stat-value is-danger">' + wrongIds.length + '</span><span class="stat-label">错词</span></div>' +
@@ -347,18 +376,22 @@
     if (state.prefs.wrongOnly) {
       els.stage.innerHTML =
         '<div class="empty-card">' +
-          '<h2 class="empty-title">这一词单还没有错词</h2>' +
-          '<p class="empty-lead">先走完整词单，把生疏的标出来，再回来集中跟读。</p>' +
-          '<button type="button" class="btn btn-primary" data-action="practice-all">练习全部单词</button>' +
+          '<div class="empty-icon">' + ICONS.checkCircle + '</div>' +
+          '<h2 class="empty-title">当前词单暂无错词</h2>' +
+          '<div class="empty-actions">' +
+            '<button type="button" class="btn btn-primary" data-action="practice-all">练习全部单词</button>' +
+          '</div>' +
         '</div>';
       return;
     }
 
     els.stage.innerHTML =
       '<div class="empty-card">' +
-        '<h2 class="empty-title">这个词单还是空的</h2>' +
-        '<p class="empty-lead">先加几个开会或汇报时会用到的词，再开始听音跟读。</p>' +
-        '<button type="button" class="btn btn-primary" data-action="open-add-word">添加第一个单词</button>' +
+        '<div class="empty-icon">' + ICONS.emptyDeck + '</div>' +
+        '<h2 class="empty-title">当前词单为空</h2>' +
+        '<div class="empty-actions">' +
+          '<button type="button" class="btn btn-primary" data-action="open-add-word">添加第一个单词</button>' +
+        '</div>' +
       '</div>';
   }
 
@@ -367,31 +400,38 @@
     buttons.forEach(function (btn) {
       const tag = btn.dataset.audioTag;
       const isLoopBtn = tag === 'word-loop';
-      btn.classList.toggle('is-looping', isLoopBtn && speechStatus.looping && speechStatus.activeTag === tag);
-      btn.classList.toggle('is-active', !isLoopBtn && speechStatus.speaking && speechStatus.activeTag === tag);
+      const isTarget = speechStatus.activeTag === tag;
+      const looping = isLoopBtn && speechStatus.looping && isTarget;
+      const loading = !isLoopBtn && speechStatus.loading && isTarget;
+      const active = !isLoopBtn && speechStatus.speaking && isTarget;
+
+      btn.classList.toggle('is-looping', looping);
+      btn.classList.toggle('is-loading', loading);
+      btn.classList.toggle('is-active', active);
+      if (isLoopBtn) {
+        btn.setAttribute('aria-pressed', looping ? 'true' : 'false');
+      }
     });
 
     const wave = els.stage.querySelector('#listenWave');
     if (wave) {
       wave.classList.toggle('is-playing', speechStatus.speaking);
+      wave.classList.toggle('is-loading', !speechStatus.speaking && speechStatus.loading);
     }
   }
 
-  function renderLead(state) {
-    if (!els.lead) return;
-    els.lead.textContent = state.prefs.practiceMode === 'listen'
-      ? '听音辨词：听清词典录音再选。慢速适合拆音节，US / UK 会同步音标和发音。'
-      : '按真实对话跟读：先听词典发音，再开口说搭配和例句。采购催货、订舱、清关、谈条款，都能直接用。';
-  }
-
-  function render() {
+  function render(force) {
     const state = SpeakDeck.Store.getState();
+    if (!force && state.prefs.activeView !== 'practice') {
+      return;
+    }
+
     renderToolbar(state);
     renderProgress(state);
-    renderLead(state);
 
     if (state.session.completed) {
       SpeakDeck.Speech.stop();
+      lastRenderedCardKey = 'summary';
       renderSummary(state);
       return;
     }
@@ -400,12 +440,16 @@
     syncCardState(word, state);
 
     if (!word) {
+      lastRenderedCardKey = 'empty';
       renderEmpty(state);
       return;
     }
 
+    const isNewCard = lastRenderedCardKey !== cardState.key;
+    lastRenderedCardKey = cardState.key;
+
     if (state.prefs.practiceMode === 'listen') {
-      renderListenQuiz(word);
+      renderListenQuiz(word, isNewCard);
       if (state.prefs.activeView === 'practice' && cardState.autoPlayedKey !== cardState.key) {
         if (SpeakDeck.Speech.canAutoplay()) {
           cardState.autoPlayedKey = cardState.key;
@@ -413,7 +457,7 @@
         }
       }
     } else {
-      renderFlashcard(word);
+      renderFlashcard(word, isNewCard);
     }
 
     syncAudioVisuals(SpeakDeck.Speech.getStatus());
@@ -434,9 +478,16 @@
     }
   }
 
+  function commitFlashcard(word, isCorrect) {
+    if (!word || !canAdvanceNow()) return;
+    SpeakDeck.Speech.stop();
+    SpeakDeck.Store.recordAnswer(word.id, isCorrect, { advance: true });
+  }
+
   function bindEvents() {
     els.listSelect.addEventListener('change', function () {
       SpeakDeck.Speech.stop();
+      cardState.key = '';
       SpeakDeck.Store.startPracticeSession({
         listId: els.listSelect.value,
         wrongOnly: false
@@ -477,6 +528,14 @@
     let touchX = 0;
     let touchY = 0;
     let touchArmed = false;
+    let isDraggingCard = false;
+
+    function resetSwipeVisual() {
+      const card = els.stage.querySelector('#activeStudyCard');
+      if (!card) return;
+      card.classList.remove('is-swiping', 'is-swipe-right', 'is-swipe-left');
+      card.style.transform = '';
+    }
 
     els.stage.addEventListener('touchstart', function (evt) {
       if (!evt.changedTouches || !evt.changedTouches.length) return;
@@ -485,15 +544,45 @@
         return;
       }
       touchArmed = true;
+      isDraggingCard = false;
       touchX = evt.changedTouches[0].clientX;
       touchY = evt.changedTouches[0].clientY;
+    }, { passive: true });
+
+    els.stage.addEventListener('touchmove', function (evt) {
+      if (!touchArmed || !evt.changedTouches || !evt.changedTouches.length) return;
+      const state = SpeakDeck.Store.getState();
+      if (state.prefs.practiceMode !== 'flashcard' || !cardState.revealed) return;
+      const dx = evt.changedTouches[0].clientX - touchX;
+      const dy = evt.changedTouches[0].clientY - touchY;
+      if (!isDraggingCard) {
+        if (Math.abs(dx) < 12 || Math.abs(dx) < Math.abs(dy) * 1.1) return;
+        isDraggingCard = true;
+      }
+      const card = els.stage.querySelector('#activeStudyCard');
+      if (!card) return;
+      const clamped = Math.max(-120, Math.min(120, dx * 0.55));
+      const tilt = clamped * 0.03;
+      card.classList.add('is-swiping');
+      card.classList.toggle('is-swipe-right', dx >= 56);
+      card.classList.toggle('is-swipe-left', dx <= -56);
+      card.style.transform = 'translate3d(' + clamped.toFixed(1) + 'px, 0, 0) rotate(' + tilt.toFixed(2) + 'deg)';
+    }, { passive: true });
+
+    els.stage.addEventListener('touchcancel', function () {
+      touchArmed = false;
+      isDraggingCard = false;
+      resetSwipeVisual();
     }, { passive: true });
 
     els.stage.addEventListener('touchend', function (evt) {
       if (!touchArmed || !evt.changedTouches || !evt.changedTouches.length) return;
       touchArmed = false;
+      isDraggingCard = false;
       const dx = evt.changedTouches[0].clientX - touchX;
       const dy = evt.changedTouches[0].clientY - touchY;
+      resetSwipeVisual();
+
       if (Math.abs(dx) < 56 || Math.abs(dx) < Math.abs(dy) * 1.15) return;
       const state = SpeakDeck.Store.getState();
       if (state.prefs.activeView !== 'practice' || state.prefs.practiceMode !== 'flashcard') return;
@@ -501,12 +590,10 @@
       if (!word || state.session.completed) return;
       if (!cardState.revealed) {
         cardState.revealed = true;
-        render();
+        render(true);
         return;
       }
-      SpeakDeck.Speech.stop();
-      SpeakDeck.Store.recordAnswer(word.id, dx > 0);
-      SpeakDeck.Store.advanceSession();
+      commitFlashcard(word, dx > 0);
     }, { passive: true });
 
     els.stage.addEventListener('click', function (evt) {
@@ -538,16 +625,13 @@
 
       if (action === 'reveal') {
         cardState.revealed = true;
-        render();
+        render(true);
       } else if (action === 'mark-correct' && word) {
-        SpeakDeck.Speech.stop();
-        SpeakDeck.Store.recordAnswer(word.id, true);
-        SpeakDeck.Store.advanceSession();
+        commitFlashcard(word, true);
       } else if (action === 'mark-wrong' && word) {
-        SpeakDeck.Speech.stop();
-        SpeakDeck.Store.recordAnswer(word.id, false);
-        SpeakDeck.Store.advanceSession();
+        commitFlashcard(word, false);
       } else if (action === 'next-card') {
+        if (!canAdvanceNow()) return;
         SpeakDeck.Speech.stop();
         SpeakDeck.Store.advanceSession();
       } else if (action === 'restart-round') {
@@ -593,17 +677,13 @@
       if (evt.code === 'Space' && !cardState.revealed) {
         evt.preventDefault();
         cardState.revealed = true;
-        render();
+        render(true);
       } else if (cardState.revealed && (key === '1' || key === 'arrowleft')) {
         evt.preventDefault();
-        SpeakDeck.Speech.stop();
-        SpeakDeck.Store.recordAnswer(word.id, false);
-        SpeakDeck.Store.advanceSession();
+        commitFlashcard(word, false);
       } else if (cardState.revealed && (key === '2' || key === 'arrowright')) {
         evt.preventDefault();
-        SpeakDeck.Speech.stop();
-        SpeakDeck.Store.recordAnswer(word.id, true);
-        SpeakDeck.Store.advanceSession();
+        commitFlashcard(word, true);
       }
     } else if (state.prefs.practiceMode === 'listen') {
       if (cardState.selectedOptionId === null && ['1', '2', '3', '4'].indexOf(key) !== -1) {
@@ -619,6 +699,7 @@
         }
       } else if (cardState.selectedOptionId !== null && (evt.key === 'Enter' || evt.code === 'Space')) {
         evt.preventDefault();
+        if (!canAdvanceNow()) return;
         SpeakDeck.Speech.stop();
         SpeakDeck.Store.advanceSession();
       }
@@ -633,17 +714,25 @@
         orderBtns: Array.from(document.querySelectorAll('#view-practice [data-order]')),
         btnWrongOnly: document.getElementById('btnWrongOnly'),
         wrongCountBadge: document.getElementById('wrongCountBadge'),
+        progressTrack: document.getElementById('practiceProgressTrack'),
         progressFill: document.getElementById('practiceProgressFill'),
         counter: document.getElementById('practiceCounter'),
         masteredStat: document.getElementById('deckMasteredStat'),
-        lead: document.getElementById('practiceLead'),
         stage: document.getElementById('practiceStage')
       };
 
       bindEvents();
-      SpeakDeck.Speech.onStateChange(syncAudioVisuals);
-      SpeakDeck.Store.subscribe(render);
-      render();
+      SpeakDeck.Speech.onStateChange(function (status) {
+        if (SpeakDeck.Store.getState().prefs.activeView === 'practice') {
+          syncAudioVisuals(status);
+        }
+      });
+      SpeakDeck.Store.subscribe(function (state) {
+        if (state.prefs.activeView === 'practice') {
+          render(true);
+        }
+      });
+      render(false);
     },
     handleKeydown: handleKeydown
   };
