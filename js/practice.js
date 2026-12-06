@@ -219,7 +219,12 @@
           renderCollocation(word) +
           SpeakDeck.Pron.renderBlock(word, { showNote: true, showPos: false, showIpa: false, showSyllables: false }) +
           renderExampleBox(word) +
-        '</div>' +
+        '</div>'
+      )
+      : '';
+
+    const actionBar = cardState.revealed
+      ? (
         '<div class="card-action-bar">' +
           '<button type="button" class="btn btn-lg btn-danger-soft" data-action="mark-wrong" title="快捷键：1 或 ←">生疏</button>' +
           '<button type="button" class="btn btn-lg btn-success" data-action="mark-correct" title="快捷键：2 或 →">已掌握</button>' +
@@ -231,7 +236,8 @@
         '</div>'
       );
 
-    const cardCls = 'study-card has-fixed-bar' + (isNewCard ? ' is-entering' : '');
+    const cardCls = 'study-card' + (isNewCard ? ' is-entering' : '');
+    els.stage.classList.add('has-fixed-bar');
     els.stage.innerHTML =
       '<article class="' + cardCls + '" id="activeStudyCard">' +
         '<div class="card-top-row">' +
@@ -256,7 +262,8 @@
           '</button>' +
         '</div>' +
         revealSection +
-      '</article>';
+      '</article>' +
+      actionBar;
   }
 
   function renderListenQuiz(word, isNewCard) {
@@ -304,14 +311,20 @@
           renderCollocation(word) +
           SpeakDeck.Pron.renderBlock(word, { showNote: true, showPos: false }) +
           renderExampleBox(word) +
-        '</div>' +
+        '</div>'
+      )
+      : '';
+
+    const actionBar = answered
+      ? (
         '<div class="card-action-bar is-single">' +
           '<button type="button" class="btn btn-lg btn-primary" data-action="next-card" title="快捷键：Enter 或空格">下一题</button>' +
         '</div>'
       )
       : '';
 
-    const cardCls = 'study-card' + (answered ? ' has-fixed-bar' : '') + (isNewCard ? ' is-entering' : '');
+    const cardCls = 'study-card' + (isNewCard ? ' is-entering' : '');
+    els.stage.classList.toggle('has-fixed-bar', answered);
     els.stage.innerHTML =
       '<article class="' + cardCls + '" id="activeStudyCard">' +
         '<div class="card-top-row">' +
@@ -338,7 +351,8 @@
         '</div>' +
         '<div class="quiz-options">' + optionsHtml + '</div>' +
         afterAnswer +
-      '</article>';
+      '</article>' +
+      actionBar;
   }
 
   function renderSummary(state) {
@@ -355,6 +369,7 @@
       ? '<button type="button" class="btn btn-secondary" data-action="practice-all">返回完整词单</button>'
       : '';
 
+    els.stage.classList.remove('has-fixed-bar');
     els.stage.innerHTML =
       '<div class="summary-card">' +
         '<div class="empty-icon">' + ICONS.checkCircle + '</div>' +
@@ -373,6 +388,7 @@
   }
 
   function renderEmpty(state) {
+    els.stage.classList.remove('has-fixed-bar');
     if (state.prefs.wrongOnly) {
       els.stage.innerHTML =
         '<div class="empty-card">' +
