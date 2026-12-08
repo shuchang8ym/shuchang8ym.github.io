@@ -154,7 +154,7 @@
   };
 
   function syncShell(state) {
-    const view = state.prefs.activeView === 'wordbook' ? 'wordbook' : 'practice';
+    const view = state.prefs.activeView === 'wordbook' ? 'wordbook' : (state.prefs.activeView === 'course' ? 'course' : 'practice');
     document.querySelectorAll('.view').forEach(function (section) {
       section.classList.toggle('is-active', section.id === 'view-' + view);
     });
@@ -277,6 +277,7 @@
       if (SpeakDeck.Cover && SpeakDeck.Cover.isShowing()) return;
       const tag = evt.target && evt.target.tagName ? evt.target.tagName.toLowerCase() : '';
       if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+      if (SpeakDeck.Store.getState().prefs.activeView === 'course') return;
       SpeakDeck.Practice.handleKeydown(evt);
     });
 
@@ -284,6 +285,7 @@
     syncShell(SpeakDeck.Store.getState());
     SpeakDeck.Practice.init();
     SpeakDeck.Wordbook.init();
+    if (SpeakDeck.Course) SpeakDeck.Course.init();
     if (SpeakDeck.Cover) SpeakDeck.Cover.init();
 
     const added = SpeakDeck.Store.consumeSeedMergeNotice();

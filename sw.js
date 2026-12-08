@@ -1,10 +1,11 @@
 /* 备忘 PWA cache. Bump CACHE_VERSION after shell/vocab changes. */
-const CACHE_VERSION = 'memo-v7';
+const CACHE_VERSION = 'memo-v8';
 const PRECACHE = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './css/styles.css?v=memo6',
+  './css/styles.css?v=memo7',
+  './css/course.css?v=memo7',
   './css/cover.css?v=memo6',
   './js/seed.js?v=memo6',
   './js/vocab.js?v=memo6',
@@ -13,9 +14,13 @@ const PRECACHE = [
   './js/speech.js?v=memo6',
   './js/practice.js?v=memo6',
   './js/wordbook.js?v=memo6',
+  './js/courses.js?v=memo7',
+  './js/course-progress.js?v=memo7',
+  './js/course-score.js?v=memo7',
+  './js/course.js?v=memo7',
   './js/cover.js?v=memo6',
   './js/pwa.js?v=memo6',
-  './js/app.js?v=memo6',
+  './js/app.js?v=memo7',
   './apple-touch-icon.png',
   './icons/icon-192.png',
   './icons/icon-512.png'
