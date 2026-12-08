@@ -11,6 +11,8 @@
   let player = null;
   let audioUnlocked = false;
   const listeners = new Set();
+  const DEFAULT_RATE = 0.86;
+  const DEFAULT_PITCH = 1;
 
   const status = {
     speaking: false,
@@ -122,11 +124,52 @@
     return global.navigator.platform === 'MacIntel' && global.navigator.maxTouchPoints > 1;
   }
 
-  function playbackRateFor(options) {
-    const rate = options && typeof options.rate === 'number' ? options.rate : 1;
-    if (rate <= 0.7) return 0.72;
-    if (rate < 0.9) return 0.82;
-    return 1;
+  function resolveRate(options) {
+    if (options && typeof options.rate === 'number' && isFinite(options.rate)) {
+      return Math.max(0.82, Math.min(1, options.rate));
+    }
+    return DEFAULT_RATE;
+  }
+
+  function playbackRateFor(options, kind) {
+    if (kind === 'word') return 1;
+    return resolveRate(options);
+  }
+
+  function spokenForm(text) {
+    return String(text || '')
+      .replace(/\s*—\s*/g, ', ')
+      .replace(/\s*–\s*/g, ', ')
+      .replace(/\s+--\s+/g, ', ')
+      .replace(/\s{2,}/g, ' ')
+      .trim();
+  }
+
+  function splitSpokenPhrases(text) {
+    const src = String(text || '').trim();
+    if (src.length < 32) return [src];
+    const chunks = [];
+    let buf = '';
+    for (let i = 0; i < src.length; i += 1) {
+      buf += src.charAt(i);
+      const ch = src.charAt(i);
+      const next = src.charAt(i + 1);
+      const isBreak = (
+        ((ch === ',' || ch === ';') && next === ' ') ||
+        ((ch === '.' || ch === '?' || ch === '!') && (next === ' ' || next === ''))
+      );
+      if (!isBreak) continue;
+      const leftWords = buf.trim().split(/\s+/).filter(Boolean).length;
+      const rest = src.slice(i + 1).trim();
+      const rightWords = rest.split(/\s+/).filter(Boolean).length;
+      if (leftWords >= 4 && rightWords >= 3) {
+        chunks.push(buf.trim());
+        buf = '';
+      }
+    }
+    const tail = buf.trim();
+    if (tail) chunks.push(tail);
+    return chunks.length > 1 ? chunks : [src];
   }
 
   function applyPitchPreserve(audio) {
@@ -211,14 +254,12 @@
     }
 
     const lang = options.lang || getAccent();
-    const rate = typeof options.rate === 'number' ? Math.max(0.78, options.rate) : 0.98;
-    const utterance = new global.SpeechSynthesisUtterance(text);
-    utterance.lang = lang;
-    utterance.rate = rate;
-    utterance.pitch = 1;
-
+    const rate = resolveRate(options);
+    const spoken = spokenForm(text);
+    const phrases = (!isIosDevice() && (options.ttsOnly || isSentence(spoken)))
+      ? splitSpokenPhrases(spoken)
+      : [spoken];
     const voice = pickVoice(lang);
-    if (voice) utterance.voice = voice;
 
     let settled = false;
     function finish(hadError) {
@@ -231,15 +272,26 @@
       if (onDone) onDone();
     }
 
-    utterance.onstart = function () {
-      if (token !== playToken) return;
-      setActiveState(false, true);
-    };
-    utterance.onend = function () { finish(false); };
-    utterance.onerror = function (evt) {
-      const code = evt && evt.error;
-      finish(code !== 'canceled' && code !== 'interrupted');
-    };
+    function makeUtterance(piece, isLast) {
+      const utterance = new global.SpeechSynthesisUtterance(piece);
+      utterance.lang = lang;
+      utterance.rate = rate;
+      utterance.pitch = DEFAULT_PITCH;
+      utterance.volume = 1;
+      if (voice) utterance.voice = voice;
+      utterance.onstart = function () {
+        if (token !== playToken) return;
+        setActiveState(false, true);
+      };
+      utterance.onend = function () {
+        if (isLast) finish(false);
+      };
+      utterance.onerror = function (evt) {
+        const code = evt && evt.error;
+        finish(code !== 'canceled' && code !== 'interrupted');
+      };
+      return utterance;
+    }
 
     try {
       if (synth.paused) synth.resume();
@@ -254,7 +306,9 @@
 
     try {
       setActiveState(false, true);
-      synth.speak(utterance);
+      for (let i = 0; i < phrases.length; i += 1) {
+        synth.speak(makeUtterance(phrases[i], i === phrases.length - 1));
+      }
       if (isIosDevice()) {
         try { synth.resume(); } catch (err2) {}
       }
@@ -314,7 +368,7 @@
     const lang = opts.lang || getAccent();
     const urls = dictionaryUrls(text, lang);
     const audio = ensurePlayer();
-    const speed = playbackRateFor(options);
+    const speed = playbackRateFor(options, 'word');
     let index = 0;
     let settled = false;
 
@@ -461,9 +515,6 @@
 
   SpeakDeck.Speech = {
     speak: speak,
-    speakSlow: function (text, options) {
-      return speak(text, Object.assign({ rate: 0.62 }, options));
-    },
     toggleLoop: toggleLoop,
     stop: stop,
     getStatus: function () {

@@ -6,7 +6,6 @@
   const ICONS = {
     play: '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>',
     playLg: '<svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><polygon points="7 4 21 12 7 20 7 4"></polygon></svg>',
-    slow: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 15 14"></polyline></svg>',
     loop: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>',
     speakerSm: '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>',
     edit: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>',
@@ -193,9 +192,6 @@
           '<button type="button" class="mini-pill-btn" data-audio-action="example-play" data-audio-tag="example-play" aria-label="播放例句">' +
             ICONS.speakerSm + '<span>例句</span>' +
           '</button>' +
-          '<button type="button" class="mini-pill-btn" data-audio-action="example-slow" data-audio-tag="example-slow" aria-label="慢速播放例句">' +
-            '<span>慢速</span>' +
-          '</button>' +
         '</div>' +
       '</div>'
     );
@@ -253,9 +249,6 @@
         '<div class="audio-dock">' +
           '<button type="button" class="audio-btn audio-btn-primary" data-audio-action="word-play" data-audio-tag="word-play" title="快捷键：P">' +
             ICONS.play + '<span>播放</span>' +
-          '</button>' +
-          '<button type="button" class="audio-btn" data-audio-action="word-slow" data-audio-tag="word-slow" title="快捷键：S">' +
-            ICONS.slow + '<span>慢速</span>' +
           '</button>' +
           '<button type="button" class="audio-btn" data-audio-action="word-loop" data-audio-tag="word-loop" aria-pressed="false" title="快捷键：R">' +
             ICONS.loop + '<span>循环</span>' +
@@ -341,9 +334,6 @@
             '<span></span><span></span><span></span><span></span><span></span>' +
           '</div>' +
           '<div class="audio-dock">' +
-            '<button type="button" class="audio-btn" data-audio-action="word-slow" data-audio-tag="word-slow" title="快捷键：S">' +
-              ICONS.slow + '<span>慢速</span>' +
-            '</button>' +
             '<button type="button" class="audio-btn" data-audio-action="word-loop" data-audio-tag="word-loop" aria-pressed="false" title="快捷键：R">' +
               ICONS.loop + '<span>循环</span>' +
             '</button>' +
@@ -483,14 +473,10 @@
     if (!word) return;
     if (action === 'word-play') {
       SpeakDeck.Speech.speak(word.word, { tag: 'word-play' });
-    } else if (action === 'word-slow') {
-      SpeakDeck.Speech.speakSlow(word.word, { tag: 'word-slow' });
     } else if (action === 'word-loop') {
       SpeakDeck.Speech.toggleLoop(word.word, { tag: 'word-loop' });
     } else if (action === 'example-play' && word.example) {
       SpeakDeck.Speech.speak(word.example, { tag: 'example-play', ttsOnly: true });
-    } else if (action === 'example-slow' && word.example) {
-      SpeakDeck.Speech.speakSlow(word.example, { tag: 'example-slow', ttsOnly: true });
     }
   }
 
@@ -683,9 +669,6 @@
     if (key === 'p') {
       evt.preventDefault();
       handleAudioAction('word-play', word);
-    } else if (key === 's') {
-      evt.preventDefault();
-      handleAudioAction('word-slow', word);
     } else if (key === 'r') {
       evt.preventDefault();
       handleAudioAction('word-loop', word);

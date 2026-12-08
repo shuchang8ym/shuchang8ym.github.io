@@ -6,8 +6,7 @@
   const MIC_LIMIT_MS = 8000;
 
   const ICONS = {
-    play: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>',
-    slow: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 15 14"></polyline></svg>'
+    play: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>'
   };
 
   let els = {};
@@ -81,13 +80,12 @@
     return lines[ui.lineIndex] || lines[0] || null;
   }
 
-  function speakModel(slow, keepShadow) {
+  function speakModel(keepShadow) {
     const line = currentLine();
     if (!line || !SpeakDeck.Speech) return;
     stopMic({ silent: true, keepShadow: keepShadow });
     if (SpeakDeck.CourseMic) SpeakDeck.CourseMic.stopPlayback();
-    const fn = slow ? SpeakDeck.Speech.speakSlow : SpeakDeck.Speech.speak;
-    fn.call(SpeakDeck.Speech, line.text, Object.assign({}, MODEL_OPTS));
+    SpeakDeck.Speech.speak(line.text, Object.assign({}, MODEL_OPTS));
   }
 
   function stopSpeech() {
@@ -653,7 +651,6 @@
       '</article>' +
       '<div class="course-audio-row">' +
         '<button type="button" class="btn btn-primary" data-action="course-play">' + ICONS.play + '<span>播放</span></button>' +
-        '<button type="button" class="btn btn-secondary" data-action="course-slow">' + ICONS.slow + '<span>慢速</span></button>' +
         '<button type="button" class="btn btn-secondary" data-action="course-shadow">跟读</button>' +
         '<button type="button" class="btn btn-primary" data-action="course-speak">开口说</button>' +
         (ui.readyToShadow && !ui.listening
@@ -824,12 +821,7 @@
     }
     if (action === 'course-play') {
       ui.shadowPending = false;
-      speakModel(false);
-      return;
-    }
-    if (action === 'course-slow') {
-      ui.shadowPending = false;
-      speakModel(true);
+      speakModel();
       return;
     }
     if (action === 'course-shadow') {
@@ -848,7 +840,7 @@
       ui.seenModelAudio = false;
       ui.micHint = '先听示范，听完后点「开始跟读」';
       render();
-      speakModel(false, true);
+      speakModel(true);
       clearShadowTimer();
       shadowTimer = global.setTimeout(function () {
         if (!ui.shadowPending) return;

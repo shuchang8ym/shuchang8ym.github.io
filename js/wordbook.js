@@ -5,7 +5,6 @@
 
   const ICONS = {
     play: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>',
-    slow: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><polyline points="12 7 12 12 15 14"></polyline></svg>',
     loop: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"></polyline><path d="M3 11V9a4 4 0 0 1 4-4h14"></path><polyline points="7 23 3 19 7 15"></polyline><path d="M21 13v2a4 4 0 0 1-4 4H3"></path></svg>',
     edit: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>',
     trash: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path><path d="M10 11v6"></path><path d="M14 11v6"></path></svg>',
@@ -292,7 +291,6 @@
           '</div>' +
           '<div class="word-row-actions">' +
             '<button type="button" class="icon-btn" data-wb-audio="play" data-wb-tag="wb-play-' + escapeHtml(w.id) + '" data-word-id="' + escapeHtml(w.id) + '" title="播放" aria-label="播放发音">' + ICONS.play + '</button>' +
-            '<button type="button" class="icon-btn" data-wb-audio="slow" data-wb-tag="wb-slow-' + escapeHtml(w.id) + '" data-word-id="' + escapeHtml(w.id) + '" title="慢速播放" aria-label="慢速播放">' + ICONS.slow + '</button>' +
             '<button type="button" class="icon-btn" data-wb-audio="loop" data-wb-tag="wb-loop-' + escapeHtml(w.id) + '" data-word-id="' + escapeHtml(w.id) + '" title="循环播放" aria-label="循环播放" aria-pressed="false">' + ICONS.loop + '</button>' +
             '<button type="button" class="icon-btn" data-wb-action="edit" data-word-id="' + escapeHtml(w.id) + '" title="编辑" aria-label="编辑">' + ICONS.edit + '</button>' +
             '<button type="button" class="icon-btn" data-wb-action="delete" data-word-id="' + escapeHtml(w.id) + '" title="删除" aria-label="删除">' + ICONS.trash + '</button>' +
@@ -448,8 +446,6 @@
         const type = audioBtn.dataset.wbAudio;
         if (type === 'play') {
           SpeakDeck.Speech.speak(word.word, { tag: 'wb-play-' + word.id });
-        } else if (type === 'slow') {
-          SpeakDeck.Speech.speakSlow(word.word, { tag: 'wb-slow-' + word.id });
         } else if (type === 'loop') {
           SpeakDeck.Speech.toggleLoop(word.word, { tag: 'wb-loop-' + word.id });
         } else if (type === 'example' && word.example) {
