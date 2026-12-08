@@ -211,6 +211,87 @@
     return '';
   }
 
+  function markSentence(lineText, ops, issues) {
+    const badSet = {};
+    function flag(token) {
+      const toks = tokenize(token);
+      if (!toks.length && token) badSet[String(token).toLowerCase()] = true;
+      toks.forEach(function (t) {
+        if (t) badSet[t] = true;
+      });
+    }
+    (ops || []).forEach(function (op) {
+      if ((op.op === 'delete' || op.op === 'replace') && op.target && op.target.length >= 2) {
+        flag(op.target);
+      }
+    });
+    (issues || []).forEach(function (issue) {
+      if (issue && issue.token && issue.token !== '语音') flag(issue.token);
+    });
+    const parts = [];
+    const re = /([A-Za-z0-9']+)|([^A-Za-z0-9']+)/g;
+    let m;
+    const raw = String(lineText || '');
+    while ((m = re.exec(raw))) {
+      if (m[2]) {
+        parts.push({ text: m[2], status: 'sep' });
+        continue;
+      }
+      const toks = tokenize(m[1]);
+      let bad = false;
+      if (!toks.length) {
+        bad = !!badSet[m[1].toLowerCase()];
+      } else {
+        for (let i = 0; i < toks.length; i += 1) {
+          if (badSet[toks[i]]) {
+            bad = true;
+            break;
+          }
+          const keys = Object.keys(badSet);
+          for (let k = 0; k < keys.length; k += 1) {
+            if (wordsMatch(toks[i], keys[k])) {
+              bad = true;
+              break;
+            }
+          }
+          if (bad) break;
+        }
+      }
+      parts.push({ text: m[1], status: bad ? 'bad' : 'ok' });
+    }
+    return parts;
+  }
+
+  function buildBreakdown(wordAcc, focusAcc, completeness, wordHits, wordTotal, focusHits, focusCount, missingCount, empty) {
+    return [
+      {
+        id: 'accuracy',
+        label: '词汇准确',
+        weight: 60,
+        score: empty ? 0 : Math.round(wordAcc * 100),
+        detail: empty
+          ? ('0/' + wordTotal + ' 个词命中')
+          : (wordHits + '/' + wordTotal + ' 个词与范句对齐')
+      },
+      {
+        id: 'focus',
+        label: '重点音',
+        weight: 25,
+        score: empty ? 0 : Math.round(focusAcc * 100),
+        detail: focusCount
+          ? ((empty ? 0 : focusHits) + '/' + focusCount + ' 个要点读出')
+          : '本句无单独重点音'
+      },
+      {
+        id: 'complete',
+        label: '完整度',
+        weight: 15,
+        score: empty ? 0 : Math.round(completeness * 100),
+        detail: empty ? '没有识别到语音' : (missingCount ? ('漏读 ' + missingCount + ' 处') : '句子完整')
+      }
+    ];
+  }
+
   function uniquePush(list, item, cap) {
     if (!item || !item.tip) return;
     for (let i = 0; i < list.length; i += 1) {
@@ -253,14 +334,21 @@
     const saidTokens = tokenize(rawTranscript);
     const wordTotal = targetTokens.length;
 
+    const focus = Array.isArray(line.focus) ? line.focus : [];
+
     if (!rawTranscript) {
+      const ops = alignWords(targetTokens, []);
+      const issues = [{ token: '语音', kind: 'missing', tip: '没有识别到语音，请靠近话筒后完整说这一句。' }];
       return {
         score: 0,
         transcript: '',
-        issues: [{ token: '语音', kind: 'missing', tip: '没有识别到语音' }],
+        issues: issues,
         suggestions: buildSuggestions(line, []),
         wordHits: 0,
-        wordTotal: wordTotal
+        wordTotal: wordTotal,
+        marks: markSentence(line.text || '', ops, issues),
+        breakdown: buildBreakdown(0, 0, 0, 0, wordTotal, 0, focus.length, wordTotal, true),
+        basis: '综合：词汇准确 60% + 重点音 25% + 完整度 15%。按识别文本与范句对齐，读错或漏读的词会标红。'
       };
     }
 
@@ -293,7 +381,6 @@
     const saidSet = {};
     saidTokens.forEach(function (t) { saidSet[t] = true; });
 
-    const focus = Array.isArray(line.focus) ? line.focus : [];
     let focusHits = 0;
     focus.forEach(function (f) {
       const fTokens = tokenize(f.token || '');
@@ -366,13 +453,17 @@
     }
     const finalScore = Math.max(0, Math.min(100, Math.round(raw * 100)));
 
+    const trimmedIssues = issues.slice(0, 6);
     return {
       score: finalScore,
       transcript: rawTranscript,
-      issues: issues.slice(0, 6),
+      issues: trimmedIssues,
       suggestions: buildSuggestions(line, issues),
       wordHits: wordHits,
-      wordTotal: wordTotal
+      wordTotal: wordTotal,
+      marks: markSentence(line.text || '', ops, trimmedIssues),
+      breakdown: buildBreakdown(wordAcc, focusAcc, completeness, wordHits, wordTotal, focusHits, focus.length, missingCount, false),
+      basis: '综合：词汇准确 60% + 重点音 25% + 完整度 15%。按识别文本与范句对齐，读错或漏读的词会标红。'
     };
   }
 

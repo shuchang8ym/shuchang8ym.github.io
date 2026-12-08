@@ -12,11 +12,8 @@
 
   let els = {};
   let wasOn = false;
-  let rec = null;
-  let recToken = 0;
-  let recTimer = null;
   let shadowTimer = null;
-  let recStartedAt = 0;
+  let listenGen = 0;
   const lineScores = [];
 
   const ui = {
@@ -32,6 +29,7 @@
     interim: '',
     finalText: '',
     lastResult: null,
+    lastRecordingUrl: '',
     fallbackMode: false,
     shadowPending: false,
     seenModelAudio: false,
@@ -49,7 +47,10 @@
   }
 
   function recEngine() {
-    return global.SpeechRecognition || global.webkitSpeechRecognition || null;
+    if (SpeakDeck.CourseMic && typeof SpeakDeck.CourseMic.recSupported === 'function') {
+      return SpeakDeck.CourseMic.recSupported();
+    }
+    return !!(global.SpeechRecognition || global.webkitSpeechRecognition);
   }
 
   function isCourseView() {
@@ -84,19 +85,13 @@
     const line = currentLine();
     if (!line || !SpeakDeck.Speech) return;
     stopMic({ silent: true, keepShadow: keepShadow });
+    if (SpeakDeck.CourseMic) SpeakDeck.CourseMic.stopPlayback();
     const fn = slow ? SpeakDeck.Speech.speakSlow : SpeakDeck.Speech.speak;
     fn.call(SpeakDeck.Speech, line.text, Object.assign({}, MODEL_OPTS));
   }
 
   function stopSpeech() {
     if (SpeakDeck.Speech) SpeakDeck.Speech.stop();
-  }
-
-  function clearRecTimer() {
-    if (recTimer !== null) {
-      global.clearTimeout(recTimer);
-      recTimer = null;
-    }
   }
 
   function clearShadowTimer() {
@@ -106,6 +101,11 @@
     }
   }
 
+  function releaseRecording() {
+    ui.lastRecordingUrl = '';
+    if (SpeakDeck.CourseMic) SpeakDeck.CourseMic.release();
+  }
+
   function stopMic(opts) {
     const silent = opts && opts.silent;
     if (!(opts && opts.keepShadow)) {
@@ -113,19 +113,10 @@
       ui.seenModelAudio = false;
       clearShadowTimer();
     }
-    clearRecTimer();
-    recToken += 1;
-    if (rec) {
-      try { rec.onresult = null; } catch (err) {}
-      try { rec.onerror = null; } catch (err2) {}
-      try { rec.onend = null; } catch (err3) {}
-      try { rec.abort(); } catch (err4) {}
-      rec = null;
-    }
+    listenGen += 1;
     ui.listening = false;
-    if (!silent) {
-      if (!ui.micHint) ui.micHint = '';
-    }
+    if (SpeakDeck.CourseMic) SpeakDeck.CourseMic.abort();
+    if (!silent && !ui.micHint) ui.micHint = '';
   }
 
   function teardownSession() {
@@ -134,6 +125,7 @@
     ui.seenModelAudio = false;
     stopMic({ silent: true });
     stopSpeech();
+    if (SpeakDeck.CourseMic) SpeakDeck.CourseMic.stopPlayback();
   }
 
   function saveBreakpoint() {
@@ -146,6 +138,8 @@
   function openHome() {
     teardownSession();
     saveBreakpoint();
+    releaseRecording();
+    if (SpeakDeck.CourseDialog) SpeakDeck.CourseDialog.close();
     ui.screen = 'home';
     ui.lastResult = null;
     ui.fallbackMode = false;
@@ -158,6 +152,7 @@
   function resetLineAttempt() {
     stopMic({ silent: true });
     stopSpeech();
+    releaseRecording();
     ui.lastResult = null;
     ui.fallbackMode = false;
     ui.interim = '';
@@ -168,6 +163,7 @@
   }
 
   function openLesson(courseId, stageId, lessonId, lineIndex) {
+    if (SpeakDeck.CourseDialog) SpeakDeck.CourseDialog.close();
     teardownSession();
     const pack = catalog().findLesson(courseId, lessonId);
     if (!pack) return;
@@ -179,6 +175,7 @@
     if (ui.lineIndex >= pack.lesson.lines.length) ui.lineIndex = 0;
     ui.openStageIds[ui.stageId] = true;
     ui.lastResult = null;
+    ui.lastRecordingUrl = '';
     ui.fallbackMode = false;
     ui.interim = '';
     ui.finalText = '';
@@ -192,6 +189,18 @@
     const last = progress().getLast();
     if (!last || !last.courseId) return;
     openLesson(last.courseId, last.stageId, last.lessonId, last.lineIndex);
+  }
+
+  function openDialog(id) {
+    teardownSession();
+    saveBreakpoint();
+    releaseRecording();
+    if (!SpeakDeck.CourseDialog || !SpeakDeck.CourseDialog.open(id)) {
+      toast('这个对话场景暂时不可用', 'error');
+      return;
+    }
+    ui.screen = 'dialog';
+    render();
   }
 
   function focusTipsAsIssues(line) {
@@ -211,25 +220,42 @@
       issues: focusTipsAsIssues(line),
       suggestions: (line.focus || []).map(function (f) { return f.tip; }).slice(0, 3),
       wordHits: 0,
-      wordTotal: (line.text || '').split(/\s+/).filter(Boolean).length
+      wordTotal: (line.text || '').split(/\s+/).filter(Boolean).length,
+      marks: null,
+      breakdown: []
     };
     ui.micHint = '当前无法录音，请对照要点自检';
     render();
   }
 
-  function finishListen(spoken) {
-    if (!ui.listening && !spoken) return;
-    const started = recStartedAt;
-    stopMic({ silent: true });
+  function finishListen(cap) {
     const line = currentLine();
     if (!line) return;
-    const text = String(spoken || ui.finalText || ui.interim || '').trim();
-    const durationMs = started ? Date.now() - started : 0;
+    ui.listening = false;
+    if (cap && cap.permission) {
+      showFallback(line, '麦克风不可用，已改为对照要点');
+      return;
+    }
+    if (cap && cap.error === 'no-engine') {
+      showFallback(line, '当前浏览器不支持语音识别，已改为对照要点');
+      return;
+    }
+    const text = String((cap && cap.transcript) || ui.finalText || ui.interim || '').trim();
+    const durationMs = cap && cap.durationMs ? cap.durationMs : 0;
+    ui.lastRecordingUrl = (cap && cap.url) || (SpeakDeck.CourseMic && SpeakDeck.CourseMic.lastUrl()) || '';
     const result = SpeakDeck.CourseScore.score(line, text, durationMs);
     ui.lastResult = result;
     ui.finalText = result.transcript || text;
     ui.interim = '';
-    ui.micHint = text ? '识别完成' : '没有识别到语音';
+    if (!text) {
+      ui.micHint = '没有识别到语音，请靠近话筒后完整说这一句';
+      toast(ui.micHint, 'error');
+    } else if (!ui.lastRecordingUrl) {
+      ui.micHint = '识别完成。这次没有录到原声，可再跟读一次';
+      toast('没有录到原声，仍已打分。可再试一次', 'error');
+    } else {
+      ui.micHint = '识别完成，可点「听原声」回放';
+    }
     const pack = currentPack();
     progress().recordAttempt(
       ui.courseId,
@@ -245,72 +271,38 @@
 
   function startMic() {
     const line = currentLine();
-    const Rec = recEngine();
-    if (!Rec) {
+    if (!recEngine() || !SpeakDeck.CourseMic) {
       showFallback(line, '当前浏览器不支持语音识别，已改为对照要点');
       return;
     }
     stopMic({ silent: true });
     stopSpeech();
-    const token = ++recToken;
-    recStartedAt = Date.now();
+    if (SpeakDeck.CourseMic) SpeakDeck.CourseMic.stopPlayback();
+    const gen = ++listenGen;
     ui.listening = true;
     ui.interim = '';
     ui.finalText = '';
     ui.lastResult = null;
+    ui.lastRecordingUrl = '';
     ui.fallbackMode = false;
     ui.micHint = '正在听… 请用美式英语说这一句';
-    rec = new Rec();
-    rec.lang = 'en-US';
-    rec.interimResults = true;
-    rec.continuous = true;
-    rec.maxAlternatives = 1;
-
-    rec.onresult = function (evt) {
-      if (token !== recToken) return;
-      let interim = '';
-      let finalText = '';
-      for (let i = evt.resultIndex; i < evt.results.length; i += 1) {
-        const piece = evt.results[i][0] ? evt.results[i][0].transcript : '';
-        if (evt.results[i].isFinal) finalText += piece + ' ';
-        else interim += piece + ' ';
+    SpeakDeck.CourseMic.start({
+      lang: 'en-US',
+      limitMs: MIC_LIMIT_MS,
+      clearLast: true,
+      onWarn: function (msg) { toast(msg, 'error'); },
+      onPatch: function (patch) {
+        if (gen !== listenGen) return;
+        ui.finalText = patch.transcript || '';
+        ui.interim = patch.interim || '';
+        patchMicUi();
+      },
+      onFinish: function (cap) {
+        if (gen !== listenGen) return;
+        finishListen(cap || {});
       }
-      if (finalText.trim()) {
-        ui.finalText = (ui.finalText + ' ' + finalText).replace(/\s+/g, ' ').trim();
-      }
-      ui.interim = interim.trim();
-      patchMicUi();
-    };
-
-    rec.onerror = function (evt) {
-      if (token !== recToken) return;
-      const code = evt && evt.error;
-      if (code === 'not-allowed' || code === 'service-not-allowed' || code === 'audio-capture') {
-        showFallback(line, '麦克风不可用，已改为对照要点');
-        return;
-      }
-      if (code === 'no-speech') {
-        finishListen(ui.finalText);
-      }
-    };
-
-    rec.onend = function () {
-      if (token !== recToken) return;
-      if (ui.listening) finishListen(ui.finalText || ui.interim);
-    };
-
-    try {
-      rec.start();
-    } catch (err) {
-      showFallback(line, '无法启动识别，已改为对照要点');
-      return;
-    }
-
-    recTimer = global.setTimeout(function () {
-      if (token !== recToken) return;
-      finishListen(ui.finalText || ui.interim);
-    }, MIC_LIMIT_MS);
-    patchMicUi();
+    });
+    render();
   }
 
   function onSpeechState(status) {
@@ -440,17 +432,56 @@
     return html;
   }
 
+  function renderDialogCards() {
+    const list = SpeakDeck.CourseDialog && typeof SpeakDeck.CourseDialog.list === 'function'
+      ? SpeakDeck.CourseDialog.list()
+      : (SpeakDeck.DIALOG_SCENES || []);
+    if (!list.length) return '';
+    let html =
+      '<h2 class="course-section-title">对话陪练</h2>' +
+      '<p class="course-home-lead">和供应商语音机器人连说几轮：听懂、接话、把事情敲定。</p>' +
+      '<div class="course-grid">';
+    list.forEach(function (scene) {
+      html +=
+        '<button type="button" class="course-card course-dialog-card" data-action="course-dialog-open" data-dialog-id="' +
+          escapeHtml(scene.id) + '">' +
+          '<div class="course-card-top">' +
+            '<h3 class="course-card-title">' + escapeHtml(scene.title) + '</h3>' +
+            '<p class="course-card-desc">' + escapeHtml(scene.goal) + '</p>' +
+          '</div>' +
+          '<p class="course-card-stat">' + escapeHtml(scene.role) + ' · ' +
+            (scene.turns || 4) + ' 轮 · ' + scene.minutes + ' 分钟</p>' +
+        '</button>';
+    });
+    html += '</div>';
+    return html;
+  }
+
   function renderHome() {
     if (!els.home) return;
     els.home.hidden = false;
     if (els.player) els.player.hidden = true;
+    if (els.dialog) els.dialog.hidden = true;
     els.home.innerHTML =
       renderResume() +
       '<h2 class="course-section-title">电商采购 · 美音课</h2>' +
       '<p class="course-home-lead">按场景选课，每课时约 3 分钟。跟读或开口说，断点可续。</p>' +
       renderChips() +
       renderCourseCards() +
+      renderDialogCards() +
       renderReviews();
+  }
+
+  function renderMarkedLine(line, result) {
+    const marks = result && result.marks;
+    if (!marks || !marks.length) return escapeHtml(line.text || '');
+    return marks.map(function (part) {
+      if (part.status === 'sep') return escapeHtml(part.text);
+      if (part.status === 'bad') {
+        return '<span class="course-word is-miss">' + escapeHtml(part.text) + '</span>';
+      }
+      return '<span class="course-word is-ok">' + escapeHtml(part.text) + '</span>';
+    }).join('');
   }
 
   function renderStageList(course, currentLessonId) {
@@ -493,11 +524,15 @@
         '<div class="course-score-ring' +
           (display >= 80 ? ' is-success' : (display < 60 ? ' is-danger' : '')) +
           '" data-score="' + display + '" aria-label="' + kicker + ' ' + display + '">' +
+          '<span class="course-score-kicker">' + kicker + '</span>' +
           '<span class="course-score-num">' + display + '</span>' +
         '</div>';
     const issues = result.issues || [];
+    html += '<div class="course-issue-list">';
+    if (!selfCheck && !issues.length) {
+      html += '<p class="course-score-basis-note">词都对上了。可听原声，再对照示范收尾音。</p>';
+    }
     if (issues.length) {
-      html += '<div class="course-issue-list">';
       issues.forEach(function (issue) {
         html +=
           '<div class="course-issue">' +
@@ -505,11 +540,7 @@
             '<span class="course-issue-tip">' + escapeHtml(issue.tip || '') + '</span>' +
           '</div>';
       });
-      html += '</div>';
     }
-    (result.suggestions || []).forEach(function (tip) {
-      html += '<p class="course-suggest">' + escapeHtml(tip) + '</p>';
-    });
     if (selfCheck && !issues.length) {
       focusTipsAsIssues(line).forEach(function (issue) {
         html +=
@@ -519,6 +550,28 @@
           '</div>';
       });
     }
+    html += '</div>';
+    const breakdown = result.breakdown || [];
+    if (breakdown.length && !selfCheck) {
+      html += '<div class="course-score-basis">';
+      html += '<p class="course-score-basis-title">评分依据</p>';
+      html += '<p class="course-score-basis-note">' + escapeHtml(result.basis || '按识别文本与范句对齐综合计分。') + '</p>';
+      html += '<div class="course-score-metrics">';
+      breakdown.forEach(function (row) {
+        html +=
+          '<div class="course-score-metric">' +
+            '<div class="course-score-metric-top">' +
+              '<span>' + escapeHtml(row.label) + ' · ' + row.weight + '%</span>' +
+              '<strong>' + row.score + '</strong>' +
+            '</div>' +
+            '<p>' + escapeHtml(row.detail || '') + '</p>' +
+          '</div>';
+      });
+      html += '</div></div>';
+    }
+    (result.suggestions || []).forEach(function (tip) {
+      html += '<p class="course-suggest">' + escapeHtml(tip) + '</p>';
+    });
     html += '</div>';
     return html;
   }
@@ -541,13 +594,22 @@
 
     els.home.hidden = true;
     els.player.hidden = false;
+    if (els.dialog) els.dialog.hidden = true;
+
+    const missedTokens = {};
+    if (ui.lastResult && ui.lastResult.issues) {
+      ui.lastResult.issues.forEach(function (issue) {
+        if (issue && issue.token) missedTokens[String(issue.token).toLowerCase()] = true;
+      });
+    }
 
     let focusHtml = '';
     if (line.focus && line.focus.length) {
       focusHtml = '<div class="course-focus-row">';
       line.focus.forEach(function (f) {
+        const miss = !!missedTokens[String(f.token || '').toLowerCase()];
         focusHtml +=
-          '<span class="course-focus-pill">' +
+          '<span class="course-focus-pill' + (miss ? ' is-miss' : '') + '">' +
             escapeHtml(f.token) + ' ' + escapeHtml(f.ipa || '') +
           '</span>';
       });
@@ -579,7 +641,12 @@
       renderStageList(course, lesson.id) +
       '<article class="course-line-card">' +
         '<p class="course-line-kicker">' + escapeHtml(lesson.focusLabel || '美音要点') + '</p>' +
-        '<p class="course-line-en">' + escapeHtml(line.text) + '</p>' +
+        '<p class="course-line-en">' + renderMarkedLine(line, ui.lastResult) + '</p>' +
+        (ui.lastResult && ui.lastResult.marks && !ui.lastResult.selfCheck && ui.lastResult.marks.some(function (part) {
+          return part.status === 'bad';
+        })
+          ? '<p class="course-mark-legend">红色单词为读错、漏读或发音识别不匹配</p>'
+          : '') +
         '<p class="course-line-ipa">' + escapeHtml(line.ipa || '') + '</p>' +
         '<p class="course-line-zh">' + escapeHtml(line.zh || '') + '</p>' +
         focusHtml +
@@ -592,6 +659,8 @@
         (ui.readyToShadow && !ui.listening
           ? '<button type="button" class="btn btn-success" data-action="course-start-mic">开始跟读</button>'
           : '') +
+        '<button type="button" class="btn btn-success" data-action="course-play-self"' +
+          (ui.lastRecordingUrl && !ui.listening ? '' : ' hidden') + '>听原声</button>' +
         '<button type="button" class="btn btn-danger-soft" data-action="course-stop-mic"' +
           (ui.listening ? '' : ' hidden') + '>停止</button>' +
       '</div>' +
@@ -603,6 +672,15 @@
 
   function render() {
     if (!els.view) return;
+    if (ui.screen === 'dialog') {
+      if (els.home) els.home.hidden = true;
+      if (els.player) els.player.hidden = true;
+      if (els.dialog) els.dialog.hidden = false;
+      return;
+    }
+    if (els.dialog && !(SpeakDeck.CourseDialog && SpeakDeck.CourseDialog.isOpen())) {
+      els.dialog.hidden = true;
+    }
     if (ui.screen === 'player' && ui.courseId) renderPlayer();
     else renderHome();
   }
@@ -635,6 +713,7 @@
     const lines = pack.lesson.lines;
     if (ui.lineIndex + 1 < lines.length) {
       teardownSession();
+      releaseRecording();
       ui.lineIndex += 1;
       ui.lastResult = null;
       ui.fallbackMode = false;
@@ -725,6 +804,14 @@
       openHome();
       return;
     }
+    if (action === 'course-dialog-open') {
+      openDialog(btn.dataset.dialogId);
+      return;
+    }
+    if (String(action).indexOf('course-dialog-') === 0) {
+      if (SpeakDeck.CourseDialog) SpeakDeck.CourseDialog.handle(btn);
+      return;
+    }
     if (action === 'course-open-stage') {
       const sid = btn.dataset.stageId;
       ui.openStageIds[sid] = !ui.openStageIds[sid];
@@ -754,6 +841,7 @@
       }
       stopMic({ silent: true });
       ui.lastResult = null;
+      ui.lastRecordingUrl = '';
       ui.fallbackMode = false;
       ui.readyToShadow = false;
       ui.shadowPending = true;
@@ -777,9 +865,23 @@
       startMic();
       return;
     }
+    if (action === 'course-play-self') {
+      if (!ui.lastRecordingUrl) {
+        toast('这次没有录到原声，请再跟读一次', 'error');
+        return;
+      }
+      stopMic({ silent: true, keepShadow: true });
+      stopSpeech();
+      SpeakDeck.CourseMic.play(ui.lastRecordingUrl).then(function () {
+        ui.micHint = '正在播放你的原声';
+        patchMicUi();
+      }).catch(function () {
+        toast('原声播放失败，请再跟读一次', 'error');
+      });
+      return;
+    }
     if (action === 'course-stop-mic') {
-      const leftover = ui.finalText || ui.interim;
-      if (ui.listening && leftover) finishListen(leftover);
+      if (ui.listening && SpeakDeck.CourseMic) SpeakDeck.CourseMic.stop();
       else {
         stopMic({ silent: true });
         stopSpeech();
@@ -822,7 +924,15 @@
       player.hidden = true;
       view.appendChild(player);
     }
-    return { home: home, player: player };
+    let dialog = document.getElementById('courseDialog');
+    if (!dialog) {
+      dialog = document.createElement('div');
+      dialog.id = 'courseDialog';
+      dialog.className = 'course-dialog';
+      dialog.hidden = true;
+      view.appendChild(dialog);
+    }
+    return { home: home, player: player, dialog: dialog };
   }
 
   function bindEvents() {
@@ -842,8 +952,10 @@
       els = {
         view: view,
         home: shell.home,
-        player: shell.player
+        player: shell.player,
+        dialog: shell.dialog
       };
+      if (SpeakDeck.CourseDialog) SpeakDeck.CourseDialog.init(shell.dialog);
       bindEvents();
       if (SpeakDeck.Speech && typeof SpeakDeck.Speech.onStateChange === 'function') {
         SpeakDeck.Speech.onStateChange(onSpeechState);
@@ -852,7 +964,10 @@
       SpeakDeck.Store.subscribe(function (state) {
         const on = state.prefs.activeView === 'course';
         if (on) render();
-        else if (wasOn) teardownSession();
+        else if (wasOn) {
+          teardownSession();
+          if (SpeakDeck.CourseDialog) SpeakDeck.CourseDialog.close();
+        }
         wasOn = on;
       });
       render();
