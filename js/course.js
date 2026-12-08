@@ -446,7 +446,8 @@
     if (els.player) els.player.hidden = true;
     els.home.innerHTML =
       renderResume() +
-      '<h2 class="course-section-title">美音商务课</h2>' +
+      '<h2 class="course-section-title">电商采购 · 美音课</h2>' +
+      '<p class="course-home-lead">按场景选课，每课时约 3 分钟。跟读或开口说，断点可续。</p>' +
       renderChips() +
       renderCourseCards() +
       renderReviews();

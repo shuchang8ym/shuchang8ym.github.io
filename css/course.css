@@ -76,6 +76,13 @@
   margin-top: 8px;
 }
 
+.course-home-lead {
+  margin: -4px 0 4px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+}
+
 .course-section-title {
   margin: 4px 0 8px;
   font-size: 13px;

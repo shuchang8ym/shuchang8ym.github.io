@@ -1,11 +1,11 @@
 /* 备忘 PWA cache. Bump CACHE_VERSION after shell/vocab changes. */
-const CACHE_VERSION = 'memo-v8';
+const CACHE_VERSION = 'memo-v9';
 const PRECACHE = [
   './',
   './index.html',
   './manifest.webmanifest',
   './css/styles.css?v=memo7',
-  './css/course.css?v=memo7',
+  './css/course.css?v=memo8',
   './css/cover.css?v=memo6',
   './js/seed.js?v=memo6',
   './js/vocab.js?v=memo6',
@@ -14,10 +14,11 @@ const PRECACHE = [
   './js/speech.js?v=memo6',
   './js/practice.js?v=memo6',
   './js/wordbook.js?v=memo6',
-  './js/courses.js?v=memo7',
-  './js/course-progress.js?v=memo7',
-  './js/course-score.js?v=memo7',
-  './js/course.js?v=memo7',
+  './js/courses.js?v=memo8',
+  './js/course-pack.js?v=memo8',
+  './js/course-progress.js?v=memo8',
+  './js/course-score.js?v=memo8',
+  './js/course.js?v=memo8',
   './js/cover.js?v=memo6',
   './js/pwa.js?v=memo6',
   './js/app.js?v=memo7',

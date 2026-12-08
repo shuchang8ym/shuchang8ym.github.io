@@ -42,12 +42,14 @@
     confirm: 1, confirms: 1, revert: 1, afternoon: 1, order: 1, carrier: 1, broker: 1,
     terminal: 1, hard: 1, first: 1, concern: 1, further: 1, thursday: 1, morning: 1,
     forward: 1, vendor: 1, award: 1, awarding: 1, share: 1, parking: 1, turnaround: 1,
+    forecast: 1, order: 1, chargeback: 1, scorecard: 1, markup: 1, markdown: 1,
     stakeholder: 1, remember: 1, paper: 1, owner: 1, over: 1, recover: 1, recovery: 1
   };
   const ASH_WORDS = {
     can: 1, back: 1, have: 1, that: 1, after: 1, last: 1, as: 1, happy: 1, manage: 1,
     action: 1, recap: 1, draft: 1, package: 1, value: 1, thanks: 1, capacity: 1,
-    afternoon: 1, and: 1, flag: 1, packing: 1
+    afternoon: 1, and: 1, flag: 1, packing: 1, campaign: 1, valid: 1,
+    annual: 1, cancel: 1, actually: 1
   };
   const FLAP_WORDS = {
     better: 1, later: 1, item: 1, items: 1, waiting: 1, getting: 1, little: 1,
